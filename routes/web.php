@@ -45,7 +45,7 @@ Route::middleware('maintenance.mode')->group(function () {
         Route::get('/contact', 'contact')->name('contact');
         Route::post('/contact', 'contactStore')->name('contact.store')->middleware('throttle:5,1');
         Route::post('/career/apply', 'careerApply')->name('career.apply')->middleware('throttle:3,1');
-        Route::get('/Knowledge-base', 'knowledgeBase')->name('Knowledge-base');
+        Route::get('/knowledge-base', 'knowledgeBase')->name('Knowledge-base');
         Route::post('/knowledge-base/enquiry', 'knowledgeBaseEnquiry')->middleware('throttle:5,1')->name('knowledge-base.enquiry');
         Route::get('/page/{slug}', 'dynamicPage')->name('dynamic-page');
 

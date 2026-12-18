@@ -4,6 +4,7 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    @include('partials.tracking-head')
     @include('partials.seo')
     @if ($general->favicon_url)
         <link rel="icon" href="{{ $general->favicon_url }}" />
@@ -14,11 +15,8 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&amp;display=swap"
         rel="stylesheet" />
-        
-          <link
-  rel="stylesheet"
-  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
-/>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
     <!-- ================= Vendor CSS ================= -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.css" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css" />
@@ -37,6 +35,7 @@
 </head>
 
 <body>
+    @include('partials.tracking-body') 
     @php
         $siteName = $general->site_name ?: config('app.name');
         $contactEmail = $general->contact_email;
@@ -300,7 +299,7 @@
 
     @yield('content')
 
-       <footer class="site-footer">
+    <footer class="site-footer">
         <!-- Top CTA strip -->
         <div class="footer-cta-strip">
             <div class="container">
@@ -344,8 +343,9 @@
                 <!-- Right: actions -->
                 <div class="footer-cta-strip__actions">
                     @if ($general->whatsapp_url)
-    <a href="{{ $general->whatsapp_url }}" target="_blank" rel="noopener" aria-label="WhatsApp" class="btn btn-outline-white">Chat on WhatsApp</a>
-@endif
+                        <a href="{{ $general->whatsapp_url }}" target="_blank" rel="noopener" aria-label="WhatsApp"
+                            class="btn btn-outline-white">Chat on WhatsApp</a>
+                    @endif
 
                     <button type="button" data-model=".enquire-pop" class="btn btn-white">Get a Free Quote</button>
                 </div>
@@ -404,10 +404,8 @@
                         <ul class="footer-social">
                             @if (filled($general->facebook))
                                 <li>
-                                    <a href="{{ $general->facebook }}" target="_blank" rel="noopener"
-                                        aria-label="Facebook">
-                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16"
-                                            height="16">
+                                    <a href="{{ $general->facebook }}" target="_blank" rel="noopener" aria-label="Facebook">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16">
                                             <path fill="currentColor"
                                                 d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14C17.174 2.097 15.943 2 14.643 2 11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4z" />
                                         </svg>
@@ -416,10 +414,8 @@
                             @endif
                             @if (filled($general->instagram))
                                 <li>
-                                    <a href="{{ $general->instagram }}" target="_blank" rel="noopener"
-                                        aria-label="Instagram">
-                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16"
-                                            height="16">
+                                    <a href="{{ $general->instagram }}" target="_blank" rel="noopener" aria-label="Instagram">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16">
                                             <path fill="currentColor"
                                                 d="M12 2c2.72 0 3.06.01 4.12.06 1.06.05 1.79.22 2.43.47.66.26 1.22.6 1.77 1.16.55.55.9 1.11 1.16 1.77.25.64.42 1.37.47 2.43.05 1.06.06 1.4.06 4.12s-.01 3.06-.06 4.12c-.05 1.06-.22 1.79-.47 2.43a4.9 4.9 0 0 1-1.16 1.77 4.9 4.9 0 0 1-1.77 1.16c-.64.25-1.37.42-2.43.47-1.06.05-1.4.06-4.12.06s-3.06-.01-4.12-.06c-1.06-.05-1.79-.22-2.43-.47a4.9 4.9 0 0 1-1.77-1.16 4.9 4.9 0 0 1-1.16-1.77c-.25-.64-.42-1.37-.47-2.43C2.01 15.06 2 14.72 2 12s.01-3.06.06-4.12c.05-1.06.22-1.79.47-2.43.26-.66.6-1.22 1.16-1.77A4.9 4.9 0 0 1 5.46.52c.64-.25 1.37-.42 2.43-.47C8.94.01 9.28 0 12 0Zm0 5a5 5 0 1 0 0 10 5 5 0 0 0 0-10Zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4Zm5.2-8.4a1.2 1.2 0 1 1-2.4 0 1.2 1.2 0 0 1 2.4 0Z" />
                                         </svg>
@@ -428,10 +424,8 @@
                             @endif
                             @if (filled($general->linkedin))
                                 <li>
-                                    <a href="{{ $general->linkedin }}" target="_blank" rel="noopener"
-                                        aria-label="LinkedIn">
-                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16"
-                                            height="16">
+                                    <a href="{{ $general->linkedin }}" target="_blank" rel="noopener" aria-label="LinkedIn">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16">
                                             <path fill="currentColor"
                                                 d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3zM9 9h3.8v1.64h.05c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.78 2.5 4.78 5.76V21h-4v-5.6c0-1.34-.02-3.06-1.87-3.06-1.87 0-2.16 1.46-2.16 2.96V21H9z" />
                                         </svg>
@@ -440,10 +434,8 @@
                             @endif
                             @if (filled($general->twitter))
                                 <li>
-                                    <a href="{{ $general->twitter }}" target="_blank" rel="noopener"
-                                        aria-label="X (Twitter)">
-                                        <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em"
-                                            viewBox="0 0 24 24">
+                                    <a href="{{ $general->twitter }}" target="_blank" rel="noopener" aria-label="X (Twitter)">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24">
                                             <path d="M0 0h24v24H0z" fill="none" />
                                             <path fill="currentColor" fill-rule="evenodd"
                                                 d="M15.022 3.343c.508-.087 1.077-.116 1.613-.025a4.85 4.85 0 0 1 2.54 1.273c.456.01.905-.08 1.302-.208a5.4 5.4 0 0 0 1.098-.501l.009-.006a.75.75 0 0 1 1.042 1.037c-.207.315-.496.877-.819 1.507l-.155.301c-.185.36-.375.724-.552 1.036c-.111.196-.23.395-.35.567v.274A12.34 12.34 0 0 1 8.287 21.03a12.3 12.3 0 0 1-6.694-1.97a.75.75 0 0 1 .5-1.375q.45.055.905.055a7.5 7.5 0 0 0 3.128-.696a4.86 4.86 0 0 1-2.61-2.923a.75.75 0 0 1 .147-.722l.01-.01A4.85 4.85 0 0 1 2.05 9.793V9.74a.75.75 0 0 1 .553-.724A4.84 4.84 0 0 1 2.09 6.84a4.9 4.9 0 0 1 .65-2.442a.75.75 0 0 1 1.232-.1a10.9 10.9 0 0 0 7.006 3.93a4.85 4.85 0 0 1 2.562-4.406c.402-.214.934-.385 1.482-.479m-11.28 7.548a3.35 3.35 0 0 0 2.503 2.164a.75.75 0 0 1 .072 1.453q-.409.124-.834.173a3.36 3.36 0 0 0 2.59 1.3a.75.75 0 0 1 .45 1.339a9 9 0 0 1-3.548 1.695a10.8 10.8 0 0 0 3.313.515h.009A10.84 10.84 0 0 0 19.25 8.607v-.535a.75.75 0 0 1 .186-.495c.07-.079.19-.261.36-.56c.16-.282.338-.622.523-.981l.033-.066a5 5 0 0 1-1.593.097a.75.75 0 0 1-.47-.237a3.35 3.35 0 0 0-1.904-1.032a3.4 3.4 0 0 0-1.11.025a3.6 3.6 0 0 0-1.028.323a3.35 3.35 0 0 0-1.678 3.74a.75.75 0 0 1-.767.925a12.4 12.4 0 0 1-8.149-3.627a3.4 3.4 0 0 0-.063.657v.002a3.34 3.34 0 0 0 1.486 2.785A.75.75 0 0 1 4.64 11a5 5 0 0 1-.897-.11"
@@ -454,10 +446,8 @@
                             @endif
                             @if (filled($general->youtube))
                                 <li>
-                                    <a href="{{ $general->youtube }}" target="_blank" rel="noopener"
-                                        aria-label="YouTube">
-                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16"
-                                            height="16">
+                                    <a href="{{ $general->youtube }}" target="_blank" rel="noopener" aria-label="YouTube">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16">
                                             <path fill="currentColor"
                                                 d="M21.58 7.19a2.5 2.5 0 0 0-1.76-1.77C18.25 5 12 5 12 5s-6.25 0-7.82.42A2.5 2.5 0 0 0 2.42 7.19C2 8.76 2 12 2 12s0 3.24.42 4.81a2.5 2.5 0 0 0 1.76 1.77C5.75 19 12 19 12 19s6.25 0 7.82-.42a2.5 2.5 0 0 0 1.76-1.77C22 15.24 22 12 22 12s0-3.24-.42-4.81ZM10 15V9l5.2 3Z" />
                                         </svg>
@@ -466,10 +456,8 @@
                             @endif
                             @if (filled($general->pinterest))
                                 <li>
-                                    <a href="{{ $general->pinterest }}" target="_blank" rel="noopener"
-                                        aria-label="Pinterest">
-                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16"
-                                            height="16">
+                                    <a href="{{ $general->pinterest }}" target="_blank" rel="noopener" aria-label="Pinterest">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16">
                                             <path fill="currentColor"
                                                 d="M12 2a10 10 0 0 0-3.64 19.3c-.09-.79-.17-2 .03-2.86l1.16-4.9s-.3-.6-.3-1.48c0-1.39.8-2.42 1.8-2.42.85 0 1.26.64 1.26 1.4 0 .85-.54 2.13-.82 3.31-.23.99.5 1.8 1.47 1.8 1.77 0 3.12-1.86 3.12-4.55 0-2.38-1.71-4.04-4.15-4.04-2.83 0-4.49 2.12-4.49 4.32 0 .85.33 1.77.74 2.27a.3.3 0 0 1 .07.28l-.27 1.13c-.04.18-.14.22-.33.13-1.25-.58-2.03-2.4-2.03-3.87 0-3.15 2.29-6.04 6.6-6.04 3.46 0 6.15 2.47 6.15 5.76 0 3.44-2.17 6.2-5.18 6.2-1.01 0-1.97-.53-2.3-1.15l-.62 2.41c-.23.87-.84 1.96-1.25 2.62A10 10 0 1 0 12 2Z" />
                                         </svg>
@@ -555,7 +543,7 @@
                     </div>
 
                     <!-- Policy links -->
-                   
+
                 </div>
             </div>
         </div>
@@ -582,130 +570,156 @@
 
 
     <nav class="float-menu" aria-label="Quick navigation">
-  <a href="{{ route('home') }}" class="float-link {{ request()->routeIs('home') ? 'active' : '' }}">
-    <span class="float-icon">
-      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1V9.5"/></svg>
-    </span>
-    <span class="float-text">Home</span>
-  </a>
+        <a href="{{ route('home') }}" class="float-link {{ request()->routeIs('home') ? 'active' : '' }}">
+            <span class="float-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 10.5 12 3l9 7.5" />
+                    <path d="M5 9.5V20a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1V9.5" />
+                </svg>
+            </span>
+            <span class="float-text">Home</span>
+        </a>
 
-  <button type="button" class="float-link" data-model=".mobile-pop" data-filter="industries" aria-label="Industries">
-    <span class="float-icon">
-      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V9l6 4V9l6 4V5h3a3 3 0 0 1 3 3v13z"/><path d="M3 21h18"/></svg>
-    </span>
-    <span class="float-text">Industries</span>
-  </button>
+        <button type="button" class="float-link" data-model=".mobile-pop" data-filter="industries"
+            aria-label="Industries">
+            <span class="float-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 21V9l6 4V9l6 4V5h3a3 3 0 0 1 3 3v13z" />
+                    <path d="M3 21h18" />
+                </svg>
+            </span>
+            <span class="float-text">Industries</span>
+        </button>
 
-  <button type="button" class="float-link" data-model=".mobile-pop" data-filter="services" aria-label="Our Services">
-    <span class="float-icon">
-      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
-    </span>
-    <span class="float-text">Services</span>
-  </button>
+        <button type="button" class="float-link" data-model=".mobile-pop" data-filter="services"
+            aria-label="Our Services">
+            <span class="float-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="3" width="7" height="7" rx="1.5" />
+                    <rect x="14" y="3" width="7" height="7" rx="1.5" />
+                    <rect x="3" y="14" width="7" height="7" rx="1.5" />
+                    <rect x="14" y="14" width="7" height="7" rx="1.5" />
+                </svg>
+            </span>
+            <span class="float-text">Services</span>
+        </button>
 
-  <a href="{{ route('our-works') }}" class="float-link {{ request()->routeIs('our-works') ? 'active' : '' }}">
-    <span class="float-icon">
-      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/><path d="M3 13h18"/></svg>
-    </span>
-    <span class="float-text">Portfolio</span>
-  </a>
+        <a href="{{ route('our-works') }}" class="float-link {{ request()->routeIs('our-works') ? 'active' : '' }}">
+            <span class="float-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="7" width="18" height="13" rx="2" />
+                    <path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2" />
+                    <path d="M3 13h18" />
+                </svg>
+            </span>
+            <span class="float-text">Portfolio</span>
+        </a>
 
-  <a href="{{ route('contact') }}" class="float-link {{ request()->routeIs('contact') ? 'active' : '' }}">
-    <span class="float-icon">
-      <i class="fa-regular fa-user"></i>
-    </span>
-    <span class="float-text">Contact</span>
-  </a>
-</nav>
+        <a href="{{ route('contact') }}" class="float-link {{ request()->routeIs('contact') ? 'active' : '' }}">
+            <span class="float-icon">
+                <i class="fa-regular fa-user"></i>
+            </span>
+            <span class="float-text">Contact</span>
+        </a>
+    </nav>
 
-<div class="footer-strip" role="complementary" aria-label="Quick contact">
-  <a href="{{ $general->whatsapp_url ?? 'https://wa.me/917607770184?text=Hi,%20I%20want%20a%20free%20consultation!' }}" target="_blank" rel="noopener" class="btn btn-primary">
-    <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>Chat on WhatsApp
-  </a>
-  <a href="javascript:void(0)" data-model=".enquire-pop" class="btn btn-outline-primary">
-    <i class="fa-solid fa-phone-volume" aria-hidden="true"></i>Get a Callback
-  </a>
-</div>
-<!-- ================= modals-pop-ups ================= -->
+    <div class="footer-strip" role="complementary" aria-label="Quick contact">
+        <a href="{{ $general->whatsapp_url ?? 'https://wa.me/917607770184?text=Hi,%20I%20want%20a%20free%20consultation!' }}"
+            target="_blank" rel="noopener" class="btn btn-primary">
+            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>Chat on WhatsApp
+        </a>
+        <a href="javascript:void(0)" data-model=".enquire-pop" class="btn btn-outline-primary">
+            <i class="fa-solid fa-phone-volume" aria-hidden="true"></i>Get a Callback
+        </a>
+    </div>
+    <!-- ================= modals-pop-ups ================= -->
 
 
     <div class="model mobile-pop">
-  <button type="button" class="close" aria-label="Close menu">
-    <svg width="16" height="16" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <path d="M0.5 0.5L25.5 25.5M0.5 25.5L25.5 0.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-    </svg>
-  </button>
+        <button type="button" class="close" aria-label="Close menu">
+            <svg width="16" height="16" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0.5 0.5L25.5 25.5M0.5 25.5L25.5 0.5" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+        </button>
 
-  <div class="model-body">
-    <div class="mp-head">
-      <h4 class="mp-title">Industries</h4>
-      <p class="mp-sub"></p>
+        <div class="model-body">
+            <div class="mp-head">
+                <h4 class="mp-title">Industries</h4>
+                <p class="mp-sub"></p>
+            </div>
+
+            <div class="mp-panel" data-panel="industries" data-title="Industries We Serve"
+                data-sub="Tailored digital solutions for every business.">
+                <a href="{{ route('education-coaching') }}" class="mp-card">
+                    <span class="mp-icon"><i class="fa-solid fa-graduation-cap"></i></span>
+                    <h5>Education &amp; Coaching</h5>
+                </a>
+                <a href="{{ route('retail-e-commerce-d2c') }}" class="mp-card">
+                    <span class="mp-icon"><i class="fa-solid fa-cart-shopping"></i></span>
+                    <h5>Retail, E-Commerce &amp; D2C</h5>
+                </a>
+                <a href="{{ route('real-estate-industry') }}" class="mp-card">
+                    <span class="mp-icon"><i class="fa-solid fa-building"></i></span>
+                    <h5>Real Estate</h5>
+                </a>
+                <a href="{{ route('healthcare-clinics') }}" class="mp-card">
+                    <span class="mp-icon"><i class="fa-solid fa-heart-pulse"></i></span>
+                    <h5>Healthcare &amp; Clinics</h5>
+                </a>
+                <a href="{{ route('ngo-non-profits') }}" class="mp-card">
+                    <span class="mp-icon"><i class="fa-solid fa-hand-holding-heart"></i></span>
+                    <h5>NGO &amp; Non-Profits</h5>
+                </a>
+                <a href="{{ route('manufacturing-export') }}" class="mp-card">
+                    <span class="mp-icon"><i class="fa-solid fa-gears"></i></span>
+                    <h5>Manufacturing &amp; Export</h5>
+                </a>
+                <a href="{{ route('hotels-hospitality') }}" class="mp-card">
+                    <span class="mp-icon"><i class="fa-solid fa-hotel"></i></span>
+                    <h5>Hotels &amp; Hospitality</h5>
+                </a>
+                <a href="{{ route('travel-tourism') }}" class="mp-card">
+                    <span class="mp-icon"><i class="fa-solid fa-plane-departure"></i></span>
+                    <h5>Travel &amp; Tourism</h5>
+                </a>
+            </div>
+
+            <div class="mp-panel" data-panel="services" data-title="Our Services"
+                data-sub="Everything you need to build and grow online.">
+                <a href="{{ route('business-website-development') }}" class="mp-card">
+                    <span class="mp-icon"><i class="fa-solid fa-laptop-code"></i></span>
+                    <h5>Website Design &amp; Development</h5>
+                </a>
+                <a href="{{ route('search-engine-optimisation') }}" class="mp-card">
+                    <span class="mp-icon"><i class="fa-solid fa-bullhorn"></i></span>
+                    <h5>Digital Marketing</h5>
+                </a>
+                <a href="{{ route('android-applications-development') }}" class="mp-card">
+                    <span class="mp-icon"><i class="fa-solid fa-mobile-screen-button"></i></span>
+                    <h5>Mobile App Development</h5>
+                </a>
+                <a href="{{ route('graphic-designing') }}" class="mp-card">
+                    <span class="mp-icon"><i class="fa-solid fa-palette"></i></span>
+                    <h5>Graphics &amp; Media</h5>
+                </a>
+            </div>
+        </div>
+
+        <div class="mp-actions">
+            <a href="{{ $general->whatsapp_url ?? 'https://wa.me/917607770184' }}" target="_blank" rel="noopener"
+                class="btn btn-primary">
+                <i class="fa-brands fa-whatsapp"></i>WhatsApp
+            </a>
+            <a href="javascript:void(0)" data-model=".enquire-pop" class="btn btn-outline-primary">
+                <i class="fa-solid fa-phone-volume"></i>Get a Callback
+            </a>
+        </div>
     </div>
-
-    <div class="mp-panel" data-panel="industries" data-title="Industries We Serve" data-sub="Tailored digital solutions for every business.">
-      <a href="{{ route('education-coaching') }}" class="mp-card">
-        <span class="mp-icon"><i class="fa-solid fa-graduation-cap"></i></span>
-        <h5>Education &amp; Coaching</h5>
-      </a>
-      <a href="{{ route('retail-e-commerce-d2c') }}" class="mp-card">
-        <span class="mp-icon"><i class="fa-solid fa-cart-shopping"></i></span>
-        <h5>Retail, E-Commerce &amp; D2C</h5>
-      </a>
-      <a href="{{ route('real-estate-industry') }}" class="mp-card">
-        <span class="mp-icon"><i class="fa-solid fa-building"></i></span>
-        <h5>Real Estate</h5>
-      </a>
-      <a href="{{ route('healthcare-clinics') }}" class="mp-card">
-        <span class="mp-icon"><i class="fa-solid fa-heart-pulse"></i></span>
-        <h5>Healthcare &amp; Clinics</h5>
-      </a>
-      <a href="{{ route('ngo-non-profits') }}" class="mp-card">
-        <span class="mp-icon"><i class="fa-solid fa-hand-holding-heart"></i></span>
-        <h5>NGO &amp; Non-Profits</h5>
-      </a>
-      <a href="{{ route('manufacturing-export') }}" class="mp-card">
-        <span class="mp-icon"><i class="fa-solid fa-gears"></i></span>
-        <h5>Manufacturing &amp; Export</h5>
-      </a>
-      <a href="{{ route('hotels-hospitality') }}" class="mp-card">
-        <span class="mp-icon"><i class="fa-solid fa-hotel"></i></span>
-        <h5>Hotels &amp; Hospitality</h5>
-      </a>
-      <a href="{{ route('travel-tourism') }}" class="mp-card">
-        <span class="mp-icon"><i class="fa-solid fa-plane-departure"></i></span>
-        <h5>Travel &amp; Tourism</h5>
-      </a>
-    </div>
-
-    <div class="mp-panel" data-panel="services" data-title="Our Services" data-sub="Everything you need to build and grow online.">
-      <a href="{{ route('business-website-development') }}" class="mp-card">
-        <span class="mp-icon"><i class="fa-solid fa-laptop-code"></i></span>
-        <h5>Website Design &amp; Development</h5>
-      </a>
-      <a href="{{ route('search-engine-optimisation') }}" class="mp-card">
-        <span class="mp-icon"><i class="fa-solid fa-bullhorn"></i></span>
-        <h5>Digital Marketing</h5>
-      </a>
-      <a href="{{ route('android-applications-development') }}" class="mp-card">
-        <span class="mp-icon"><i class="fa-solid fa-mobile-screen-button"></i></span>
-        <h5>Mobile App Development</h5>
-      </a>
-      <a href="{{ route('graphic-designing') }}" class="mp-card">
-        <span class="mp-icon"><i class="fa-solid fa-palette"></i></span>
-        <h5>Graphics &amp; Media</h5>
-      </a>
-    </div>
-  </div>
-
-  <div class="mp-actions">
-    <a href="{{ $general->whatsapp_url ?? 'https://wa.me/917607770184' }}" target="_blank" rel="noopener" class="btn btn-primary">
-      <i class="fa-brands fa-whatsapp"></i>WhatsApp
-    </a>
-    <a href="javascript:void(0)" data-model=".enquire-pop" class="btn btn-outline-primary">
-      <i class="fa-solid fa-phone-volume"></i>Get a Callback
-    </a>
-  </div>
-</div>
 
     <div class="ham-pop">
         <div class="ham-body">
@@ -915,8 +929,7 @@
                     <div class="ham-social">
                         @if (filled($general->facebook))
                             <a href="{{ $general->facebook }}" target="_blank" rel="noopener" title="Facebook">
-                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
-                                    xmlns="http://www.w3.org/2000/svg">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                                     <path
                                         d="M14 13.5H16.5L17.5 9.5H14V7.5C14 6.47 14 5.5 16 5.5H17.5V2.14C17.174 2.097 15.943 2 14.643 2C11.928 2 10 3.657 10 6.7V9.5H7V13.5H10V22H14V13.5Z"
                                         fill="#666666"></path>
@@ -925,8 +938,7 @@
                         @endif
                         @if (filled($general->instagram))
                             <a href="{{ $general->instagram }}" title="Instagram" target="_blank" rel="noopener">
-                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
-                                    xmlns="http://www.w3.org/2000/svg">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                                     <path
                                         d="M17.34 5.46C17.1027 5.46 16.8707 5.53038 16.6733 5.66224C16.476 5.79409 16.3222 5.98151 16.2313 6.20078C16.1405 6.42005 16.1168 6.66133 16.1631 6.89411C16.2094 7.12689 16.3236 7.34071 16.4915 7.50853C16.6593 7.67635 16.8731 7.79064 17.1059 7.83694C17.3387 7.88324 17.5799 7.85948 17.7992 7.76866C18.0185 7.67783 18.2059 7.52402 18.3378 7.32668C18.4696 7.12935 18.54 6.89734 18.54 6.66C18.54 6.34174 18.4136 6.03652 18.1885 5.81147C17.9635 5.58643 17.6583 5.46 17.34 5.46ZM21.94 7.88C21.9206 7.0503 21.7652 6.2294 21.48 5.45C21.2257 4.78313 20.83 4.17928 20.32 3.68C19.8248 3.16743 19.2196 2.77418 18.55 2.53C17.7727 2.23616 16.9508 2.07721 16.12 2.06C15.06 2 14.72 2 12 2C9.28 2 8.94 2 7.88 2.06C7.04915 2.07721 6.22734 2.23616 5.45 2.53C4.78168 2.77665 4.17693 3.16956 3.68 3.68C3.16743 4.17518 2.77418 4.78044 2.53 5.45C2.23616 6.22734 2.07721 7.04915 2.06 7.88C2 8.94 2 9.28 2 12C2 14.72 2 15.06 2.06 16.12C2.07721 16.9508 2.23616 17.7727 2.53 18.55C2.77418 19.2196 3.16743 19.8248 3.68 20.32C4.17693 20.8304 4.78168 21.2234 5.45 21.47C6.22734 21.7638 7.04915 21.9228 7.88 21.94C8.94 22 9.28 22 12 22C14.72 22 15.06 22 16.12 21.94C16.9508 21.9228 17.7727 21.7638 18.55 21.47C19.2196 21.2258 19.8248 20.8326 20.32 20.32C20.8322 19.8226 21.2283 19.2182 21.48 18.55C21.7652 17.7706 21.9206 16.9497 21.94 16.12C21.94 15.06 22 14.72 22 12C22 9.28 22 8.94 21.94 7.88ZM20.14 16C20.1327 16.6348 20.0178 17.2637 19.8 17.86C19.6403 18.2952 19.3839 18.6884 19.05 19.01C18.7256 19.3405 18.3332 19.5964 17.9 19.76C17.3037 19.9778 16.6748 20.0927 16.04 20.1C15.04 20.15 14.67 20.16 12.04 20.16C9.41 20.16 9.04 20.16 8.04 20.1C7.38089 20.1123 6.72459 20.0109 6.1 19.8C5.68578 19.6281 5.31136 19.3728 5 19.05C4.66809 18.7287 4.41484 18.3352 4.26 17.9C4.01586 17.2952 3.88044 16.6519 3.86 16C3.86 15 3.8 14.63 3.8 12C3.8 9.37 3.8 9 3.86 8C3.86448 7.35106 3.98295 6.70795 4.21 6.1C4.38605 5.67791 4.65627 5.30166 5 5C5.30381 4.65617 5.67929 4.3831 6.1 4.2C6.70955 3.98004 7.352 3.86508 8 3.86C9 3.86 9.37 3.8 12 3.8C14.63 3.8 15 3.8 16 3.86C16.6348 3.86728 17.2637 3.98225 17.86 4.2C18.3144 4.36865 18.7223 4.64285 19.05 5C19.3777 5.30718 19.6338 5.68273 19.8 6.1C20.0223 6.70893 20.1373 7.35178 20.14 8C20.19 9 20.2 9.37 20.2 12C20.2 14.63 20.19 15 20.14 16ZM12 6.87C10.9858 6.87198 9.99496 7.17453 9.15265 7.73942C8.31035 8.30431 7.65438 9.1062 7.26763 10.0438C6.88089 10.9813 6.78072 12.0125 6.97979 13.0069C7.17886 14.0014 7.66824 14.9145 8.38608 15.631C9.10392 16.3474 10.018 16.835 11.0129 17.0321C12.0077 17.2293 13.0387 17.1271 13.9755 16.7385C14.9123 16.35 15.7129 15.6924 16.2761 14.849C16.8394 14.0056 17.14 13.0142 17.14 12C17.1413 11.3251 17.0092 10.6566 16.7512 10.033C16.4933 9.40931 16.1146 8.84281 15.6369 8.36605C15.1592 7.88929 14.5919 7.51168 13.9678 7.25493C13.3436 6.99818 12.6749 6.86736 12 6.87ZM12 15.33C11.3414 15.33 10.6976 15.1347 10.15 14.7688C9.60234 14.4029 9.17552 13.8828 8.92348 13.2743C8.67144 12.6659 8.6055 11.9963 8.73398 11.3503C8.86247 10.7044 9.17963 10.111 9.64533 9.64533C10.111 9.17963 10.7044 8.86247 11.3503 8.73398C11.9963 8.6055 12.6659 8.67144 13.2743 8.92348C13.8828 9.17552 14.4029 9.60234 14.7688 10.15C15.1347 10.6976 15.33 11.3414 15.33 12C15.33 12.4373 15.2439 12.8703 15.0765 13.2743C14.9092 13.6784 14.6639 14.0454 14.3547 14.3547C14.0454 14.6639 13.6784 14.9092 13.2743 15.0765C12.8703 15.2439 12.4373 15.33 12 15.33Z"
                                         fill="#666666"></path>
@@ -935,8 +947,7 @@
                         @endif
                         @if (filled($general->linkedin))
                             <a href="{{ $general->linkedin }}" target="_blank" rel="noopener" title="LinkedIn">
-                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
-                                    xmlns="http://www.w3.org/2000/svg">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                                     <path
                                         d="M6.94 5.00002C6.93974 5.53046 6.72877 6.03906 6.35351 6.41394C5.97825 6.78883 5.46944 6.99929 4.939 6.99902C4.40857 6.99876 3.89997 6.78779 3.52508 6.41253C3.1502 6.03727 2.93974 5.52846 2.94 4.99802C2.94027 4.46759 3.15124 3.95899 3.5265 3.5841C3.90176 3.20922 4.41057 2.99876 4.941 2.99902C5.47144 2.99929 5.98004 3.21026 6.35492 3.58552C6.72981 3.96078 6.94027 4.46959 6.94 5.00002ZM7 8.48002H3V21H7V8.48002ZM13.32 8.48002H9.34V21H13.28V14.43C13.28 10.77 18.05 10.43 18.05 14.43V21H22V13.07C22 6.90002 14.94 7.13002 13.28 10.16L13.32 8.48002Z"
                                         fill="#666666"></path>

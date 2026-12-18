@@ -1,0 +1,12 @@
+# Disable directory browsing
+Options -Indexes
+
+# Never serve config / DB / helper files directly
+<FilesMatch "^(config|db|device_helper)\.php$">
+    Require all denied
+</FilesMatch>
+
+# Never serve backups, archives, dumps, logs or env files
+<FilesMatch "(backup|\.bak|\.zip|\.sql|\.log|\.env|\.php-backup)">
+    Require all denied
+</FilesMatch>
