@@ -38,10 +38,10 @@
               ABOUT HOTELS &amp; HOSPITALITY
             </span>
 
-            <h3>
+            <h2>
               Make Your Property Easier To
               <span>Discover, Explore &amp; Book.</span>
-            </h3>
+            </h2>
           </div>
 
           <div class="hotelIntro-description">
@@ -729,9 +729,10 @@
               Start Your Project <i>↗</i>
             </button>
 
-            <a href="javascript:void(0)" class="btn btn-outline-white" data-model=".enquire-pop">
-              Discuss Your Requirements <i>↗</i>
-            </a>
+            @if ($general->whatsapp_url)
+    <a href="{{ $general->whatsapp_url }}" target="_blank" rel="noopener" aria-label="WhatsApp" class="btn btn-outline-white">Chat on WhatsApp</a>
+@endif
+
           </div>
         </div>
       </div>

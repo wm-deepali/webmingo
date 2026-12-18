@@ -865,9 +865,10 @@
               Start Your Project <i>↗</i>
             </button>
 
-            <a href="#retailSolutions" class="btn btn-outline-white">
-              Explore Our Solutions <i>↗</i>
-            </a>
+           @if ($general->whatsapp_url)
+    <a href="{{ $general->whatsapp_url }}" target="_blank" rel="noopener" aria-label="WhatsApp" class="btn btn-outline-white">Chat on WhatsApp</a>
+@endif
+
           </div>
         </div>
       </div>

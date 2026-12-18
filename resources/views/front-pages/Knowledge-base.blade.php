@@ -37,10 +37,10 @@
             EXPLORE OUR KNOWLEDGE BASE
           </span>
 
-          <h3>
+          <h2>
             Clear Answers.
             <span>Practical Solutions.</span>
-          </h3>
+          </h2>
 
           <p>
             Practical answers to the digital questions businesses face every
@@ -223,9 +223,10 @@
               Get A Free Consultation <i>↗</i>
             </button>
 
-            <a href="javascript:void(0)" class="btn btn-outline-white">
-              Talk To Our Team <i>↗</i>
-            </a>
+           @if ($general->whatsapp_url)
+    <a href="{{ $general->whatsapp_url }}" target="_blank" rel="noopener" aria-label="WhatsApp" class="btn btn-outline-white">Chat on WhatsApp</a>
+@endif
+
           </div>
         </div>
       </div>

@@ -35,16 +35,16 @@
 
         <div class="ngoIntro-wrapper">
 
-          <div class="ngoIntro-content">
+          <div class="ngoIntro-content heading">
             <span class="eyebrow">
               <span class="eyebrow-line"></span>
               ABOUT NGOS &amp; NON-PROFITS
             </span>
 
-            <h3>
+            <h2>
               Turn Your Mission Into<br />
               <span> A Digital Presence People Can Trust.</span>
-            </h3>
+            </h2>
 
             <p>
               People increasingly discover organisations, social causes and
@@ -716,9 +716,10 @@
               Start Your Project <i>↗</i>
             </button>
 
-            <a href="#ngoSolutions" class="btn btn-outline-white">
-              Explore Our Solutions <i>↗</i>
-            </a>
+           @if ($general->whatsapp_url)
+    <a href="{{ $general->whatsapp_url }}" target="_blank" rel="noopener" aria-label="WhatsApp" class="btn btn-outline-white">Chat on WhatsApp</a>
+@endif
+
           </div>
 
         </div>

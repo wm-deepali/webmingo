@@ -1264,14 +1264,22 @@
     .swiper-group
       position: absolute
       width: 100%
-      top: calc(28.125cqw - 5.625px)
+      top: 50%
       display: flex
       justify-content: space-between
       z-index: 11
+
       @include media(991)
-        top: calc(31.25cqw - 6.25px)
+        top: 45%
+
+      @include media(767)
+        top: 42%
+
       @include media(540)
-        top: calc(37.5cqw - 7.5px)
+        top: 38%
+
+      @include media(400)
+        top: 36%
       button
         position: relative
         display: flex

@@ -425,6 +425,46 @@
         @include media(540)
           max-width: 100%
 
+      .footer-policy
+        margin-top: 22px
+        padding-top: 18px
+        border-top: 1px solid rgba(255, 255, 255, .1)
+
+        @include media(1024)
+          max-width: 520px
+
+        @include media(540)
+          max-width: 100%
+
+        &__title
+          display: block
+          margin-bottom: 12px
+          font-size: 12px
+          font-weight: 600
+          letter-spacing: .08em
+          text-transform: uppercase
+          color: rgba(255, 255, 255, .45)
+
+        ul
+          display: grid
+          grid-template-columns: repeat(2, minmax(0, 1fr))
+          gap: 10px 20px
+
+          @include media(420)
+            grid-template-columns: minmax(0, 1fr)
+            gap: 8px
+
+          li
+            margin-bottom: 0
+
+          a
+            font-size: 13.5px
+            color: rgba(255, 255, 255, .68)
+
+            &:hover
+              color: #ffffff
+              padding-left: 2px
+
   .footer-newsletter-form
     --inputsize: 38px
     display: flex

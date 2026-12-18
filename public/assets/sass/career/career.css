@@ -1521,7 +1521,7 @@ button {
 }
 @media only screen and (max-width: 540px) {
   .banner .bg {
-    height: 50vh;
+    height: 60vh !important;
   }
 }
 .banner .bg video, .banner .bg img {

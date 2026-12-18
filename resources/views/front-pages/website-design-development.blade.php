@@ -27,9 +27,9 @@
       <div class="container">
         <div class="heading">
           <span class="eyebrow"><span class="eyebrow-line"></span>MORE THAN A WEBSITE</span>
-          <h3>
+          <h2>
             Your Website Should Do More Than <span>Look Good Online.</span>
-          </h3>
+          </h2>
           <p>
             Before customers call, visit or buy, they look you up online. Your
             website is where they decide whether you are the right choice, so
@@ -227,7 +227,7 @@
           </a>
 
           <!-- E-COMMERCE -->
-          <a href="{{ route('E-Commerce-website-development') }}" class="webBuild-item webBuild-item--commerce">
+          <a href="{{ route('e-commerce-website-development') }}" class="webBuild-item webBuild-item--commerce">
             <img src="{{ asset('assets/images/umbrella/umbrella2.png')}}" alt="E-commerce website and online store" loading="lazy" />
 
             <div class="webBuild-content">
@@ -238,7 +238,7 @@
               <div class="webBuild-foot">
                 <div class="webBuild-price">
                   <small>Starts From</small>
-                  <strong>₹40,000<span>/project</span></strong>
+                  <strong>₹24,999<span>/project</span></strong>
                 </div>
                 <span class="btn btn-outline-white">Learn More <i>↗</i></span>
               </div>
@@ -265,7 +265,7 @@
           </a>
 
           <!-- ELEARNING -->
-          <a href="{{ route('E-Learning-LMS-development') }}" class="webBuild-item webBuild-item--elearning">
+          <a href="{{ route('e-learning-lms-development') }}" class="webBuild-item webBuild-item--elearning">
             <img src="{{ asset('assets/images/umbrella/umbrella4.png')}}" alt="eLearning website and online education platform"
               loading="lazy" />
 
@@ -517,9 +517,8 @@
           </h3>
 
           <p>
-            Explore websites and digital experiences created to help
-            businesses communicate clearly, build credibility and make it
-            easier for their customers to take the next step.
+            From business websites and online stores to enquiry-focused landing pages, 
+            we build websites around your services, products and day-to-day business needs.
           </p>
         </div>
 
@@ -536,17 +535,16 @@
 
                   <div class="secC-panel__body">
                     <div class="secC-panel__text">
-                      <h4>Stronger Digital Presence</h4>
+        <h4>A Professional Website For Your Business</h4>
 
                       <p>
-                        A business website concept designed to present
-                        services clearly and build credibility from the first
-                        visit.
+                        Give visitors a clear picture of what your business does, what you offer and how they can contact you. 
+                        We organise your services, business information and key details into a website that customers can navigate easily.
                       </p>
                     </div>
 
                     <div class="secC-panel__actions">
-                      <a href="javascript:void()" target="_blank" rel="noopener" class="btn btn-outline-black">
+                      <a href="https://wa.me/917607770184" target="_blank" rel="noopener" class="btn btn-outline-black">
                         <svg xmlns="http://www.w3.org/2000/svg" width="0.88em" height="1em" viewBox="0 0 448 512">
                           <path d="M0 0h448v512H0z" fill="none"></path>
                           <path fill="currentColor"
@@ -573,16 +571,16 @@
 
                   <div class="secC-panel__body">
                     <div class="secC-panel__text">
-                      <h4>Clearer Customer Journey</h4>
+                      <h4>Help Visitors Find The Right Information</h4>
 
                       <p>
-                        Structured pages and user flows that guide visitors
-                        from discovery to the next step.
+                        Customers shouldn't have to search through multiple pages to understand your services. 
+                        We organise website pages, menus and links so visitors can find what they need and know what to do next.
                       </p>
                     </div>
 
                     <div class="secC-panel__actions">
-                      <a href="javascript:void()" target="_blank" rel="noopener" class="btn btn-outline-black">
+                      <a href="https://wa.me/917607770184" target="_blank" rel="noopener" class="btn btn-outline-black">
                         <svg xmlns="http://www.w3.org/2000/svg" width="0.88em" height="1em" viewBox="0 0 448 512">
                           <path d="M0 0h448v512H0z" fill="none"></path>
                           <path fill="currentColor"
@@ -609,16 +607,16 @@
 
                   <div class="secC-panel__body">
                     <div class="secC-panel__text">
-                      <h4>Better Product Discovery</h4>
+                      <h4>Make It Easier To Browse Products</h4>
 
                       <p>
-                        An online store concept built to help customers
-                        browse, compare and find products with less effort.
+                        For online stores, we organise products into categories, with useful filters, product details and straightforward navigation. 
+                        Customers can browse your collection, compare options and move towards checkout without unnecessary steps.
                       </p>
                     </div>
 
                     <div class="secC-panel__actions">
-                      <a href="javascript:void()" target="_blank" rel="noopener" class="btn btn-outline-black">
+                      <a href="https://wa.me/917607770184" target="_blank" rel="noopener" class="btn btn-outline-black">
                         <svg xmlns="http://www.w3.org/2000/svg" width="0.88em" height="1em" viewBox="0 0 448 512">
                           <path d="M0 0h448v512H0z" fill="none"></path>
                           <path fill="currentColor"
@@ -645,16 +643,16 @@
 
                   <div class="secC-panel__body">
                     <div class="secC-panel__text">
-                      <h4>Easier Enquiries</h4>
+                      <h4>Turn Website Visits Into Enquiries</h4>
 
                       <p>
-                        Focused landing pages with clear calls to action and
-                        simple forms that make it easy to get in touch.
+                        Whether customers need a quotation, consultation or more information, we make it easy for them to get in touch.
+                        Clear contact options, enquiry forms and WhatsApp links help visitors reach your business..
                       </p>
                     </div>
 
                     <div class="secC-panel__actions">
-                      <a href="javascript:void()" target="_blank" rel="noopener" class="btn btn-outline-black">
+                      <a href="https://wa.me/917607770184" target="_blank" rel="noopener" class="btn btn-outline-black">
                         <svg xmlns="http://www.w3.org/2000/svg" width="0.88em" height="1em" viewBox="0 0 448 512">
                           <path d="M0 0h448v512H0z" fill="none"></path>
                           <path fill="currentColor"
@@ -681,17 +679,16 @@
 
                   <div class="secC-panel__body">
                     <div class="secC-panel__text">
-                      <h4>Improved User Experience</h4>
+                      <h4>Make Your Website Easier To Use</h4>
 
                       <p>
-                        A redesign concept that simplifies layouts, content
-                        and navigation for a smoother experience on every
-                        device.
+                        A website should work well on mobile phones, tablets and desktops. We focus on readable content, practical navigation,
+                        well-arranged pages and convenient access to important information across screen sizes.
                       </p>
                     </div>
 
                     <div class="secC-panel__actions">
-                      <a href="javascript:void()" target="_blank" rel="noopener" class="btn btn-outline-black">
+                      <a href="https://wa.me/917607770184" target="_blank" rel="noopener" class="btn btn-outline-black">
                         <svg xmlns="http://www.w3.org/2000/svg" width="0.88em" height="1em" viewBox="0 0 448 512">
                           <path d="M0 0h448v512H0z" fill="none"></path>
                           <path fill="currentColor"
@@ -718,17 +715,16 @@
 
                   <div class="secC-panel__body">
                     <div class="secC-panel__text">
-                      <h4>Scalable Digital Foundation</h4>
+                      <h4>Add Features As Your Business Grows</h4>
 
                       <p>
-                        Flexible CMS and custom platform builds designed to
-                        support new content, features and integrations over
-                        time.
+                        Need to update services, publish new content, manage products or add business-specific functionality? We build websites using suitable CMS or custom features, 
+                        so the website can accommodate changing requirements as your business develops.
                       </p>
                     </div>
 
                     <div class="secC-panel__actions">
-                      <a href="javascript:void()" target="_blank" rel="noopener" class="btn btn-outline-black">
+                      <a href="https://wa.me/917607770184" target="_blank" rel="noopener" class="btn btn-outline-black">
                         <svg xmlns="http://www.w3.org/2000/svg" width="0.88em" height="1em" viewBox="0 0 448 512">
                           <path d="M0 0h448v512H0z" fill="none"></path>
                           <path fill="currentColor"
@@ -895,7 +891,7 @@
 
           <!-- Retail, E-Commerce & D2C -->
           <li>
-            <a href="{{ route('retail-E-Commerce-D2C') }}">
+            <a href="{{ route('retail-e-commerce-d2c') }}">
               <img src="{{ asset('assets/images/website/retail.jpg')}}" alt="Retail and e-commerce business" loading="lazy" />
 
               <span class="secH-name">Retail, E-Commerce &amp; D2C</span>
@@ -907,7 +903,7 @@
 
           <!-- Real Estate -->
           <li>
-            <a href="{{ route('real-state') }}">
+            <a href="{{ route('real-estate-industry') }}">
               <img src="{{ asset('assets/images/website/realstate.jpg')}}" alt="Real estate business" loading="lazy" />
 
               <span class="secH-name">Real Estate</span>
@@ -933,7 +929,7 @@
 
           <!-- NGO & Non-Profits -->
           <li>
-            <a href="{{ route('NGO-Non-Profits') }}">
+            <a href="{{ route('ngo-non-profits') }}">
               <img src="{{ asset('assets/images/website/ngo.jpg')}}" alt="NGO and non-profit organisation" loading="lazy" />
 
               <span class="secH-name">NGO &amp; Non-Profits</span>
@@ -1004,7 +1000,7 @@
             <button class="btn btn-white" data-model=".enquire-pop">
               Start Your Website Project <i>↗</i>
             </button>
-            <a href="#web-portfolio" class="btn btn-outline-white">View Our Work <i>↗</i></a>
+            <a href="{{ route('our-works') }}" class="btn btn-outline-white">View Our Work <i>↗</i></a>
           </div>
         </div>
       </div>

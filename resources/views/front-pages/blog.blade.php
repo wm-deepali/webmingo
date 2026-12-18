@@ -16,8 +16,8 @@
         'description' => 'Explore useful insights on websites, e-commerce, SEO, digital marketing, mobile applications and business technology.',
         'primary_text' => 'Explore Latest Articles',
         'primary_url' => '#latest-articles',
-        'secondary_text' => 'Browse by Topic',
-        'secondary_url' => 'javascript:void(0)',
+        'secondary_text' => 'CONTACT WEB MINGO',
+        'secondary_url' => '#enquire',
       ],
     ])
     
@@ -29,10 +29,10 @@
             OUR LATEST INSIGHTS
           </span>
 
-          <h3>
+          <h2>
             Ideas, Insights &
             <span>Digital Thinking.</span>
-          </h3>
+          </h2>
 
           <p>
             Explore ideas, trends, and practical insights from the world of

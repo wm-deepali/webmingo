@@ -1520,7 +1520,7 @@ button {
 }
 @media only screen and (max-width: 540px) {
   .banner .bg {
-    height: 50vh;
+    height: 60vh !important;
   }
 }
 .banner .bg video, .banner .bg img {
@@ -5120,7 +5120,7 @@ input:focus ~ .formField::after, input:valid ~ .formField::after {
 }
 .founder-sec__photo img {
   width: 100%;
-  height: 100%;
+  height: 120%;
   -o-object-fit: cover;
      object-fit: cover;
   display: block;
@@ -5644,7 +5644,7 @@ input:focus ~ .formField::after, input:valid ~ .formField::after {
 }
 @media only screen and (max-width: 1024px) {
   .home-secI {
-    padding: 60px 0;
+    padding: 64px 0;
   }
 }
 @media only screen and (max-width: 768px) {
@@ -5657,16 +5657,16 @@ input:focus ~ .formField::after, input:valid ~ .formField::after {
     padding: 40px 0;
   }
 }
-@media only screen and (max-width: 420px) {
-  .home-secI {
-    padding: 32px 0;
-  }
-}
 .home-secI .heading {
   width: 100%;
   max-width: 485px;
   margin: 0 auto 60px;
   text-align: center;
+}
+@media only screen and (max-width: 1024px) {
+  .home-secI .heading {
+    margin-bottom: 50px;
+  }
 }
 @media only screen and (max-width: 768px) {
   .home-secI .heading {
@@ -5681,11 +5681,6 @@ input:focus ~ .formField::after, input:valid ~ .formField::after {
 }
 .home-secI .heading h3 {
   margin-bottom: 12px;
-}
-@media only screen and (max-width: 540px) {
-  .home-secI .heading h3 {
-    margin-bottom: 10px;
-  }
 }
 .home-secI .swiper-wrap {
   position: relative;
@@ -5704,65 +5699,60 @@ input:focus ~ .formField::after, input:valid ~ .formField::after {
     margin: 0;
   }
 }
-.home-secI .swiper-wrap .swiper-group {
+.home-secI .swiper-wrap .swiper-slide {
+  height: auto;
+}
+.home-secI .testi-nav {
   position: absolute;
-  width: 100%;
   top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 10px;
-  z-index: 3;
-  pointer-events: none;
-}
-@media only screen and (max-width: 768px) {
-  .home-secI .swiper-wrap .swiper-group {
-    display: none;
-  }
-}
-.home-secI .swiper-wrap .swiper-group .swiper-button-lock {
-  display: none !important;
-}
-.home-secI .swiper-wrap .swiper-group button {
-  pointer-events: auto;
+  z-index: 10;
   width: 45px;
   height: 45px;
-  border-radius: 50%;
-  background: var(--white);
   display: flex;
   justify-content: center;
   align-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: var(--white);
+  color: var(--primary);
   box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
-  transition: background 0.25s ease;
+  cursor: pointer;
+  transform: translateY(-50%);
+  transition: background 0.25s ease, color 0.25s ease;
 }
 @media only screen and (max-width: 1024px) {
-  .home-secI .swiper-wrap .swiper-group button {
-    width: 40px;
-    height: 40px;
+  .home-secI .testi-nav {
+    width: 42px;
+    height: 42px;
   }
 }
-.home-secI .swiper-wrap .swiper-group button svg {
+@media only screen and (max-width: 768px) {
+  .home-secI .testi-nav {
+    display: none;
+  }
+}
+.home-secI .testi-nav svg {
   width: 20px;
   height: 20px;
+  pointer-events: none;
 }
 @media only screen and (max-width: 1024px) {
-  .home-secI .swiper-wrap .swiper-group button svg {
+  .home-secI .testi-nav svg {
     width: 18px;
     height: 18px;
   }
 }
-.home-secI .swiper-wrap .swiper-group button svg path {
-  fill: var(--primary);
-}
-.home-secI .swiper-wrap .swiper-group button:hover {
+.home-secI .testi-nav:hover {
   background: var(--primary);
+  color: var(--white);
 }
-.home-secI .swiper-wrap .swiper-group button:hover svg path {
-  fill: var(--white);
+.home-secI .testi-prev {
+  left: 0;
 }
-.home-secI .swiper-wrap .swiper-group .btn-next {
+.home-secI .testi-next {
+  right: 0;
+}
+.home-secI .testi-next svg {
   transform: rotate(180deg);
 }
 .home-secI .test_card_group {
@@ -5770,104 +5760,82 @@ input:focus ~ .formField::after, input:valid ~ .formField::after {
   flex-direction: column;
   gap: 24px;
   height: 100%;
-  cursor: pointer;
 }
-@media only screen and (max-width: 768px) {
+@media only screen and (max-width: 1024px) {
   .home-secI .test_card_group {
-    gap: 18px;
+    gap: 20px;
   }
 }
 @media only screen and (max-width: 540px) {
   .home-secI .test_card_group {
-    gap: 14px;
+    gap: 16px;
   }
 }
-.home-secI .test_card_group .test_card {
-  transition: background 0.3s ease;
-}
-.home-secI .test_card_group .test_card--name h5,
-.home-secI .test_card_group .test_card p,
-.home-secI .test_card_group .test_card__tag {
-  transition: color 0.3s ease;
-}
 .home-secI .test_card_group:hover .test_card {
-  background: var(--black);
-}
-.home-secI .test_card_group:hover .test_card--name h5 {
-  color: var(--white);
-}
-.home-secI .test_card_group:hover .test_card--name span {
-  color: rgba(255, 255, 255, 0.55);
-}
-.home-secI .test_card_group:hover .test_card p {
-  color: var(--white);
-  opacity: 0.9;
-}
-.home-secI .test_card_group:hover .test_card__tag {
-  color: rgb(255, 255, 255);
+  box-shadow: 0 16px 40px rgba(36, 35, 35, 0.12);
 }
 .home-secI .test_card {
   position: relative;
-  border-radius: 20px;
   padding: 28px 30px;
+  border-radius: 20px;
   background: var(--white);
   box-shadow: 0 8px 30px rgba(36, 35, 35, 0.06);
+  transition: box-shadow 0.3s ease;
+}
+@media only screen and (max-width: 1280px) {
+  .home-secI .test_card {
+    padding: 26px 26px;
+  }
 }
 @media only screen and (max-width: 1024px) {
   .home-secI .test_card {
-    padding: 24px 26px;
-  }
-}
-@media only screen and (max-width: 768px) {
-  .home-secI .test_card {
-    padding: 22px 22px;
-    border-radius: 16px;
+    padding: 24px 24px;
   }
 }
 @media only screen and (max-width: 540px) {
   .home-secI .test_card {
-    padding: 18px 18px;
-    border-radius: 14px;
+    padding: 22px 20px;
+    border-radius: 16px;
   }
+}
+.home-secI .test_card:not(.test_card--name) {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
 }
 .home-secI .test_card--name {
   padding: 22px 30px;
 }
-@media only screen and (max-width: 1024px) {
+@media only screen and (max-width: 1280px) {
   .home-secI .test_card--name {
-    padding: 18px 26px;
+    padding: 20px 26px;
   }
 }
-@media only screen and (max-width: 768px) {
+@media only screen and (max-width: 1024px) {
   .home-secI .test_card--name {
-    padding: 16px 22px;
+    padding: 20px 24px;
   }
 }
 @media only screen and (max-width: 540px) {
   .home-secI .test_card--name {
-    padding: 14px 18px;
+    padding: 18px 20px;
   }
 }
 .home-secI .test_card--name h5 {
+  margin-bottom: 2px;
   font-size: 17px;
   font-weight: 700;
   color: var(--text);
-  margin-bottom: 2px;
 }
 @media only screen and (max-width: 540px) {
   .home-secI .test_card--name h5 {
-    font-size: 15px;
+    font-size: 16px;
   }
 }
 .home-secI .test_card--name span {
   font-size: 13px;
   color: var(--text);
-  opacity: 0.55;
-}
-@media only screen and (max-width: 540px) {
-  .home-secI .test_card--name span {
-    font-size: 12px;
-  }
+  opacity: 0.7;
 }
 .home-secI .test_card__rating {
   display: flex;
@@ -5876,7 +5844,7 @@ input:focus ~ .formField::after, input:valid ~ .formField::after {
 }
 @media only screen and (max-width: 540px) {
   .home-secI .test_card__rating {
-    margin-bottom: 14px;
+    margin-bottom: 16px;
   }
 }
 .home-secI .test_card__rating svg {
@@ -5886,51 +5854,96 @@ input:focus ~ .formField::after, input:valid ~ .formField::after {
 }
 @media only screen and (max-width: 540px) {
   .home-secI .test_card__rating svg {
-    width: 14px;
-    height: 14px;
+    width: 15px;
+    height: 15px;
   }
 }
 .home-secI .test_card p {
+  margin-bottom: 24px;
   font-size: 15px;
   line-height: 1.7;
   color: var(--text);
-  margin-bottom: 44px;
 }
-@media only screen and (max-width: 1024px) {
+@media only screen and (max-width: 768px) {
   .home-secI .test_card p {
-    font-size: 14px;
-    margin-bottom: 36px;
+    font-size: 14.5px;
   }
 }
-@media only screen and (max-width: 540px) {
+@media only screen and (max-width: 420px) {
   .home-secI .test_card p {
-    font-size: 13px;
+    font-size: 14px;
     line-height: 1.65;
-    margin-bottom: 30px;
+  }
+}
+.home-secI .test_card__meta {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: auto;
+  padding-top: 18px;
+  border-top: 1px solid rgba(36, 35, 35, 0.08);
+}
+@media only screen and (max-width: 420px) {
+  .home-secI .test_card__meta {
+    gap: 8px;
   }
 }
 .home-secI .test_card__tag {
-  position: absolute;
-  left: 30px;
-  bottom: 24px;
+  display: block;
+  flex: 0 1 auto;
+  min-width: 0;
+  padding: 6px 12px;
+  overflow: hidden;
+  border-radius: 100px;
+  background: color-mix(in srgb, var(--primary) 10%, transparent);
   font-size: 12px;
-  font-weight: 500;
-  letter-spacing: 0.5px;
-  color: var(--text);
-  opacity: 0.4;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--primary);
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
-@media only screen and (max-width: 768px) {
+@media only screen and (max-width: 420px) {
   .home-secI .test_card__tag {
-    left: 22px;
-    bottom: 20px;
-  }
-}
-@media only screen and (max-width: 540px) {
-  .home-secI .test_card__tag {
-    left: 18px;
-    bottom: 16px;
+    padding: 5px 10px;
     font-size: 11px;
   }
+}
+.home-secI .test_card__link {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 5px;
+  padding: 7px 14px;
+  border: 1px solid var(--primary);
+  border-radius: 100px;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--primary);
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background 0.25s ease, color 0.25s ease;
+}
+@media only screen and (max-width: 420px) {
+  .home-secI .test_card__link {
+    padding: 6px 11px;
+    font-size: 11px;
+  }
+}
+.home-secI .test_card__link svg {
+  width: 13px;
+  height: 13px;
+  transition: transform 0.25s ease;
+}
+.home-secI .test_card__link:hover {
+  background: var(--primary);
+  color: var(--white);
+}
+.home-secI .test_card__link:hover svg {
+  transform: translate(2px, -2px);
 }
 
 .about-secE {

@@ -40,10 +40,10 @@
             ABOUT MANUFACTURING &amp; EXPORT
           </span>
 
-          <h3>
+          <h2>
             Make Your Manufacturing Business Easier<br />
             <span>To Discover, Understand &amp; Trust.</span>
-          </h3>
+          </h2>
 
         </div>
 
@@ -735,9 +735,10 @@
               Start Your Project <i>↗</i>
             </button>
 
-            <a href="#mfgSolutions" class="btn btn-outline-white">
-              Explore Solutions <i>↗</i>
-            </a>
+            @if ($general->whatsapp_url)
+    <a href="{{ $general->whatsapp_url }}" target="_blank" rel="noopener" aria-label="WhatsApp" class="btn btn-outline-white">Chat on WhatsApp</a>
+@endif
+
 
           </div>
 

@@ -68,10 +68,10 @@
               </div>
             </div>
 
-            <a href="#graphic-services" class="btn btn-outline-black">
+            <button type="button" data-model=".enquire-pop" class="btn btn-outline-black">
               Discover Our Creative Approach
               <i>↗</i>
-            </a>
+            </button>
           </div>
 
           <!-- RIGHT CREATIVE COMPOSITION -->
@@ -527,14 +527,15 @@
             </p>
 
             <div class="androidCta-actions">
-              <a href="#contact" class="btn btn-black">
+              <button type="button" data-model=".enquire-pop" class="btn btn-black">
                 Start Your Design Project
                 <i>↗</i>
-              </a>
+              </button>
 
-              <a href="javascript:void(0)" class="btn btn-outline-black" data-model=".enquire-pop">
-                Discuss Your Idea
-              </a>
+            @if ($general->whatsapp_url)
+    <a href="{{ $general->whatsapp_url }}" target="_blank" rel="noopener" aria-label="WhatsApp" class="btn btn-outline-black">Chat on WhatsApp</a>
+@endif
+
             </div>
           </div>
 
@@ -579,7 +580,7 @@
 
           <!-- Retail, E-Commerce & D2C -->
           <li>
-            <a href="{{ route('retail-E-Commerce-D2C') }}">
+            <a href="{{ route('retail-e-commerce-d2c') }}">
               <img src="{{ asset('assets/images/website/retail.jpg')}}" alt="Retail and e-commerce business" loading="lazy" />
 
               <span class="secH-name">Retail, E-Commerce &amp; D2C</span>
@@ -591,7 +592,7 @@
 
           <!-- Real Estate -->
           <li>
-            <a href="{{ route('real-state') }}">
+            <a href="{{ route('real-estate-industry') }}">
               <img src="{{ asset('assets/images/website/realstate.jpg')}}" alt="Real estate business" loading="lazy" />
 
               <span class="secH-name">Real Estate</span>
@@ -617,7 +618,7 @@
 
           <!-- NGO & Non-Profits -->
           <li>
-            <a href="{{ route('NGO-Non-Profits') }}">
+            <a href="{{ route('ngo-non-profits') }}">
               <img src="{{ asset('assets/images/website/ngo.jpg')}}" alt="NGO and non-profit organisation" loading="lazy" />
 
               <span class="secH-name">NGO &amp; Non-Profits</span>
@@ -790,9 +791,9 @@
             </ul>
 
             <div class="ecomPackage-actions">
-              <a href="javascript:void(0)" class="btn btn-black">
+              <button type="button" class="btn btn-black" data-model=".enquire-pop">
                 View Package Details <i>↗</i>
-              </a>
+              </button>
 
               <button type="button" class="btn btn-outline-black" data-model=".enquire-pop">
                 Discuss Your Design Requirements
@@ -833,7 +834,10 @@
             <button class="btn btn-white" data-model=".enquire-pop">
               Get a Free Design Sample <i>↗</i>
             </button>
-            <a href="javascript:void(0)" class="btn btn-outline-white">Let's Talk About Your Design <i>↗</i></a>
+            @if ($general->whatsapp_url)
+    <a href="{{ $general->whatsapp_url }}" target="_blank" rel="noopener" aria-label="WhatsApp" class="btn btn-outline-white">Chat on WhatsApp</a>
+@endif
+
           </div>
         </div>
       </div>

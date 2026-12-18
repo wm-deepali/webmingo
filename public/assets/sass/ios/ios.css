@@ -1939,19 +1939,29 @@
 .secC .swiper-wrapped .swiper-group {
   position: absolute;
   width: 100%;
-  top: 28.125cqw;
+  top: 50%;
   display: flex;
   justify-content: space-between;
   z-index: 11;
 }
 @media only screen and (max-width: 991px) {
   .secC .swiper-wrapped .swiper-group {
-    top: 31.25cqw;
+    top: 45%;
+  }
+}
+@media only screen and (max-width: 767px) {
+  .secC .swiper-wrapped .swiper-group {
+    top: 42%;
   }
 }
 @media only screen and (max-width: 540px) {
   .secC .swiper-wrapped .swiper-group {
-    top: 37.5cqw;
+    top: 38%;
+  }
+}
+@media only screen and (max-width: 400px) {
+  .secC .swiper-wrapped .swiper-group {
+    top: 36%;
   }
 }
 .secC .swiper-wrapped .swiper-group button {

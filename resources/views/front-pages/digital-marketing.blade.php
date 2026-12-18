@@ -736,7 +736,7 @@
             <button class="btn btn-white" data-model=".enquire-pop">
               Get Your Free Audit <i>↗</i>
             </button>
-            <a href="#marketing-results" class="btn btn-outline-white">View Our Work <i>↗</i></a>
+            <a href="{{ route('our-works') }}" class="btn btn-outline-white">View Our Work <i>↗</i></a>
           </div>
         </div>
       </div>

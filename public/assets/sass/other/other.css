@@ -11,127 +11,181 @@
     left: 100%;
   }
 }
-.privacy-secA {
+.privacy-secA, .legal-page {
   margin-top: calc(var(--headerheight) + 40px);
-  padding: 0 0 65px;
-}
-.privacy-secA .website-content .heading {
-  text-align: left;
-  font-size: 36px;
-  margin-bottom: 25px;
-  color: var(--black);
-  font-family: "Poppins";
-  font-weight: 700;
-  width: 100%;
-  max-width: 100%;
+  padding: 0 0 80px;
 }
 @media only screen and (max-width: 675px) {
-  .privacy-secA .website-content .heading {
+  .privacy-secA, .legal-page {
+    padding: 0 0 50px;
+  }
+}
+.privacy-secA .website-content, .privacy-secA.legal-page > .container, .legal-page .website-content, .legal-page.legal-page > .container {
+  position: relative;
+  background: #fff;
+  border-radius: 24px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.06);
+  padding: 55px 60px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+@media only screen and (max-width: 991px) {
+  .privacy-secA .website-content, .privacy-secA.legal-page > .container, .legal-page .website-content, .legal-page.legal-page > .container {
+    padding: 40px 35px;
+  }
+}
+@media only screen and (max-width: 675px) {
+  .privacy-secA .website-content, .privacy-secA.legal-page > .container, .legal-page .website-content, .legal-page.legal-page > .container {
+    padding: 28px 20px;
+    border-radius: 16px;
+  }
+}
+.privacy-secA .website-content h1, .privacy-secA .website-content h2, .privacy-secA .website-content h3, .privacy-secA .website-content h4, .privacy-secA .website-content h5, .privacy-secA .website-content h6, .privacy-secA.legal-page > .container h1, .privacy-secA.legal-page > .container h2, .privacy-secA.legal-page > .container h3, .privacy-secA.legal-page > .container h4, .privacy-secA.legal-page > .container h5, .privacy-secA.legal-page > .container h6, .legal-page .website-content h1, .legal-page .website-content h2, .legal-page .website-content h3, .legal-page .website-content h4, .legal-page .website-content h5, .legal-page .website-content h6, .legal-page.legal-page > .container h1, .legal-page.legal-page > .container h2, .legal-page.legal-page > .container h3, .legal-page.legal-page > .container h4, .legal-page.legal-page > .container h5, .legal-page.legal-page > .container h6 {
+  font-family: "Poppins";
+  font-size: 28px;
+  line-height: 1.3;
+  color: var(--black);
+}
+@media only screen and (max-width: 991px) {
+  .privacy-secA .website-content h1, .privacy-secA .website-content h2, .privacy-secA .website-content h3, .privacy-secA .website-content h4, .privacy-secA .website-content h5, .privacy-secA .website-content h6, .privacy-secA.legal-page > .container h1, .privacy-secA.legal-page > .container h2, .privacy-secA.legal-page > .container h3, .privacy-secA.legal-page > .container h4, .privacy-secA.legal-page > .container h5, .privacy-secA.legal-page > .container h6, .legal-page .website-content h1, .legal-page .website-content h2, .legal-page .website-content h3, .legal-page .website-content h4, .legal-page .website-content h5, .legal-page .website-content h6, .legal-page.legal-page > .container h1, .legal-page.legal-page > .container h2, .legal-page.legal-page > .container h3, .legal-page.legal-page > .container h4, .legal-page.legal-page > .container h5, .legal-page.legal-page > .container h6 {
     font-size: 26px;
   }
 }
-.privacy-secA .website-content h2 {
-  font-size: 28px;
-  font-weight: 500;
-}
-.privacy-secA .website-content h3 {
-  font-size: 24px;
-  font-weight: 500;
-}
-.privacy-secA .website-content h4 {
-  font-size: 20px;
-  font-weight: 500;
-}
-.privacy-secA .website-content h5 {
-  font-size: 17px;
-}
-.privacy-secA .website-content h6 {
-  font-size: 15px;
-}
-.privacy-secA .website-content h2, .privacy-secA .website-content h3, .privacy-secA .website-content h4 {
-  margin: 40px 0 15px;
-}
-.privacy-secA .website-content h5, .privacy-secA .website-content h6 {
-  margin: 30px 0 15px;
-}
-.privacy-secA .website-content h1, .privacy-secA .website-content h2, .privacy-secA .website-content h3, .privacy-secA .website-content h4, .privacy-secA .website-content h5, .privacy-secA .website-content h6 {
-  font-family: "Poppins";
-}
-.privacy-secA .website-content p, .privacy-secA .website-content li {
-  color: var(--text);
-  text-align: left;
-}
-.privacy-secA .website-content a {
-  color: #000000;
-}
-.privacy-secA .website-content a:hover {
-  text-decoration: underline;
-}
-.privacy-secA .website-content p {
-  margin-bottom: 20px;
-}
-.privacy-secA .website-content ul {
-  margin-bottom: 20px;
-  padding-left: 35px;
-}
-.privacy-secA .website-content ul li {
-  position: relative;
-  padding-left: 35px;
-  font-family: "Poppins";
-}
-.privacy-secA .website-content ul li:not(:last-child) {
-  margin-bottom: 6px;
-}
-.privacy-secA .website-content ul li::before {
-  content: "";
-  position: absolute;
-  top: 8px;
-  left: 0;
-  width: 10px;
-  aspect-ratio: 1;
-  border-radius: 50%;
-  background: var(--primary);
-}
-
-@media (max-width: 675px) {
-  .privacy-secA {
-    padding: 0 0 45px;
-  }
-}
-@media (max-width: 991px) {
-  .privacy-secA .website-content h1 {
-    font-size: 42px;
-  }
-}
-@media (max-width: 675px) {
-  .privacy-secA .website-content h1 {
-    font-size: 34px;
-  }
-}
-@media (max-width: 520px) {
-  .privacy-secA .website-content h1 {
-    font-size: 28px;
-  }
-}
-@media (max-width: 675px) {
-  .privacy-secA .website-content h2 {
+@media only screen and (max-width: 675px) {
+  .privacy-secA .website-content h1, .privacy-secA .website-content h2, .privacy-secA .website-content h3, .privacy-secA .website-content h4, .privacy-secA .website-content h5, .privacy-secA .website-content h6, .privacy-secA.legal-page > .container h1, .privacy-secA.legal-page > .container h2, .privacy-secA.legal-page > .container h3, .privacy-secA.legal-page > .container h4, .privacy-secA.legal-page > .container h5, .privacy-secA.legal-page > .container h6, .legal-page .website-content h1, .legal-page .website-content h2, .legal-page .website-content h3, .legal-page .website-content h4, .legal-page .website-content h5, .legal-page .website-content h6, .legal-page.legal-page > .container h1, .legal-page.legal-page > .container h2, .legal-page.legal-page > .container h3, .legal-page.legal-page > .container h4, .legal-page.legal-page > .container h5, .legal-page.legal-page > .container h6 {
     font-size: 22px;
   }
 }
-@media (max-width: 675px) {
-  .privacy-secA .website-content h3 {
-    font-size: 21px;
+@media only screen and (max-width: 520px) {
+  .privacy-secA .website-content h1, .privacy-secA .website-content h2, .privacy-secA .website-content h3, .privacy-secA .website-content h4, .privacy-secA .website-content h5, .privacy-secA .website-content h6, .privacy-secA.legal-page > .container h1, .privacy-secA.legal-page > .container h2, .privacy-secA.legal-page > .container h3, .privacy-secA.legal-page > .container h4, .privacy-secA.legal-page > .container h5, .privacy-secA.legal-page > .container h6, .legal-page .website-content h1, .legal-page .website-content h2, .legal-page .website-content h3, .legal-page .website-content h4, .legal-page .website-content h5, .legal-page .website-content h6, .legal-page.legal-page > .container h1, .legal-page.legal-page > .container h2, .legal-page.legal-page > .container h3, .legal-page.legal-page > .container h4, .legal-page.legal-page > .container h5, .legal-page.legal-page > .container h6 {
+    font-size: 20px;
   }
 }
-@media (max-width: 675px) {
-  .privacy-secA .website-content ul {
-    padding-left: 10px;
+.privacy-secA .website-content .heading, .privacy-secA .website-content h1, .privacy-secA.legal-page > .container .heading, .privacy-secA.legal-page > .container h1, .legal-page .website-content .heading, .legal-page .website-content h1, .legal-page.legal-page > .container .heading, .legal-page.legal-page > .container h1 {
+  position: relative;
+  text-align: left;
+  font-size: 36px;
+  font-weight: 700;
+  width: 100%;
+  max-width: 100%;
+  margin-bottom: 35px;
+}
+@media only screen and (max-width: 991px) {
+  .privacy-secA .website-content .heading, .privacy-secA .website-content h1, .privacy-secA.legal-page > .container .heading, .privacy-secA.legal-page > .container h1, .legal-page .website-content .heading, .legal-page .website-content h1, .legal-page.legal-page > .container .heading, .legal-page.legal-page > .container h1 {
+    font-size: 32px;
   }
 }
-@media (max-width: 675px) {
-  .privacy-secA .website-content ul li {
+@media only screen and (max-width: 675px) {
+  .privacy-secA .website-content .heading, .privacy-secA .website-content h1, .privacy-secA.legal-page > .container .heading, .privacy-secA.legal-page > .container h1, .legal-page .website-content .heading, .legal-page .website-content h1, .legal-page.legal-page > .container .heading, .legal-page.legal-page > .container h1 {
+    font-size: 28px;
+    margin-bottom: 25px;
+  }
+}
+@media only screen and (max-width: 520px) {
+  .privacy-secA .website-content .heading, .privacy-secA .website-content h1, .privacy-secA.legal-page > .container .heading, .privacy-secA.legal-page > .container h1, .legal-page .website-content .heading, .legal-page .website-content h1, .legal-page.legal-page > .container .heading, .legal-page.legal-page > .container h1 {
+    font-size: 24px;
+  }
+}
+.privacy-secA .website-content h2, .privacy-secA.legal-page > .container h2, .legal-page .website-content h2, .legal-page.legal-page > .container h2 {
+  font-weight: 600;
+  margin: 45px 0 18px;
+}
+@media only screen and (max-width: 675px) {
+  .privacy-secA .website-content h2, .privacy-secA.legal-page > .container h2, .legal-page .website-content h2, .legal-page.legal-page > .container h2 {
+    margin: 32px 0 14px;
+  }
+}
+.privacy-secA .website-content h3, .privacy-secA .website-content h4, .privacy-secA.legal-page > .container h3, .privacy-secA.legal-page > .container h4, .legal-page .website-content h3, .legal-page .website-content h4, .legal-page.legal-page > .container h3, .legal-page.legal-page > .container h4 {
+  font-weight: 500;
+  margin: 35px 0 15px;
+}
+@media only screen and (max-width: 675px) {
+  .privacy-secA .website-content h3, .privacy-secA .website-content h4, .privacy-secA.legal-page > .container h3, .privacy-secA.legal-page > .container h4, .legal-page .website-content h3, .legal-page .website-content h4, .legal-page.legal-page > .container h3, .legal-page.legal-page > .container h4 {
+    margin: 28px 0 12px;
+  }
+}
+.privacy-secA .website-content h5, .privacy-secA .website-content h6, .privacy-secA.legal-page > .container h5, .privacy-secA.legal-page > .container h6, .legal-page .website-content h5, .legal-page .website-content h6, .legal-page.legal-page > .container h5, .legal-page.legal-page > .container h6 {
+  font-weight: 500;
+  margin: 28px 0 12px;
+}
+@media only screen and (max-width: 675px) {
+  .privacy-secA .website-content h5, .privacy-secA .website-content h6, .privacy-secA.legal-page > .container h5, .privacy-secA.legal-page > .container h6, .legal-page .website-content h5, .legal-page .website-content h6, .legal-page.legal-page > .container h5, .legal-page.legal-page > .container h6 {
+    margin: 24px 0 10px;
+  }
+}
+.privacy-secA .website-content p, .privacy-secA .website-content span, .privacy-secA .website-content li, .privacy-secA .website-content a, .privacy-secA .website-content strong, .privacy-secA .website-content b, .privacy-secA .website-content em, .privacy-secA .website-content small, .privacy-secA.legal-page > .container p, .privacy-secA.legal-page > .container span, .privacy-secA.legal-page > .container li, .privacy-secA.legal-page > .container a, .privacy-secA.legal-page > .container strong, .privacy-secA.legal-page > .container b, .privacy-secA.legal-page > .container em, .privacy-secA.legal-page > .container small, .legal-page .website-content p, .legal-page .website-content span, .legal-page .website-content li, .legal-page .website-content a, .legal-page .website-content strong, .legal-page .website-content b, .legal-page .website-content em, .legal-page .website-content small, .legal-page.legal-page > .container p, .legal-page.legal-page > .container span, .legal-page.legal-page > .container li, .legal-page.legal-page > .container a, .legal-page.legal-page > .container strong, .legal-page.legal-page > .container b, .legal-page.legal-page > .container em, .legal-page.legal-page > .container small {
+  font-size: 16px;
+  line-height: 1.6;
+}
+@media only screen and (max-width: 540px) {
+  .privacy-secA .website-content p, .privacy-secA .website-content span, .privacy-secA .website-content li, .privacy-secA .website-content a, .privacy-secA .website-content strong, .privacy-secA .website-content b, .privacy-secA .website-content em, .privacy-secA .website-content small, .privacy-secA.legal-page > .container p, .privacy-secA.legal-page > .container span, .privacy-secA.legal-page > .container li, .privacy-secA.legal-page > .container a, .privacy-secA.legal-page > .container strong, .privacy-secA.legal-page > .container b, .privacy-secA.legal-page > .container em, .privacy-secA.legal-page > .container small, .legal-page .website-content p, .legal-page .website-content span, .legal-page .website-content li, .legal-page .website-content a, .legal-page .website-content strong, .legal-page .website-content b, .legal-page .website-content em, .legal-page .website-content small, .legal-page.legal-page > .container p, .legal-page.legal-page > .container span, .legal-page.legal-page > .container li, .legal-page.legal-page > .container a, .legal-page.legal-page > .container strong, .legal-page.legal-page > .container b, .legal-page.legal-page > .container em, .legal-page.legal-page > .container small {
+    font-size: 14px;
+  }
+}
+.privacy-secA .website-content p, .privacy-secA .website-content li, .privacy-secA.legal-page > .container p, .privacy-secA.legal-page > .container li, .legal-page .website-content p, .legal-page .website-content li, .legal-page.legal-page > .container p, .legal-page.legal-page > .container li {
+  color: var(--text);
+  text-align: left;
+}
+.privacy-secA .website-content p, .privacy-secA.legal-page > .container p, .legal-page .website-content p, .legal-page.legal-page > .container p {
+  margin-bottom: 12px;
+}
+.privacy-secA .website-content .lead, .privacy-secA.legal-page > .container .lead, .legal-page .website-content .lead, .legal-page.legal-page > .container .lead {
+  font-weight: 600;
+  font-family: "Poppins";
+  color: var(--black);
+  padding: 16px 22px;
+  border-radius: 12px;
+  background: rgba(0, 0, 0, 0.04);
+}
+@media only screen and (max-width: 675px) {
+  .privacy-secA .website-content .lead, .privacy-secA.legal-page > .container .lead, .legal-page .website-content .lead, .legal-page.legal-page > .container .lead {
+    padding: 12px 16px;
+  }
+}
+.privacy-secA .website-content a, .privacy-secA.legal-page > .container a, .legal-page .website-content a, .legal-page.legal-page > .container a {
+  color: var(--primary);
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.privacy-secA .website-content a:hover, .privacy-secA.legal-page > .container a:hover, .legal-page .website-content a:hover, .legal-page.legal-page > .container a:hover {
+  color: var(--black);
+}
+.privacy-secA .website-content ul, .privacy-secA.legal-page > .container ul, .legal-page .website-content ul, .legal-page.legal-page > .container ul {
+  margin: 0 0 22px;
+  padding: 20px 24px;
+  list-style: none;
+  border-radius: 14px;
+  background: rgba(0, 0, 0, 0.03);
+}
+@media only screen and (max-width: 675px) {
+  .privacy-secA .website-content ul, .privacy-secA.legal-page > .container ul, .legal-page .website-content ul, .legal-page.legal-page > .container ul {
+    padding: 16px 14px;
+  }
+}
+.privacy-secA .website-content ul li, .privacy-secA.legal-page > .container ul li, .legal-page .website-content ul li, .legal-page.legal-page > .container ul li {
+  position: relative;
+  padding-left: 30px;
+  font-family: "Poppins";
+}
+@media only screen and (max-width: 675px) {
+  .privacy-secA .website-content ul li, .privacy-secA.legal-page > .container ul li, .legal-page .website-content ul li, .legal-page.legal-page > .container ul li {
     padding-left: 25px;
   }
+}
+.privacy-secA .website-content ul li:not(:last-child), .privacy-secA.legal-page > .container ul li:not(:last-child), .legal-page .website-content ul li:not(:last-child), .legal-page.legal-page > .container ul li:not(:last-child) {
+  margin-bottom: 10px;
+}
+.privacy-secA .website-content ul li::before, .privacy-secA.legal-page > .container ul li::before, .legal-page .website-content ul li::before, .legal-page.legal-page > .container ul li::before {
+  content: "";
+  position: absolute;
+  top: 11px;
+  left: 0;
+  width: 10px;
+  aspect-ratio: 1;
+  border-radius: 3px;
+  transform: rotate(45deg);
+  background: var(--primary);
 }
 
 .comman-banner {

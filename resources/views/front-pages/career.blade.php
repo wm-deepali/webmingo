@@ -38,7 +38,7 @@
             <span class="eyebrow-line"></span>
             WHY WEB MINGO
           </span>
-          <h3>Build Work That Matters. <span>Grow With People Who Care.</span></h3>
+          <h2>Build Work That Matters. <span>Grow With People Who Care.</span></h2>
           <p>
             We bring together strategy, creativity, technology, and people who
             care about doing meaningful work. Here, your ideas have room to

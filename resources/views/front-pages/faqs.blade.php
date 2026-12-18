@@ -25,10 +25,10 @@
     <section class="indu-secL">
       <div class="container">
         <div class="heading">
-          <h3>
+          <h2>
             Everything You Need to
             <span>Know Before We Get Started.</span>
-          </h3>
+          </h2>
 
           <p>
             Get answers to common questions about our services, development
@@ -109,9 +109,10 @@
               Get FREE Consultation
             </button>
 
-            <a href="javascript:void()" class="btn btn-outline-white">
-              Chat on WhatsApp
-            </a>
+            @if ($general->whatsapp_url)
+    <a href="{{ $general->whatsapp_url }}" target="_blank" rel="noopener" aria-label="WhatsApp" class="btn btn-outline-white">Chat on WhatsApp</a>
+@endif
+
           </div>
         </div>
       </div>

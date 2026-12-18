@@ -17,7 +17,7 @@
               <div class="content">
                 <span class="eyebrow">
                   <span class="eyebrow-line"></span>
-                  WEB DEVELOPMENT & DIGITAL SOLUTIONS
+                  WEBSITE DEVELOPMENT & DIGITAL SOLUTIONS
                 </span>
 
                 <h1>
@@ -35,9 +35,9 @@
                 </h1>
 
                 <p>
-                  Web Mingo designs fast, conversion-focused websites,
-                  eCommerce stores and digital experiences for businesses in
-                  Lucknow and across India.
+                  Web Mingo is a website development company serving businesses in Lucknow, Noida, Delhi NCR, and across India. 
+                  We build fast, user-friendly business websites and e-commerce stores, 
+                  along with digital marketing solutions for businesses worldwide.
                 </p>
 
                 <div class="trust-row">
@@ -104,12 +104,12 @@
                   </div>
                   <div class="meta-divider"></div>
                   <div class="meta-item">
-                    <strong>200+</strong>
+                    <strong>250+</strong>
                     <span>Businesses Served</span>
                   </div>
                   <div class="meta-divider"></div>
                   <div class="meta-item">
-                    <strong>300+</strong>
+                    <strong>400+</strong>
                     <span>Projects Delivered</span>
                   </div>
                   <div class="meta-divider"></div>
@@ -268,10 +268,10 @@
           <div class="heading">
             <span class="sec-label">TRUSTED BY BUSINESSES</span>
 
-            <h3>
+            <h2>
               Building digital experiences for
               <span>ambitious businesses.</span>
-            </h3>
+            </h2>
           </div>
 
           <div class="secA-meta">
@@ -477,18 +477,17 @@
             <h3>Your digital partner from <span>strategy to growth</span></h3>
 
             <p>
-              Web Mingo is a web design and digital solutions company based in
-              Lucknow, India. We help businesses establish, improve and grow
-              their digital presence through strategic design, modern
-              development and performance-focused digital marketing.
+              Web Mingo is a website development and digital solutions company helping businesses build and grow their online presence.
+              We create business websites and e-commerce stores, develop mobile apps, 
+              and provide SEO and digital marketing services tailored to each business's needs.
             </p>
             <p>
-              From a business website or ecommerce store to SEO, paid
-              advertising and custom digital solutions.
+              From your first business website to a more advanced digital platform, we help you choose 
+              the right solution for your goals and support you as your business grows.
             </p>
 
             <div class="btn-group">
-              <a href="javascript:void(0)" class="btn btn-outline-black">
+              <a href="{{ route('about') }}" class="btn btn-outline-black">
                 More About Web Mingo
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16">
                   <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
@@ -496,7 +495,7 @@
                 </svg>
               </a>
 
-              <a href="javascript:void(0)" class="btn btn-black">
+              <a href="javascript:void(0)" data-model=".enquire-pop" class="btn btn-black">
                 Get Started
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16">
                   <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
@@ -562,9 +561,9 @@
               <div class="heading">
                 <h3>Industries <span>We Serve</span></h3>
                 <p>
-                  Webomindapps creates tailored digital solutions across
-                  industries to help businesses improve their online presence
-                  and grow.
+                 Web Mingo creates tailored digital solutions across
+              industries to help businesses improve their online presence
+              and grow.
                 </p>
               </div>
 
@@ -657,7 +656,7 @@
                         <ul class="panel-services">
                           <li>Institute Websites</li>
                           <li>LMS &amp; E-Learning</li>
-                          <li>Admission Forms</li>
+                          <li>Admission Management</li>
                         </ul>
                         <a href="{{ route('education-coaching') }}" class="panel-cta">
                           <span>Explore education solutions</span>
@@ -682,7 +681,7 @@
                           <li>D2C Websites</li>
                           <li>Payments &amp; Orders</li>
                         </ul>
-                        <a href="{{ route('retail-E-Commerce-D2C') }}" class="panel-cta">
+                        <a href="{{ route('retail-e-commerce-d2c') }}" class="panel-cta">
                           <span>Explore retail solutions</span>
                           <em>→</em>
                         </a>
@@ -705,7 +704,7 @@
                           <li>Project Websites</li>
                           <li>Lead Management</li>
                         </ul>
-                        <a href="{{ route('real-state') }}" class="panel-cta">
+                        <a href="{{ route('real-estate-industry') }}" class="panel-cta">
                           <span>Explore real estate solutions</span>
                           <em>→</em>
                         </a>
@@ -751,7 +750,7 @@
                           <li>Donation Platforms</li>
                           <li>Volunteer Forms</li>
                         </ul>
-                        <a href="{{ route('NGO-Non-Profits') }}" class="panel-cta">
+                        <a href="{{ route('ngo-non-profits') }}" class="panel-cta">
                           <span>Explore NGO solutions</span>
                           <em>→</em>
                         </a>
@@ -1024,7 +1023,11 @@
             <button class="btn btn-white" data-model=".enquire-pop">
               Get FREE Consultation
             </button>
-            <a href="javascript:void()" class="btn btn-outline-white">Chat on WhatsApp</a>
+
+             @if ($general->whatsapp_url)
+              <a href="{{ $general->whatsapp_url }}" target="_blank" rel="noopener" aria-label="WhatsApp" class="btn btn-outline-white">Chat on WhatsApp</a>
+             @endif
+           
           </div>
         </div>
       </div>
@@ -1038,10 +1041,10 @@
           </div>
           <div class="home-secB-content">
             <div class="heading">
-              <span class="sec-label">WHY WEB MINGO</span>
+              <span class="sec-label">WHY WE ARE DIFFERENT</span>
               <h3>
-                We build digital experiences that
-                <span> grow businesses.</span>
+                We build digital solution that
+                <span> help businesses grow.</span>
               </h3>
               <p>
                 From strategy to execution, we create digital solutions that
@@ -1058,7 +1061,7 @@
                     delivered
                   </span>
 
-                  <strong> 1.5k<span>+</span> </strong>
+                  <strong> 300<span>+</span> </strong>
                 </div>
 
                 <div class="creative-card">
@@ -1121,7 +1124,7 @@
                       <small>across India & beyond</small>
                     </div>
 
-                    <strong> 5<span>+</span> </strong>
+                    <strong> 10+ years</strong>
                   </div>
                 </div>
               </div>
@@ -1338,7 +1341,8 @@
                         </div>
 
                         <div class="portfolio-card__actions">
-                          <a href="javascript:void()" target="_blank" rel="noopener" class="btn btn-outline-black">
+                            @if ($general->whatsapp_url)
+                          <a href="{{ $general->whatsapp_url }}" target="_blank" rel="noopener" aria-label="WhatsApp" class="btn btn-outline-black">
                             <svg xmlns="http://www.w3.org/2000/svg" width="0.88em" height="1em" viewBox="0 0 448 512">
                               <path d="M0 0h448v512H0z" fill="none"></path>
                               <path fill="currentColor"
@@ -1346,6 +1350,9 @@
                               </path>
                             </svg>
                           </a>
+                          @endif
+
+
 
                           <button type="button" class="btn btn-black" data-model=".enquire-pop">
                             Get a Quote
@@ -1377,8 +1384,8 @@
                         </div>
 
                         <div class="portfolio-card__actions">
-                          <a href="javascript:void()" target="_blank" rel="noopener" class="btn btn-outline-black"
-                            aria-label="Visit Indo Tours & Adventures website">
+                           @if ($general->whatsapp_url)
+                          <a href="{{ $general->whatsapp_url }}" target="_blank" rel="noopener" aria-label="WhatsApp" class="btn btn-outline-black">
                             <svg xmlns="http://www.w3.org/2000/svg" width="0.88em" height="1em" viewBox="0 0 448 512">
                               <path d="M0 0h448v512H0z" fill="none"></path>
                               <path fill="currentColor"
@@ -1386,6 +1393,7 @@
                               </path>
                             </svg>
                           </a>
+                          @endif
 
                           <button type="button" class="btn btn-black" data-model=".enquire-pop">
                             Get a Quote
@@ -1416,7 +1424,8 @@
                         </div>
 
                         <div class="portfolio-card__actions">
-                          <a href="javascript:void()" target="_blank" rel="noopener" class="btn btn-outline-black">
+                           @if ($general->whatsapp_url)
+                          <a href="{{ $general->whatsapp_url }}" target="_blank" rel="noopener" aria-label="WhatsApp" class="btn btn-outline-black">
                             <svg xmlns="http://www.w3.org/2000/svg" width="0.88em" height="1em" viewBox="0 0 448 512">
                               <path d="M0 0h448v512H0z" fill="none"></path>
                               <path fill="currentColor"
@@ -1424,6 +1433,7 @@
                               </path>
                             </svg>
                           </a>
+                          @endif
 
                           <button type="button" class="btn btn-black" data-model=".enquire-pop">
                             Get a Quote
@@ -1452,7 +1462,8 @@
                         </div>
 
                         <div class="portfolio-card__actions">
-                          <a href="javascript:void()" target="_blank" rel="noopener" class="btn btn-outline-black">
+                           @if ($general->whatsapp_url)
+                          <a href="{{ $general->whatsapp_url }}" target="_blank" rel="noopener" aria-label="WhatsApp" class="btn btn-outline-black">
                             <svg xmlns="http://www.w3.org/2000/svg" width="0.88em" height="1em" viewBox="0 0 448 512">
                               <path d="M0 0h448v512H0z" fill="none"></path>
                               <path fill="currentColor"
@@ -1460,6 +1471,7 @@
                               </path>
                             </svg>
                           </a>
+                          @endif
 
                           <button type="button" class="btn btn-black" data-model=".enquire-pop">
                             Get a Quote
@@ -1514,7 +1526,8 @@
                         </div>
 
                         <div class="portfolio-card__actions">
-                          <a href="javascript:void()" target="_blank" rel="noopener" class="btn btn-outline-black">
+                          @if ($general->whatsapp_url)
+                          <a href="{{ $general->whatsapp_url }}" target="_blank" rel="noopener" aria-label="WhatsApp" class="btn btn-outline-black">
                             <svg xmlns="http://www.w3.org/2000/svg" width="0.88em" height="1em" viewBox="0 0 448 512">
                               <path d="M0 0h448v512H0z" fill="none"></path>
                               <path fill="currentColor"
@@ -1522,6 +1535,7 @@
                               </path>
                             </svg>
                           </a>
+                          @endif
 
                           <button type="button" class="btn btn-black" data-model=".enquire-pop">
                             Get a Quote
@@ -1553,7 +1567,8 @@
                         </div>
 
                         <div class="portfolio-card__actions">
-                          <a href="javascript:void()" target="_blank" rel="noopener" class="btn btn-outline-black">
+                            @if ($general->whatsapp_url)
+                          <a href="{{ $general->whatsapp_url }}" target="_blank" rel="noopener" aria-label="WhatsApp" class="btn btn-outline-black">
                             <svg xmlns="http://www.w3.org/2000/svg" width="0.88em" height="1em" viewBox="0 0 448 512">
                               <path d="M0 0h448v512H0z" fill="none"></path>
                               <path fill="currentColor"
@@ -1561,6 +1576,7 @@
                               </path>
                             </svg>
                           </a>
+                          @endif
                           <button type="button" class="btn btn-black" data-model=".enquire-pop">
                             Get a Quote
                           </button>
@@ -1589,7 +1605,8 @@
                         </div>
 
                         <div class="portfolio-card__actions">
-                          <a href="javascript:void()" target="_blank" rel="noopener" class="btn btn-outline-black">
+                            @if ($general->whatsapp_url)
+                          <a href="{{ $general->whatsapp_url }}" target="_blank" rel="noopener" aria-label="WhatsApp" class="btn btn-outline-black">
                             <svg xmlns="http://www.w3.org/2000/svg" width="0.88em" height="1em" viewBox="0 0 448 512">
                               <path d="M0 0h448v512H0z" fill="none"></path>
                               <path fill="currentColor"
@@ -1597,6 +1614,7 @@
                               </path>
                             </svg>
                           </a>
+                          @endif
 
                           <button type="button" class="btn btn-black" data-model=".enquire-pop">
                             Get a Quote
@@ -1628,7 +1646,8 @@
                         </div>
 
                         <div class="portfolio-card__actions">
-                          <a href="javascript:void()" target="_blank" rel="noopener" class="btn btn-outline-black">
+                            @if ($general->whatsapp_url)
+                          <a href="{{ $general->whatsapp_url }}" target="_blank" rel="noopener" aria-label="WhatsApp" class="btn btn-outline-black">
                             <svg xmlns="http://www.w3.org/2000/svg" width="0.88em" height="1em" viewBox="0 0 448 512">
                               <path d="M0 0h448v512H0z" fill="none"></path>
                               <path fill="currentColor"
@@ -1636,6 +1655,7 @@
                               </path>
                             </svg>
                           </a>
+                          @endif
 
                           <button type="button" class="btn btn-black" data-model=".enquire-pop">
                             Get a Quote
@@ -1688,7 +1708,8 @@
                         </div>
 
                         <div class="portfolio-card__actions">
-                          <a href="javascript:void()" target="_blank" rel="noopener" class="btn btn-outline-black">
+                            @if ($general->whatsapp_url)
+                          <a href="{{ $general->whatsapp_url }}" target="_blank" rel="noopener" aria-label="WhatsApp" class="btn btn-outline-black">
                             <svg xmlns="http://www.w3.org/2000/svg" width="0.88em" height="1em" viewBox="0 0 448 512">
                               <path d="M0 0h448v512H0z" fill="none"></path>
                               <path fill="currentColor"
@@ -1696,6 +1717,7 @@
                               </path>
                             </svg>
                           </a>
+                          @endif
 
                           <button type="button" class="btn btn-black" data-model=".enquire-pop">
                             Get a Quote
@@ -1724,7 +1746,8 @@
                         </div>
 
                         <div class="portfolio-card__actions">
-                          <a href="javascript:void()" target="_blank" rel="noopener" class="btn btn-outline-black">
+                           @if ($general->whatsapp_url)
+                          <a href="{{ $general->whatsapp_url }}" target="_blank" rel="noopener" aria-label="WhatsApp" class="btn btn-outline-black">
                             <svg xmlns="http://www.w3.org/2000/svg" width="0.88em" height="1em" viewBox="0 0 448 512">
                               <path d="M0 0h448v512H0z" fill="none"></path>
                               <path fill="currentColor"
@@ -1732,6 +1755,7 @@
                               </path>
                             </svg>
                           </a>
+                          @endif
 
                           <button type="button" class="btn btn-black" data-model=".enquire-pop">
                             Get a Quote
@@ -1760,7 +1784,8 @@
                         </div>
 
                         <div class="portfolio-card__actions">
-                          <a href="javascript:void()" target="_blank" rel="noopener" class="btn btn-outline-black">
+                           @if ($general->whatsapp_url)
+                          <a href="{{ $general->whatsapp_url }}" target="_blank" rel="noopener" aria-label="WhatsApp" class="btn btn-outline-black">
                             <svg xmlns="http://www.w3.org/2000/svg" width="0.88em" height="1em" viewBox="0 0 448 512">
                               <path d="M0 0h448v512H0z" fill="none"></path>
                               <path fill="currentColor"
@@ -1768,6 +1793,7 @@
                               </path>
                             </svg>
                           </a>
+                          @endif
 
                           <button type="button" class="btn btn-black" data-model=".enquire-pop">
                             Get a Quote
@@ -1820,7 +1846,8 @@
                         </div>
 
                         <div class="portfolio-card__actions">
-                          <a href="javascript:void()" target="_blank" rel="noopener" class="btn btn-outline-black">
+                            @if ($general->whatsapp_url)
+                          <a href="{{ $general->whatsapp_url }}" target="_blank" rel="noopener" aria-label="WhatsApp" class="btn btn-outline-black">
                             <svg xmlns="http://www.w3.org/2000/svg" width="0.88em" height="1em" viewBox="0 0 448 512">
                               <path d="M0 0h448v512H0z" fill="none"></path>
                               <path fill="currentColor"
@@ -1828,6 +1855,7 @@
                               </path>
                             </svg>
                           </a>
+                          @endif
 
                           <button type="button" class="btn btn-black" data-model=".enquire-pop">
                             Get a Quote
@@ -1857,7 +1885,8 @@
                         </div>
 
                         <div class="portfolio-card__actions">
-                          <a href="javascript:void()" target="_blank" rel="noopener" class="btn btn-outline-black">
+                           @if ($general->whatsapp_url)
+                          <a href="{{ $general->whatsapp_url }}" target="_blank" rel="noopener" aria-label="WhatsApp" class="btn btn-outline-black">
                             <svg xmlns="http://www.w3.org/2000/svg" width="0.88em" height="1em" viewBox="0 0 448 512">
                               <path d="M0 0h448v512H0z" fill="none"></path>
                               <path fill="currentColor"
@@ -1865,6 +1894,7 @@
                               </path>
                             </svg>
                           </a>
+                          @endif
 
                           <button type="button" class="btn btn-black" data-model=".enquire-pop">
                             Get a Quote
@@ -1894,7 +1924,8 @@
                         </div>
 
                         <div class="portfolio-card__actions">
-                          <a href="javascript:void()" target="_blank" rel="noopener" class="btn btn-outline-black">
+                           @if ($general->whatsapp_url)
+                          <a href="{{ $general->whatsapp_url }}" target="_blank" rel="noopener" aria-label="WhatsApp" class="btn btn-outline-black">
                             <svg xmlns="http://www.w3.org/2000/svg" width="0.88em" height="1em" viewBox="0 0 448 512">
                               <path d="M0 0h448v512H0z" fill="none"></path>
                               <path fill="currentColor"
@@ -1902,6 +1933,7 @@
                               </path>
                             </svg>
                           </a>
+                          @endif
 
                           <button type="button" class="btn btn-black" data-model=".enquire-pop">
                             Get a Quote
@@ -1956,8 +1988,8 @@
                         </div>
 
                         <div class="portfolio-card__actions">
-                          <a href="javascript:void()" target="_blank" rel="noopener" class="btn btn-outline-black"
-                            aria-label="Visit Prakash Prabhaw News website">
+                            @if ($general->whatsapp_url)
+                          <a href="{{ $general->whatsapp_url }}" target="_blank" rel="noopener" aria-label="WhatsApp" class="btn btn-outline-black">
                             <svg xmlns="http://www.w3.org/2000/svg" width="0.88em" height="1em" viewBox="0 0 448 512">
                               <path d="M0 0h448v512H0z" fill="none"></path>
                               <path fill="currentColor"
@@ -1965,6 +1997,7 @@
                               </path>
                             </svg>
                           </a>
+                          @endif
 
                           <button type="button" class="btn btn-black" data-model=".enquire-pop">
                             Get a Quote
@@ -1992,8 +2025,8 @@
                         </div>
 
                         <div class="portfolio-card__actions">
-                          <a href="javascript:void()" target="_blank" rel="noopener" class="btn btn-outline-black"
-                            aria-label="Visit Tejyug News website">
+                          @if ($general->whatsapp_url)
+                          <a href="{{ $general->whatsapp_url }}" target="_blank" rel="noopener" aria-label="WhatsApp" class="btn btn-outline-black">
                             <svg xmlns="http://www.w3.org/2000/svg" width="0.88em" height="1em" viewBox="0 0 448 512">
                               <path d="M0 0h448v512H0z" fill="none"></path>
                               <path fill="currentColor"
@@ -2001,6 +2034,7 @@
                               </path>
                             </svg>
                           </a>
+                          @endif
 
                           <button type="button" class="btn btn-black" data-model=".enquire-pop">
                             Get a Quote
@@ -2055,8 +2089,8 @@
                         </div>
 
                         <div class="portfolio-card__actions">
-                          <a href="javascript:void()" target="_blank" rel="noopener" class="btn btn-outline-black"
-                            aria-label="Visit Help The Children website">
+                            @if ($general->whatsapp_url)
+                          <a href="{{ $general->whatsapp_url }}" target="_blank" rel="noopener" aria-label="WhatsApp" class="btn btn-outline-black">
                             <svg xmlns="http://www.w3.org/2000/svg" width="0.88em" height="1em" viewBox="0 0 448 512">
                               <path d="M0 0h448v512H0z" fill="none"></path>
                               <path fill="currentColor"
@@ -2064,6 +2098,7 @@
                               </path>
                             </svg>
                           </a>
+                          @endif
 
                           <button type="button" class="btn btn-black" data-model=".enquire-pop">
                             Get a Quote
@@ -2095,8 +2130,8 @@
                         </div>
 
                         <div class="portfolio-card__actions">
-                          <a href="https://your-live-site-url.com" target="_blank" rel="noopener"
-                            class="btn btn-outline-black" aria-label="Visit Smile Child Care Foundation website">
+                           @if ($general->whatsapp_url)
+                          <a href="{{ $general->whatsapp_url }}" target="_blank" rel="noopener" aria-label="WhatsApp" class="btn btn-outline-black">
                             <svg xmlns="http://www.w3.org/2000/svg" width="0.88em" height="1em" viewBox="0 0 448 512">
                               <path d="M0 0h448v512H0z" fill="none"></path>
                               <path fill="currentColor"
@@ -2104,6 +2139,7 @@
                               </path>
                             </svg>
                           </a>
+                          @endif
 
                           <button type="button" class="btn btn-black" data-model=".enquire-pop">
                             Get a Quote
@@ -2132,8 +2168,8 @@
                         </div>
 
                         <div class="portfolio-card__actions">
-                          <a href="https://your-live-site-url.com" target="_blank" rel="noopener"
-                            class="btn btn-outline-black" aria-label="Visit Smile Foundation website">
+                           @if ($general->whatsapp_url)
+                          <a href="{{ $general->whatsapp_url }}" target="_blank" rel="noopener" aria-label="WhatsApp" class="btn btn-outline-black">
                             <svg xmlns="http://www.w3.org/2000/svg" width="0.88em" height="1em" viewBox="0 0 448 512">
                               <path d="M0 0h448v512H0z" fill="none"></path>
                               <path fill="currentColor"
@@ -2141,6 +2177,7 @@
                               </path>
                             </svg>
                           </a>
+                          @endif
 
                           <button type="button" class="btn btn-black" data-model=".enquire-pop">
                             Get a Quote
@@ -2191,7 +2228,8 @@
                         </div>
 
                         <div class="portfolio-card__actions">
-                          <a href="javascript:void()" target="_blank" rel="noopener" class="btn btn-outline-black">
+                            @if ($general->whatsapp_url)
+                          <a href="{{ $general->whatsapp_url }}" target="_blank" rel="noopener" aria-label="WhatsApp" class="btn btn-outline-black">
                             <svg xmlns="http://www.w3.org/2000/svg" width="0.88em" height="1em" viewBox="0 0 448 512">
                               <path d="M0 0h448v512H0z" fill="none"></path>
                               <path fill="currentColor"
@@ -2199,6 +2237,7 @@
                               </path>
                             </svg>
                           </a>
+                          @endif
 
                           <button type="button" class="btn btn-black" data-model=".enquire-pop">
                             Get a Quote
@@ -2226,7 +2265,8 @@
                         </div>
 
                         <div class="portfolio-card__actions">
-                          <a href="javascript:void()" target="_blank" rel="noopener" class="btn btn-outline-black">
+                          @if ($general->whatsapp_url)
+                          <a href="{{ $general->whatsapp_url }}" target="_blank" rel="noopener" aria-label="WhatsApp" class="btn btn-outline-black">
                             <svg xmlns="http://www.w3.org/2000/svg" width="0.88em" height="1em" viewBox="0 0 448 512">
                               <path d="M0 0h448v512H0z" fill="none"></path>
                               <path fill="currentColor"
@@ -2234,6 +2274,7 @@
                               </path>
                             </svg>
                           </a>
+                          @endif
 
                           <button type="button" class="btn btn-black" data-model=".enquire-pop">
                             Get a Quote
@@ -2263,7 +2304,8 @@
                         </div>
 
                         <div class="portfolio-card__actions">
-                          <a href="javascript:void()" target="_blank" rel="noopener" class="btn btn-outline-black">
+                           @if ($general->whatsapp_url)
+                          <a href="{{ $general->whatsapp_url }}" target="_blank" rel="noopener" aria-label="WhatsApp" class="btn btn-outline-black">
                             <svg xmlns="http://www.w3.org/2000/svg" width="0.88em" height="1em" viewBox="0 0 448 512">
                               <path d="M0 0h448v512H0z" fill="none"></path>
                               <path fill="currentColor"
@@ -2271,6 +2313,7 @@
                               </path>
                             </svg>
                           </a>
+                          @endif
 
                           <button type="button" class="btn btn-black" data-model=".enquire-pop">
                             Get a Quote
@@ -2328,7 +2371,7 @@
                   </ul>
                 </div>
 
-                <a href="{{ route('E-Commerce-website-development') }}" class="btn btn-outline-black">
+                <a href="{{ route('e-commerce-website-development') }}" class="btn btn-outline-black">
                   Explore Solutions
                   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
                     <path fill="currentColor"
@@ -2353,12 +2396,12 @@
 
                   <ul class="business-card__features">
                     <li>Course Builder</li>
-                    <li>Live Classes</li>
-                    <li>Test &amp; Assessment</li>
+                    <li>E-Learning & LMS</li>
+                    <li>Test Series &amp; Examinaton</li>
                   </ul>
                 </div>
 
-                <a href="{{ route('E-Learning-LMS-development') }}" class="btn btn-outline-black">
+                <a href="{{ route('e-learning-lms-development') }}" class="btn btn-outline-black">
                   Explore Solutions
                   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
                     <path fill="currentColor"
@@ -2525,219 +2568,320 @@
         </div>
       </div>
     </section>
+
     <section class="home-secI">
-      <div class="container">
-        <div class="heading">
-          <h3>What Our <span>Clients Say</span></h3>
-          <p>
-            We create lasting partnerships through thoughtful design, reliable
-            technology, and measurable digital results.
-          </p>
-        </div>
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+    <symbol id="star-icon" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M12 .587l3.668 7.431 8.204 1.193-5.936 5.788 1.401 8.171L12 19.771l-7.337 3.399 1.401-8.171L.128 9.211l8.204-1.193z" />
+    </symbol>
+    <symbol id="arrow-icon" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8" />
+    </symbol>
+    <symbol id="chevron-icon" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M15 5l-7 7 7 7" />
+    </symbol>
+  </svg>
 
-        <div class="swiper-wrap">
-          <div class="swiper TestimonialSlider">
-            <div class="swiper-wrapper">
-              <!-- TESTIMONIAL 01 -->
-              <div class="swiper-slide">
-                <div class="test_card_group test_card_group--dark">
-                  <div class="test_card test_card--name">
-                    <h5>Rahul Mehta</h5>
-                    <span>Business Owner</span>
-                  </div>
+  <div class="container">
+    <div class="heading">
+      <h3>What Our <span>Clients Say</span></h3>
+      <p>
+        We create lasting partnerships through thoughtful design, reliable
+        technology, and measurable digital results.
+      </p>
+    </div>
 
-                  <div class="test_card">
-                    <div class="test_card__rating">
-                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                        <path fill="currentColor"
-                          d="M12 .587l3.668 7.431 8.204 1.193-5.936 5.788 1.401 8.171L12 19.771l-7.337 3.399 1.401-8.171L.128 9.211l8.204-1.193z" />
-                      </svg>
-                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                        <path fill="currentColor"
-                          d="M12 .587l3.668 7.431 8.204 1.193-5.936 5.788 1.401 8.171L12 19.771l-7.337 3.399 1.401-8.171L.128 9.211l8.204-1.193z" />
-                      </svg>
-                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                        <path fill="currentColor"
-                          d="M12 .587l3.668 7.431 8.204 1.193-5.936 5.788 1.401 8.171L12 19.771l-7.337 3.399 1.401-8.171L.128 9.211l8.204-1.193z" />
-                      </svg>
-                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                        <path fill="currentColor"
-                          d="M12 .587l3.668 7.431 8.204 1.193-5.936 5.788 1.401 8.171L12 19.771l-7.337 3.399 1.401-8.171L.128 9.211l8.204-1.193z" />
-                      </svg>
-                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                        <path fill="currentColor"
-                          d="M12 .587l3.668 7.431 8.204 1.193-5.936 5.788 1.401 8.171L12 19.771l-7.337 3.399 1.401-8.171L.128 9.211l8.204-1.193z" />
-                      </svg>
-                    </div>
-
-                    <p>
-                      "Web Mingo understood our requirements from the
-                      beginning and delivered a website that feels modern,
-                      professional and easy for our customers to use."
-                    </p>
-
-                    <span class="test_card__tag">
-                      " Professional &amp; Reliable "
-                    </span>
-                  </div>
-                </div>
+    <div class="swiper-wrap">
+      <div class="swiper testiSwiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <div class="test_card_group">
+              <div class="test_card test_card--name">
+                <h5>Sumit Kumar</h5>
+                <span>The Exam Time, Delhi</span>
               </div>
-
-              <!-- TESTIMONIAL 02 -->
-              <div class="swiper-slide">
-                <div class="test_card_group">
-                  <div class="test_card">
-                    <div class="test_card__rating">
-                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                        <path fill="currentColor"
-                          d="M12 .587l3.668 7.431 8.204 1.193-5.936 5.788 1.401 8.171L12 19.771l-7.337 3.399 1.401-8.171L.128 9.211l8.204-1.193z" />
-                      </svg>
-                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                        <path fill="currentColor"
-                          d="M12 .587l3.668 7.431 8.204 1.193-5.936 5.788 1.401 8.171L12 19.771l-7.337 3.399 1.401-8.171L.128 9.211l8.204-1.193z" />
-                      </svg>
-                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                        <path fill="currentColor"
-                          d="M12 .587l3.668 7.431 8.204 1.193-5.936 5.788 1.401 8.171L12 19.771l-7.337 3.399 1.401-8.171L.128 9.211l8.204-1.193z" />
-                      </svg>
-                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                        <path fill="currentColor"
-                          d="M12 .587l3.668 7.431 8.204 1.193-5.936 5.788 1.401 8.171L12 19.771l-7.337 3.399 1.401-8.171L.128 9.211l8.204-1.193z" />
-                      </svg>
-                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                        <path fill="currentColor"
-                          d="M12 .587l3.668 7.431 8.204 1.193-5.936 5.788 1.401 8.171L12 19.771l-7.337 3.399 1.401-8.171L.128 9.211l8.204-1.193z" />
-                      </svg>
-                    </div>
-
-                    <p>
-                      "The team helped us improve both the design and overall
-                      user experience. Communication was smooth and every
-                      detail was handled professionally."
-                    </p>
-
-                    <span class="test_card__tag">
-                      " Smooth Experience "
-                    </span>
-                  </div>
-
-                  <div class="test_card test_card--name">
-                    <h5>Priya Sharma</h5>
-                    <span>Marketing Manager</span>
-                  </div>
+              <div class="test_card">
+                <div class="test_card__rating">
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
                 </div>
-              </div>
-
-              <!-- TESTIMONIAL 03 -->
-              <div class="swiper-slide">
-                <div class="test_card_group test_card_group--dark">
-                  <div class="test_card test_card--name">
-                    <h5>Arjun Kapoor</h5>
-                    <span>Founder &amp; Director</span>
-                  </div>
-
-                  <div class="test_card">
-                    <div class="test_card__rating">
-                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                        <path fill="currentColor"
-                          d="M12 .587l3.668 7.431 8.204 1.193-5.936 5.788 1.401 8.171L12 19.771l-7.337 3.399 1.401-8.171L.128 9.211l8.204-1.193z" />
-                      </svg>
-                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                        <path fill="currentColor"
-                          d="M12 .587l3.668 7.431 8.204 1.193-5.936 5.788 1.401 8.171L12 19.771l-7.337 3.399 1.401-8.171L.128 9.211l8.204-1.193z" />
-                      </svg>
-                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                        <path fill="currentColor"
-                          d="M12 .587l3.668 7.431 8.204 1.193-5.936 5.788 1.401 8.171L12 19.771l-7.337 3.399 1.401-8.171L.128 9.211l8.204-1.193z" />
-                      </svg>
-                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                        <path fill="currentColor"
-                          d="M12 .587l3.668 7.431 8.204 1.193-5.936 5.788 1.401 8.171L12 19.771l-7.337 3.399 1.401-8.171L.128 9.211l8.204-1.193z" />
-                      </svg>
-                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                        <path fill="currentColor"
-                          d="M12 .587l3.668 7.431 8.204 1.193-5.936 5.788 1.401 8.171L12 19.771l-7.337 3.399 1.401-8.171L.128 9.211l8.204-1.193z" />
-                      </svg>
-                    </div>
-
-                    <p>
-                      "From development to SEO, Web Mingo helped us bring
-                      different parts of our digital presence together into
-                      one clear and effective experience."
-                    </p>
-
-                    <span class="test_card__tag"> " Built for Growth " </span>
-                  </div>
-                </div>
-              </div>
-
-              <!-- TESTIMONIAL 02 -->
-              <div class="swiper-slide">
-                <div class="test_card_group">
-                  <div class="test_card">
-                    <div class="test_card__rating">
-                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                        <path fill="currentColor"
-                          d="M12 .587l3.668 7.431 8.204 1.193-5.936 5.788 1.401 8.171L12 19.771l-7.337 3.399 1.401-8.171L.128 9.211l8.204-1.193z" />
-                      </svg>
-                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                        <path fill="currentColor"
-                          d="M12 .587l3.668 7.431 8.204 1.193-5.936 5.788 1.401 8.171L12 19.771l-7.337 3.399 1.401-8.171L.128 9.211l8.204-1.193z" />
-                      </svg>
-                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                        <path fill="currentColor"
-                          d="M12 .587l3.668 7.431 8.204 1.193-5.936 5.788 1.401 8.171L12 19.771l-7.337 3.399 1.401-8.171L.128 9.211l8.204-1.193z" />
-                      </svg>
-                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                        <path fill="currentColor"
-                          d="M12 .587l3.668 7.431 8.204 1.193-5.936 5.788 1.401 8.171L12 19.771l-7.337 3.399 1.401-8.171L.128 9.211l8.204-1.193z" />
-                      </svg>
-                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                        <path fill="currentColor"
-                          d="M12 .587l3.668 7.431 8.204 1.193-5.936 5.788 1.401 8.171L12 19.771l-7.337 3.399 1.401-8.171L.128 9.211l8.204-1.193z" />
-                      </svg>
-                    </div>
-
-                    <p>
-                      "The team helped us improve both the design and overall
-                      user experience. Communication was smooth and every
-                      detail was handled professionally."
-                    </p>
-
-                    <span class="test_card__tag">
-                      " Smooth Experience "
-                    </span>
-                  </div>
-
-                  <div class="test_card test_card--name">
-                    <h5>Priya Sharma</h5>
-                    <span>Marketing Manager</span>
-                  </div>
+                <p>We had a clear idea of what we wanted to offer students, but turning that idea into a proper online platform required the right technical team. Web Mingo understood the requirement well and helped us bring it to life. We’re really happy with the work they’ve done for us.</p>
+                <div class="test_card__meta">
+                  <span class="test_card__tag">Educational Platform</span>
+                  <a class="test_card__link" href="https://theexamtime.com" target="_blank" rel="noopener">Visit Website <svg><use href="#arrow-icon" /></svg></a>
                 </div>
               </div>
             </div>
           </div>
 
-          <div class="swiper-group">
-            <button type="button" class="TestimonialSlider-prev swiper-button-lock btn-prev">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-                <path fill="#ffff"
-                  d="M609.408 149.376L277.76 489.6a32 32 0 0 0 0 44.672l331.648 340.352a29.12 29.12 0 0 0 41.728 0a30.59 30.59 0 0 0 0-42.752L339.264 511.936l311.872-319.872a30.59 30.59 0 0 0 0-42.688a29.12 29.12 0 0 0-41.728 0">
-                </path>
-              </svg>
-            </button>
+          <div class="swiper-slide">
+            <div class="test_card_group">
+              <div class="test_card">
+                <div class="test_card__rating">
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                </div>
+                <p>Plants are best appreciated when people can see them properly, and we wanted our online presence to reflect our business. Web Mingo helped us present our nursery online in a much better way. The website gives our customers another way to discover what we offer.</p>
+                <div class="test_card__meta">
+                  <span class="test_card__tag">Plant Nursery</span>
+                  <a class="test_card__link" href="https://hariyalinursery.com" target="_blank" rel="noopener">Visit Website <svg><use href="#arrow-icon" /></svg></a>
+                </div>
+              </div>
+              <div class="test_card test_card--name">
+                <h5>Mohd Umar</h5>
+                <span>Hariyali Nursery, Malihabad</span>
+              </div>
+            </div>
+          </div>
 
-            <button type="button" class="TestimonialSlider-next btn-next swiper-button-lock">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-                <path fill="#ffff"
-                  d="M609.408 149.376L277.76 489.6a32 32 0 0 0 0 44.672l331.648 340.352a29.12 29.12 0 0 0 41.728 0a30.59 30.59 0 0 0 0-42.752L339.264 511.936l311.872-319.872a30.59 30.59 0 0 0 0-42.688a29.12 29.12 0 0 0 41.728 0">
-                </path>
-              </svg>
-            </button>
+          <div class="swiper-slide">
+            <div class="test_card_group">
+              <div class="test_card test_card--name">
+                <h5>Ashish Tirkey</h5>
+                <span>Tirkey International, Noida</span>
+              </div>
+              <div class="test_card">
+                <div class="test_card__rating">
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                </div>
+                <p>What I appreciated about Web Mingo was their effort to understand our business before working on the website. The final work gave us a more professional online presence, which was exactly what we were looking for. Thank you to the team for their efforts and support.</p>
+                <div class="test_card__meta">
+                  <span class="test_card__tag">Recruitment Consultant</span>
+                  <a class="test_card__link" href="https://tirkeyinternational.com" target="_blank" rel="noopener">Visit Website <svg><use href="#arrow-icon" /></svg></a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="test_card_group">
+              <div class="test_card">
+                <div class="test_card__rating">
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                </div>
+                <p>Wahid Biryani has its own legacy, and presenting the brand online in the right way was important to us. Web Mingo worked on giving our business a digital presence that reflects the brand. We appreciate their work and the effort put into the project.</p>
+                <div class="test_card__meta">
+                  <span class="test_card__tag">Food &amp; Hospitality</span>
+                  <a class="test_card__link" href="https://wahidbiryani.com" target="_blank" rel="noopener">Visit Website <svg><use href="#arrow-icon" /></svg></a>
+                </div>
+              </div>
+              <div class="test_card test_card--name">
+                <h5>Abid Ali Qureshi</h5>
+                <span>Wahid Biryani, Lucknow</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="test_card_group">
+              <div class="test_card test_card--name">
+                <h5>Sushil Pandey</h5>
+                <span>Adhyayanam Education, Azamgarh</span>
+              </div>
+              <div class="test_card">
+                <div class="test_card__rating">
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                </div>
+                <p>For an education-focused business, information needs to be presented clearly so that students and parents can understand it without confusion. Web Mingo helped us organise our online presence with that in mind. The team was helpful throughout the project, and we appreciate their contribution.</p>
+                <div class="test_card__meta">
+                  <span class="test_card__tag">Education Platform</span>
+                  <a class="test_card__link" href="https://adhyayanam.co.in" target="_blank" rel="noopener">Visit Website <svg><use href="#arrow-icon" /></svg></a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="test_card_group">
+              <div class="test_card">
+                <div class="test_card__rating">
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                </div>
+                <p>PashuGhar serves a market where simplicity really matters. We needed an online platform built around the needs of our users, not just a good-looking website. Web Mingo worked on understanding that requirement and building the platform accordingly. We value the effort the team put into the project.</p>
+                <div class="test_card__meta">
+                  <span class="test_card__tag">Livestock Classified</span>
+                  <a class="test_card__link" href="https://pashughar.com" target="_blank" rel="noopener">Visit Website <svg><use href="#arrow-icon" /></svg></a>
+                </div>
+              </div>
+              <div class="test_card test_card--name">
+                <h5>Mohd Faisal</h5>
+                <span>PashuGhar Livestock Trade &amp; Marketing, Delhi</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="test_card_group">
+              <div class="test_card test_card--name">
+                <h5>Mohd Rais</h5>
+                <span>Prakash Prabhaw, Lucknow</span>
+              </div>
+              <div class="test_card">
+                <div class="test_card__rating">
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                </div>
+                <p>A news website needs to be organised, easy to manage and ready for regular publishing. Web Mingo understood the practical side of our requirements and worked on a platform suited to our needs. We appreciate their technical work and the support provided during the project.</p>
+                <div class="test_card__meta">
+                  <span class="test_card__tag">News Portal &amp; Agency</span>
+                  <a class="test_card__link" href="https://prakashprabhaw.com" target="_blank" rel="noopener">Visit Website <svg><use href="#arrow-icon" /></svg></a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="test_card_group">
+              <div class="test_card">
+                <div class="test_card__rating">
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                </div>
+                <p>I’m genuinely pleased with the work Web Mingo has done. They took the project seriously, paid attention to the details and worked to deliver a website that presents the business professionally. It’s been a positive experience, and I’d be happy to recognise the team for their work.</p>
+                <div class="test_card__meta">
+                  <span class="test_card__tag">Book Publishing &amp; Printing</span>
+                  <a class="test_card__link" href="https://bookempire.co.uk" target="_blank" rel="noopener">Visit Website <svg><use href="#arrow-icon" /></svg></a>
+                </div>
+              </div>
+              <div class="test_card test_card--name">
+                <h5>Andy Cox</h5>
+                <span>Book Empire &amp; Nuvem Print, Leeds, UK</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="test_card_group">
+              <div class="test_card test_card--name">
+                <h5>Puneet Mittal</h5>
+                <span>Archana Saree Emporium, Delhi</span>
+              </div>
+              <div class="test_card">
+                <div class="test_card__rating">
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                </div>
+                <p>When you're selling sarees online, how the products are presented makes a big difference. We wanted customers to browse our collection comfortably and get a better feel for our products. Web Mingo helped us take that step, and we're pleased with the way our online store has come together.</p>
+                <div class="test_card__meta">
+                  <span class="test_card__tag">Saree &amp; Ethnic Wear</span>
+                  <a class="test_card__link" href="https://archanasaree.com" target="_blank" rel="noopener">Visit Website <svg><use href="#arrow-icon" /></svg></a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="test_card_group">
+              <div class="test_card">
+                <div class="test_card__rating">
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                </div>
+                <p>We wanted a website that felt right for our brand rather than something built from a standard template. Web Mingo worked with our requirements and helped translate the idea into a finished website. I appreciate the team's involvement and the effort they put into the project.</p>
+                <div class="test_card__meta">
+                  <span class="test_card__tag">Perfumes &amp; Luxury</span>
+                  <a class="test_card__link" href="https://lapavone.com" target="_blank" rel="noopener">Visit Website <svg><use href="#arrow-icon" /></svg></a>
+                </div>
+              </div>
+              <div class="test_card test_card--name">
+                <h5>Mayur Kinra</h5>
+                <span>Lapavone, Rajasthan</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="test_card_group">
+              <div class="test_card test_card--name">
+                <h5>Rajesh Prasad</h5>
+                <span>Regional College of Polytechnic, Lucknow</span>
+              </div>
+              <div class="test_card">
+                <div class="test_card__rating">
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                </div>
+                <p>A college website should make it easy for students and parents to find the information they need. Web Mingo understood the importance of presenting our institution clearly online. We appreciate the team's work and their support in developing our website.</p>
+                <div class="test_card__meta">
+                  <span class="test_card__tag">Educational Institution</span>
+                  <a class="test_card__link" href="https://rcpindia.org" target="_blank" rel="noopener">Visit Website <svg><use href="#arrow-icon" /></svg></a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="test_card_group">
+              <div class="test_card">
+                <div class="test_card__rating">
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                </div>
+                <p>For a resort, the website is often one of the first things a potential guest sees. We wanted it to create the right impression and present our property well. Web Mingo helped us build that online presence, and we're thankful for the work and attention the team gave to our project.</p>
+                <div class="test_card__meta">
+                  <span class="test_card__tag">Resort &amp; Hospitality</span>
+                  <a class="test_card__link" href="https://sparrowresort.com" target="_blank" rel="noopener">Visit Website <svg><use href="#arrow-icon" /></svg></a>
+                </div>
+              </div>
+              <div class="test_card test_card--name">
+                <h5>Nafees Ahmad</h5>
+                <span>Sparrow Resort, Lucknow</span>
+              </div>
+            </div>
           </div>
         </div>
       </div>
-    </section>
+
+      <button type="button" class="testi-nav testi-prev" aria-label="Previous">
+        <svg><use href="#chevron-icon" /></svg>
+      </button>
+
+      <button type="button" class="testi-nav testi-next" aria-label="Next">
+        <svg><use href="#chevron-icon" /></svg>
+      </button>
+    </div>
+  </div>
+</section>
 
     <div class="container">
       <div class="app-promo">
@@ -2885,7 +3029,7 @@
             <div class="accordion-item">
               <div class="accordion-header">
                 <div class="faq-question">
-                  <h4>Do you work with businesses outside Lucknow?</h4>
+                  <h4>Do you work with businesses across India and internationally?</h4>
                 </div>
 
                 <span class="accordion-icon">+</span>
@@ -2893,9 +3037,9 @@
 
               <div class="accordion-content">
                 <p>
-                  Yes. While we're based in Lucknow, we work with businesses
-                  and organizations across different locations depending on
-                  their project requirements.
+                  Yes. Web Mingo works with businesses across India and worldwide. We collaborate remotely 
+                  with clients to understand their requirements, 
+                  develop the right digital solutions, and support their projects from planning to delivery..
                 </p>
               </div>
             </div>
@@ -2914,7 +3058,7 @@
                 <p>
                   Simply tell us about your business, what you're trying to
                   achieve and what you need help with. We'll review your
-                  requirements and discuss the best way forward.
+                  requirements and discuss the best way forward, to reach us through whatsapp +91-7607770184, or write us to business@webmingo.com.
                 </p>
               </div>
             </div>

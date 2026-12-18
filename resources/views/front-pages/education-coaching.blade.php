@@ -36,10 +36,10 @@
             <span class="eyebrow"><span class="eyebrow-line"></span> EDUCATION &amp;
               COACHING</span>
 
-            <h3>
+            <h2>
               Digital Solutions Built For Education &amp;
               <span> Coaching Businesses.</span>
-            </h3>
+            </h2>
           </div>
 
           <div class="eduIntro-content">
@@ -453,7 +453,7 @@
     <!-- ============================================================
              06 — HOW WE HELP YOUR EDUCATION BUSINESS GROW DIGITALLY
         ============================================================= -->
-    <section class="eduJourney" id="eduJourney">
+    <section class="eduJourney" id="eduSolutions">
       <div class="container">
         <div class="heading">
           <span class="eyebrow">
@@ -737,7 +737,10 @@
             <button class="btn btn-white" data-model=".enquire-pop">
               Start Your Project <i>↗</i>
             </button>
-            <a href="#eduSolutions" class="btn btn-outline-white">Explore Our Solutions <i>↗</i></a>
+           @if ($general->whatsapp_url)
+    <a href="{{ $general->whatsapp_url }}" target="_blank" rel="noopener" aria-label="WhatsApp" class="btn btn-outline-white">Chat on WhatsApp</a>
+@endif
+
           </div>
         </div>
       </div>

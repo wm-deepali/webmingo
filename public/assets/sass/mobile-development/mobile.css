@@ -1842,19 +1842,29 @@
 .secC .swiper-wrapped .swiper-group {
   position: absolute;
   width: 100%;
-  top: calc(28.125cqw - 5.625px);
+  top: 50%;
   display: flex;
   justify-content: space-between;
   z-index: 11;
 }
 @media only screen and (max-width: 991px) {
   .secC .swiper-wrapped .swiper-group {
-    top: calc(31.25cqw - 6.25px);
+    top: 45%;
+  }
+}
+@media only screen and (max-width: 767px) {
+  .secC .swiper-wrapped .swiper-group {
+    top: 42%;
   }
 }
 @media only screen and (max-width: 540px) {
   .secC .swiper-wrapped .swiper-group {
-    top: calc(37.5cqw - 7.5px);
+    top: 38%;
+  }
+}
+@media only screen and (max-width: 400px) {
+  .secC .swiper-wrapped .swiper-group {
+    top: 36%;
   }
 }
 .secC .swiper-wrapped .swiper-group button {

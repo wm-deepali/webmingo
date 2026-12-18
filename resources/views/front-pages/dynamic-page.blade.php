@@ -4,17 +4,7 @@
 @section('meta_description', $page->meta_description)
 
 @push('styles')
-  <style>
-    .legal-page { padding: 140px 0 80px; }
-    .legal-page h1 { margin-bottom: 30px; }
-    .legal-page__content h2,
-    .legal-page__content h3,
-    .legal-page__content h4 { margin: 28px 0 12px; }
-    .legal-page__content p,
-    .legal-page__content li { line-height: 1.75; }
-    .legal-page__content ul,
-    .legal-page__content ol { padding-left: 22px; margin-bottom: 16px; }
-  </style>
+  <link rel="stylesheet" href="{{ asset('assets/sass/other/other.css')}}" />
 @endpush
 
 @section('content')
@@ -30,3 +20,20 @@
     </section>
   </main>
 @endsection
+
+@push('scripts')
+  <script>
+    $(function () {
+        var $header = $('header');
+
+        function keepHeaderFixed() {
+            if (!$header.hasClass('header-fixed')) {
+            $header.addClass('header-fixed');
+            }
+        }
+
+        keepHeaderFixed();
+        $(window).on('load scroll resize', keepHeaderFixed);
+    });
+  </script>
+@endpush

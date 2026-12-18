@@ -25,7 +25,7 @@
       <div class="container">
         <div class="heading">
           <span class="eyebrow"><span class="eyebrow-line"></span>Why Web Mingo?</span>
-          <h3>More Than Just <br /><span>A Digital Agency</span></h3>
+          <h2>More Than Just <br /><span>A Digital Agency</span></h2>
           <p>
             We bring strategy, creativity, and technology together to create
             digital experiences that help businesses move forward.
@@ -101,7 +101,7 @@
               </div>
 
               <p>
-                Web Mingo is a digital solutions company focused on helping
+                Web Mingo is a website development and digital solutions company focused on helping
                 businesses create a stronger and more effective presence
                 online.
               </p>
@@ -162,53 +162,58 @@
             <div class="textSlider swiper">
               <div class="swiper-wrapper">
                 <div class="swiper-slide">
-                  <span class="year">2012</span>
-                  <h4>The Beginning</h4>
-                  <p>
-                    Web Mingo began with a vision to help businesses create a
-                    stronger presence in the digital world.
-                  </p>
-                </div>
-                <div class="swiper-slide">
                   <span class="year">2016</span>
                   <h4>Building Our Foundation</h4>
                   <p>
-                    We expanded our capabilities across website design,
-                    development and digital solutions, working with businesses
-                    across different industries.
+                    Web Mingo IT Solutions Private Limited was established 
+                    to help businesses build their digital presence through website design and development.
+                  </p>
+                </div>
+                <div class="swiper-slide">
+                  <span class="year">2018</span>
+                  <h4>Taking on Bigger Projects & Challenges</h4>
+                  <p>
+                    We expanded our development capabilities to 
+                    handle more advanced websites and projects with diverse business requirements.
                   </p>
                 </div>
                 <div class="swiper-slide">
                   <span class="year">2020</span>
-                  <h4>Expanding Our Expertise</h4>
+                  <h4>Adapting to a Changing World</h4>
                   <p>
-                    Our services grew to include e-commerce, SEO, digital
-                    marketing and other technology-driven solutions.
+                    The shift to remote work during the pandemic helped us adapt our
+                    workflows and gain experience collaborating and delivering projects remotely.
+                  </p>
+                </div>
+                <div class="swiper-slide">
+                  <span class="year">2022</span>
+                  <h4>Expanding Our Capabilities</h4>
+                  <p>
+                    We broadened our development expertise, taking on projects such as e-commerce stores, 
+                    education platforms and classified portals.
                   </p>
                 </div>
                 <div class="swiper-slide">
                   <span class="year">2024</span>
-                  <h4>Growing With Our Clients</h4>
+                  <h4>Moving Towards Custom Solutions</h4>
                   <p>
-                    As our client relationships grew, so did our approach —
-                    moving beyond individual projects toward long-term digital
-                    partnerships.
+                    Our work increasingly focused on custom development and 
+                    digital platforms designed around specific business needs.
                   </p>
                 </div>
                 <div class="swiper-slide">
-                  <span class="year">NOW</span>
-                  <h4>Where We Are Today</h4>
+                  <span class="year">Today</span>
+                  <h4>Building for What's Next</h4>
                   <p>
-                    Today, Web Mingo continues to combine strategy, creativity
-                    and technology to build digital experiences designed for
-                    growth.
+                    We bring website development, e-commerce, custom solutions and digital 
+                    marketing together to help businesses strengthen their online presence..
                   </p>
                 </div>
               </div>
             </div>
 
             <div class="timeline-nav">
-              <span class="nav-count"><em data-current>01</em> / 05</span>
+              <span class="nav-count"><em data-current>01</em> / 06</span>
 
               <div class="timeline-nav__btns">
                 <button type="button" class="timeline-nav__btn tl-prev" aria-label="Previous">
@@ -230,7 +235,7 @@
           <!-- RIGHT -->
           <div class="timeline-media">
             <div class="media-frame">
-              <span class="frame-tag" data-frame-tag>2012</span>
+              <span class="frame-tag" data-frame-tag>2016</span>
 
               <div class="mediaSlider swiper">
                 <div class="swiper-wrapper">
@@ -254,6 +259,10 @@
                     <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=900&q=80"
                       alt="Where We Are Today" />
                   </div>
+                  <div class="swiper-slide">
+                    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=900&q=80"
+                      alt="The Beginning" />
+                  </div>
                 </div>
               </div>
             </div>
@@ -273,17 +282,17 @@
 
           <div class="stats-promo__grid">
             <div class="stats-promo__item">
-              <div class="stats-promo__num">14<span>+</span></div>
+              <div class="stats-promo__num">10<span>+</span></div>
               <div class="stats-promo__label">Years</div>
             </div>
 
             <div class="stats-promo__item">
-              <div class="stats-promo__num">150<span>+</span></div>
+              <div class="stats-promo__num">250<span>+</span></div>
               <div class="stats-promo__label">Businesses</div>
             </div>
 
             <div class="stats-promo__item">
-              <div class="stats-promo__num">500<span>+</span></div>
+              <div class="stats-promo__num">300<span>+</span></div>
               <div class="stats-promo__label">Projects</div>
             </div>
 
@@ -313,7 +322,7 @@
                 alt="Team meeting" />
             </div>
             <div class="culture-gallery__caption">
-              <span>Monday, 10:42 AM</span>
+              <span>Monday, 09:00 AM</span>
               <i>Something finally clicked.</i>
             </div>
           </div>
@@ -398,56 +407,80 @@
       </div>
     </section>
 
-    <section class="founder-sec">
-      <div class="container">
-        <div class="founder-sec__wrap">
-          <div class="founder-sec__media">
-            <div class="founder-sec__frame"></div>
-            <div class="founder-sec__photo">
-              <img src="{{ asset('assets/images/home/founder.avif')}}" alt="Founder of Web Mingo" />
-            </div>
-          </div>
+   
+<section class="founder-sec">
+  <div class="container">
+    <div class="founder-sec__wrap">
 
-          <div class="founder-sec__content">
-            <div class="heading">
-              <span class="eyebrow">
-                <span class="eyebrow-line"></span>The Person Behind Web
-                Mingo</span>
-              <h3>It Started With A <span>Simple Belief.</span></h3>
-            </div>
-            <p class="founder-sec__quote">
-              We're not here to simply build websites. We're here to build
-              things that matter to the businesses behind them.
-            </p>
-
-            <p>
-              Web Mingo began with a simple idea: digital should do more than
-              exist. It should help businesses communicate better, connect
-              with people and move forward.
-            </p>
-
-            <p>
-              What started as a vision has grown into a team working across
-              strategy, design, development, e-commerce, SEO and digital
-              marketing. The tools have changed — our belief hasn't.
-            </p>
-
-            <div class="founder-sec__belief">
-              <span class="dot"></span>
-              <p>Good digital work should create real value.</p>
-            </div>
-
-            <div class="founder-sec__footer">
-              <div class="founder-sec__info">
-                <h4>[Founder Name]</h4>
-                <span>Founder &amp; [Designation]</span>
-              </div>
-              <span class="founder-sec__pill">Since 2012</span>
-            </div>
-          </div>
+      <div class="founder-sec__media">
+        <div class="founder-sec__frame"></div>
+        <div class="founder-sec__photo">
+          <img
+            src="{{ asset('assets/images/home/wmfounder.webp
+') }}"
+            alt="Tariq Habib, Founder and Director of Web Mingo"
+            loading="lazy"
+          />
         </div>
       </div>
-    </section>
+
+      <div class="founder-sec__content">
+        <div class="heading">
+          <span class="eyebrow">
+            <span class="eyebrow-line"></span>
+            The Mind Behind Web Mingo
+          </span>
+          <h3>It Started With A <span>Simple Belief.</span></h3>
+        </div>
+
+        <p class="founder-sec__quote">
+          We're not here to simply build websites. We're here to build
+          things that matter to the businesses behind them.
+        </p>
+
+        <p>
+          Web Mingo is led by its Founder &amp; Director, Tariq Habib.
+          His journey began with helping local businesses establish
+          their online presence. Over the years, he has developed a
+          strong understanding of diverse business models and how
+          technology can support their goals.
+        </p>
+
+        <p>
+          From retail and manufacturing to education, healthcare and
+          real estate, he understands the processes, requirements and
+          challenges that shape the right digital solution for each
+          business.
+        </p>
+
+        <p>
+          What began with a focus on helping local businesses has
+          grown into a team offering website design and development,
+          e-commerce solutions, custom development, SEO and digital
+          marketing. Our approach remains the same: understand the
+          business first, then build a solution around its needs.
+        </p>
+
+        <div class="founder-sec__belief">
+          <span class="dot"></span>
+          <p>Good digital work should create real value.</p>
+        </div>
+
+        <div class="founder-sec__footer">
+          <div class="founder-sec__info">
+            <h4>Tariq Habib</h4>
+            <span>Founder &amp; Director</span>
+          </div>
+          <span class="founder-sec__pill">
+            Professional Experience Since 2009
+          </span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
 
     <div class="container">
       <div class="cta-promo">
@@ -468,225 +501,327 @@
             <button class="btn btn-white" data-model=".enquire-pop">
               Get FREE Consultation
             </button>
-            <a href="javascript:void()" class="btn btn-outline-white">Chat on WhatsApp</a>
+            @if ($general->whatsapp_url)
+<a href="{{ $general->whatsapp_url }}" target="_blank" rel="noopener" aria-label="WhatsApp" class="btn btn-outline-white">Chat on WhatsApp</a>
+@endif
           </div>
         </div>
       </div>
     </div>
 
     <section class="home-secI">
-      <div class="container">
-        <div class="heading">
-          <h3>What Our <span>Clients Say</span></h3>
-          <p>
-            We create lasting partnerships through thoughtful design, reliable
-            technology, and measurable digital results.
-          </p>
-        </div>
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+    <symbol id="star-icon" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M12 .587l3.668 7.431 8.204 1.193-5.936 5.788 1.401 8.171L12 19.771l-7.337 3.399 1.401-8.171L.128 9.211l8.204-1.193z" />
+    </symbol>
+    <symbol id="arrow-icon" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8" />
+    </symbol>
+    <symbol id="chevron-icon" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M15 5l-7 7 7 7" />
+    </symbol>
+  </svg>
 
-        <div class="swiper-wrap">
-          <div class="swiper TestimonialSlider">
-            <div class="swiper-wrapper">
-              <!-- TESTIMONIAL 01 -->
-              <div class="swiper-slide">
-                <div class="test_card_group test_card_group--dark">
-                  <div class="test_card test_card--name">
-                    <h5>Rahul Mehta</h5>
-                    <span>Business Owner</span>
-                  </div>
+  <div class="container">
+    <div class="heading">
+      <h3>What Our <span>Clients Say</span></h3>
+      <p>
+        We create lasting partnerships through thoughtful design, reliable
+        technology, and measurable digital results.
+      </p>
+    </div>
 
-                  <div class="test_card">
-                    <div class="test_card__rating">
-                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                        <path fill="currentColor"
-                          d="M12 .587l3.668 7.431 8.204 1.193-5.936 5.788 1.401 8.171L12 19.771l-7.337 3.399 1.401-8.171L.128 9.211l8.204-1.193z" />
-                      </svg>
-                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                        <path fill="currentColor"
-                          d="M12 .587l3.668 7.431 8.204 1.193-5.936 5.788 1.401 8.171L12 19.771l-7.337 3.399 1.401-8.171L.128 9.211l8.204-1.193z" />
-                      </svg>
-                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                        <path fill="currentColor"
-                          d="M12 .587l3.668 7.431 8.204 1.193-5.936 5.788 1.401 8.171L12 19.771l-7.337 3.399 1.401-8.171L.128 9.211l8.204-1.193z" />
-                      </svg>
-                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                        <path fill="currentColor"
-                          d="M12 .587l3.668 7.431 8.204 1.193-5.936 5.788 1.401 8.171L12 19.771l-7.337 3.399 1.401-8.171L.128 9.211l8.204-1.193z" />
-                      </svg>
-                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                        <path fill="currentColor"
-                          d="M12 .587l3.668 7.431 8.204 1.193-5.936 5.788 1.401 8.171L12 19.771l-7.337 3.399 1.401-8.171L.128 9.211l8.204-1.193z" />
-                      </svg>
-                    </div>
-
-                    <p>
-                      "Web Mingo understood our requirements from the
-                      beginning and delivered a website that feels modern,
-                      professional and easy for our customers to use."
-                    </p>
-
-                    <span class="test_card__tag">
-                      " Professional &amp; Reliable "
-                    </span>
-                  </div>
-                </div>
+    <div class="swiper-wrap">
+      <div class="swiper testiSwiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <div class="test_card_group">
+              <div class="test_card test_card--name">
+                <h5>Sumit Kumar</h5>
+                <span>The Exam Time, Delhi</span>
               </div>
-
-              <!-- TESTIMONIAL 02 -->
-              <div class="swiper-slide">
-                <div class="test_card_group">
-                  <div class="test_card">
-                    <div class="test_card__rating">
-                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                        <path fill="currentColor"
-                          d="M12 .587l3.668 7.431 8.204 1.193-5.936 5.788 1.401 8.171L12 19.771l-7.337 3.399 1.401-8.171L.128 9.211l8.204-1.193z" />
-                      </svg>
-                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                        <path fill="currentColor"
-                          d="M12 .587l3.668 7.431 8.204 1.193-5.936 5.788 1.401 8.171L12 19.771l-7.337 3.399 1.401-8.171L.128 9.211l8.204-1.193z" />
-                      </svg>
-                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                        <path fill="currentColor"
-                          d="M12 .587l3.668 7.431 8.204 1.193-5.936 5.788 1.401 8.171L12 19.771l-7.337 3.399 1.401-8.171L.128 9.211l8.204-1.193z" />
-                      </svg>
-                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                        <path fill="currentColor"
-                          d="M12 .587l3.668 7.431 8.204 1.193-5.936 5.788 1.401 8.171L12 19.771l-7.337 3.399 1.401-8.171L.128 9.211l8.204-1.193z" />
-                      </svg>
-                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                        <path fill="currentColor"
-                          d="M12 .587l3.668 7.431 8.204 1.193-5.936 5.788 1.401 8.171L12 19.771l-7.337 3.399 1.401-8.171L.128 9.211l8.204-1.193z" />
-                      </svg>
-                    </div>
-
-                    <p>
-                      "The team helped us improve both the design and overall
-                      user experience. Communication was smooth and every
-                      detail was handled professionally."
-                    </p>
-
-                    <span class="test_card__tag">
-                      " Smooth Experience "
-                    </span>
-                  </div>
-
-                  <div class="test_card test_card--name">
-                    <h5>Priya Sharma</h5>
-                    <span>Marketing Manager</span>
-                  </div>
+              <div class="test_card">
+                <div class="test_card__rating">
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
                 </div>
-              </div>
-
-              <!-- TESTIMONIAL 03 -->
-              <div class="swiper-slide">
-                <div class="test_card_group test_card_group--dark">
-                  <div class="test_card test_card--name">
-                    <h5>Arjun Kapoor</h5>
-                    <span>Founder &amp; Director</span>
-                  </div>
-
-                  <div class="test_card">
-                    <div class="test_card__rating">
-                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                        <path fill="currentColor"
-                          d="M12 .587l3.668 7.431 8.204 1.193-5.936 5.788 1.401 8.171L12 19.771l-7.337 3.399 1.401-8.171L.128 9.211l8.204-1.193z" />
-                      </svg>
-                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                        <path fill="currentColor"
-                          d="M12 .587l3.668 7.431 8.204 1.193-5.936 5.788 1.401 8.171L12 19.771l-7.337 3.399 1.401-8.171L.128 9.211l8.204-1.193z" />
-                      </svg>
-                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                        <path fill="currentColor"
-                          d="M12 .587l3.668 7.431 8.204 1.193-5.936 5.788 1.401 8.171L12 19.771l-7.337 3.399 1.401-8.171L.128 9.211l8.204-1.193z" />
-                      </svg>
-                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                        <path fill="currentColor"
-                          d="M12 .587l3.668 7.431 8.204 1.193-5.936 5.788 1.401 8.171L12 19.771l-7.337 3.399 1.401-8.171L.128 9.211l8.204-1.193z" />
-                      </svg>
-                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                        <path fill="currentColor"
-                          d="M12 .587l3.668 7.431 8.204 1.193-5.936 5.788 1.401 8.171L12 19.771l-7.337 3.399 1.401-8.171L.128 9.211l8.204-1.193z" />
-                      </svg>
-                    </div>
-
-                    <p>
-                      "From development to SEO, Web Mingo helped us bring
-                      different parts of our digital presence together into
-                      one clear and effective experience."
-                    </p>
-
-                    <span class="test_card__tag"> " Built for Growth " </span>
-                  </div>
-                </div>
-              </div>
-
-              <!-- TESTIMONIAL 02 -->
-              <div class="swiper-slide">
-                <div class="test_card_group">
-                  <div class="test_card">
-                    <div class="test_card__rating">
-                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                        <path fill="currentColor"
-                          d="M12 .587l3.668 7.431 8.204 1.193-5.936 5.788 1.401 8.171L12 19.771l-7.337 3.399 1.401-8.171L.128 9.211l8.204-1.193z" />
-                      </svg>
-                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                        <path fill="currentColor"
-                          d="M12 .587l3.668 7.431 8.204 1.193-5.936 5.788 1.401 8.171L12 19.771l-7.337 3.399 1.401-8.171L.128 9.211l8.204-1.193z" />
-                      </svg>
-                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                        <path fill="currentColor"
-                          d="M12 .587l3.668 7.431 8.204 1.193-5.936 5.788 1.401 8.171L12 19.771l-7.337 3.399 1.401-8.171L.128 9.211l8.204-1.193z" />
-                      </svg>
-                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                        <path fill="currentColor"
-                          d="M12 .587l3.668 7.431 8.204 1.193-5.936 5.788 1.401 8.171L12 19.771l-7.337 3.399 1.401-8.171L.128 9.211l8.204-1.193z" />
-                      </svg>
-                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                        <path fill="currentColor"
-                          d="M12 .587l3.668 7.431 8.204 1.193-5.936 5.788 1.401 8.171L12 19.771l-7.337 3.399 1.401-8.171L.128 9.211l8.204-1.193z" />
-                      </svg>
-                    </div>
-
-                    <p>
-                      "The team helped us improve both the design and overall
-                      user experience. Communication was smooth and every
-                      detail was handled professionally."
-                    </p>
-
-                    <span class="test_card__tag">
-                      " Smooth Experience "
-                    </span>
-                  </div>
-
-                  <div class="test_card test_card--name">
-                    <h5>Priya Sharma</h5>
-                    <span>Marketing Manager</span>
-                  </div>
+                <p>We had a clear idea of what we wanted to offer students, but turning that idea into a proper online platform required the right technical team. Web Mingo understood the requirement well and helped us bring it to life. We’re really happy with the work they’ve done for us.</p>
+                <div class="test_card__meta">
+                  <span class="test_card__tag">Educational Platform</span>
+                  <a class="test_card__link" href="https://theexamtime.com" target="_blank" rel="noopener">Visit Website <svg><use href="#arrow-icon" /></svg></a>
                 </div>
               </div>
             </div>
           </div>
 
-          <div class="swiper-group">
-            <button type="button" class="TestimonialSlider-prev swiper-button-lock btn-prev">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-                <path fill="#ffff"
-                  d="M609.408 149.376L277.76 489.6a32 32 0 0 0 0 44.672l331.648 340.352a29.12 29.12 0 0 0 41.728 0a30.59 30.59 0 0 0 0-42.752L339.264 511.936l311.872-319.872a30.59 30.59 0 0 0 0-42.688a29.12 29.12 0 0 0-41.728 0">
-                </path>
-              </svg>
-            </button>
+          <div class="swiper-slide">
+            <div class="test_card_group">
+              <div class="test_card">
+                <div class="test_card__rating">
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                </div>
+                <p>Plants are best appreciated when people can see them properly, and we wanted our online presence to reflect our business. Web Mingo helped us present our nursery online in a much better way. The website gives our customers another way to discover what we offer.</p>
+                <div class="test_card__meta">
+                  <span class="test_card__tag">Plant Nursery</span>
+                  <a class="test_card__link" href="https://hariyalinursery.com" target="_blank" rel="noopener">Visit Website <svg><use href="#arrow-icon" /></svg></a>
+                </div>
+              </div>
+              <div class="test_card test_card--name">
+                <h5>Mohd Umar</h5>
+                <span>Hariyali Nursery, Malihabad</span>
+              </div>
+            </div>
+          </div>
 
-            <button type="button" class="TestimonialSlider-next btn-next swiper-button-lock">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-                <path fill="#ffff"
-                  d="M609.408 149.376L277.76 489.6a32 32 0 0 0 0 44.672l331.648 340.352a29.12 29.12 0 0 0 41.728 0a30.59 30.59 0 0 0 0-42.752L339.264 511.936l311.872-319.872a30.59 30.59 0 0 0 0-42.688a29.12 29.12 0 0 0-41.728 0">
-                </path>
-              </svg>
-            </button>
+          <div class="swiper-slide">
+            <div class="test_card_group">
+              <div class="test_card test_card--name">
+                <h5>Ashish Tirkey</h5>
+                <span>Tirkey International, Noida</span>
+              </div>
+              <div class="test_card">
+                <div class="test_card__rating">
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                </div>
+                <p>What I appreciated about Web Mingo was their effort to understand our business before working on the website. The final work gave us a more professional online presence, which was exactly what we were looking for. Thank you to the team for their efforts and support.</p>
+                <div class="test_card__meta">
+                  <span class="test_card__tag">Recruitment Consultant</span>
+                  <a class="test_card__link" href="https://tirkeyinternational.com" target="_blank" rel="noopener">Visit Website <svg><use href="#arrow-icon" /></svg></a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="test_card_group">
+              <div class="test_card">
+                <div class="test_card__rating">
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                </div>
+                <p>Wahid Biryani has its own legacy, and presenting the brand online in the right way was important to us. Web Mingo worked on giving our business a digital presence that reflects the brand. We appreciate their work and the effort put into the project.</p>
+                <div class="test_card__meta">
+                  <span class="test_card__tag">Food &amp; Hospitality</span>
+                  <a class="test_card__link" href="https://wahidbiryani.com" target="_blank" rel="noopener">Visit Website <svg><use href="#arrow-icon" /></svg></a>
+                </div>
+              </div>
+              <div class="test_card test_card--name">
+                <h5>Abid Ali Qureshi</h5>
+                <span>Wahid Biryani, Lucknow</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="test_card_group">
+              <div class="test_card test_card--name">
+                <h5>Sushil Pandey</h5>
+                <span>Adhyayanam Education, Azamgarh</span>
+              </div>
+              <div class="test_card">
+                <div class="test_card__rating">
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                </div>
+                <p>For an education-focused business, information needs to be presented clearly so that students and parents can understand it without confusion. Web Mingo helped us organise our online presence with that in mind. The team was helpful throughout the project, and we appreciate their contribution.</p>
+                <div class="test_card__meta">
+                  <span class="test_card__tag">Education Platform</span>
+                  <a class="test_card__link" href="https://adhyayanam.co.in" target="_blank" rel="noopener">Visit Website <svg><use href="#arrow-icon" /></svg></a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="test_card_group">
+              <div class="test_card">
+                <div class="test_card__rating">
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                </div>
+                <p>PashuGhar serves a market where simplicity really matters. We needed an online platform built around the needs of our users, not just a good-looking website. Web Mingo worked on understanding that requirement and building the platform accordingly. We value the effort the team put into the project.</p>
+                <div class="test_card__meta">
+                  <span class="test_card__tag">Livestock Classified</span>
+                  <a class="test_card__link" href="https://pashughar.com" target="_blank" rel="noopener">Visit Website <svg><use href="#arrow-icon" /></svg></a>
+                </div>
+              </div>
+              <div class="test_card test_card--name">
+                <h5>Mohd Faisal</h5>
+                <span>PashuGhar Livestock Trade &amp; Marketing, Delhi</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="test_card_group">
+              <div class="test_card test_card--name">
+                <h5>Mohd Rais</h5>
+                <span>Prakash Prabhaw, Lucknow</span>
+              </div>
+              <div class="test_card">
+                <div class="test_card__rating">
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                </div>
+                <p>A news website needs to be organised, easy to manage and ready for regular publishing. Web Mingo understood the practical side of our requirements and worked on a platform suited to our needs. We appreciate their technical work and the support provided during the project.</p>
+                <div class="test_card__meta">
+                  <span class="test_card__tag">News Portal &amp; Agency</span>
+                  <a class="test_card__link" href="https://prakashprabhaw.com" target="_blank" rel="noopener">Visit Website <svg><use href="#arrow-icon" /></svg></a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="test_card_group">
+              <div class="test_card">
+                <div class="test_card__rating">
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                </div>
+                <p>I’m genuinely pleased with the work Web Mingo has done. They took the project seriously, paid attention to the details and worked to deliver a website that presents the business professionally. It’s been a positive experience, and I’d be happy to recognise the team for their work.</p>
+                <div class="test_card__meta">
+                  <span class="test_card__tag">Book Publishing &amp; Printing</span>
+                  <a class="test_card__link" href="https://bookempire.co.uk" target="_blank" rel="noopener">Visit Website <svg><use href="#arrow-icon" /></svg></a>
+                </div>
+              </div>
+              <div class="test_card test_card--name">
+                <h5>Andy Cox</h5>
+                <span>Book Empire &amp; Nuvem Print, Leeds, UK</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="test_card_group">
+              <div class="test_card test_card--name">
+                <h5>Puneet Mittal</h5>
+                <span>Archana Saree Emporium, Delhi</span>
+              </div>
+              <div class="test_card">
+                <div class="test_card__rating">
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                </div>
+                <p>When you're selling sarees online, how the products are presented makes a big difference. We wanted customers to browse our collection comfortably and get a better feel for our products. Web Mingo helped us take that step, and we're pleased with the way our online store has come together.</p>
+                <div class="test_card__meta">
+                  <span class="test_card__tag">Saree &amp; Ethnic Wear</span>
+                  <a class="test_card__link" href="https://archanasaree.com" target="_blank" rel="noopener">Visit Website <svg><use href="#arrow-icon" /></svg></a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="test_card_group">
+              <div class="test_card">
+                <div class="test_card__rating">
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                </div>
+                <p>We wanted a website that felt right for our brand rather than something built from a standard template. Web Mingo worked with our requirements and helped translate the idea into a finished website. I appreciate the team's involvement and the effort they put into the project.</p>
+                <div class="test_card__meta">
+                  <span class="test_card__tag">Perfumes &amp; Luxury</span>
+                  <a class="test_card__link" href="https://lapavone.com" target="_blank" rel="noopener">Visit Website <svg><use href="#arrow-icon" /></svg></a>
+                </div>
+              </div>
+              <div class="test_card test_card--name">
+                <h5>Mayur Kinra</h5>
+                <span>Lapavone, Rajasthan</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="test_card_group">
+              <div class="test_card test_card--name">
+                <h5>Rajesh Prasad</h5>
+                <span>Regional College of Polytechnic, Lucknow</span>
+              </div>
+              <div class="test_card">
+                <div class="test_card__rating">
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                </div>
+                <p>A college website should make it easy for students and parents to find the information they need. Web Mingo understood the importance of presenting our institution clearly online. We appreciate the team's work and their support in developing our website.</p>
+                <div class="test_card__meta">
+                  <span class="test_card__tag">Educational Institution</span>
+                  <a class="test_card__link" href="https://rcpindia.org" target="_blank" rel="noopener">Visit Website <svg><use href="#arrow-icon" /></svg></a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="test_card_group">
+              <div class="test_card">
+                <div class="test_card__rating">
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                  <svg><use href="#star-icon" /></svg>
+                </div>
+                <p>For a resort, the website is often one of the first things a potential guest sees. We wanted it to create the right impression and present our property well. Web Mingo helped us build that online presence, and we're thankful for the work and attention the team gave to our project.</p>
+                <div class="test_card__meta">
+                  <span class="test_card__tag">Resort &amp; Hospitality</span>
+                  <a class="test_card__link" href="https://sparrowresort.com" target="_blank" rel="noopener">Visit Website <svg><use href="#arrow-icon" /></svg></a>
+                </div>
+              </div>
+              <div class="test_card test_card--name">
+                <h5>Nafees Ahmad</h5>
+                <span>Sparrow Resort, Lucknow</span>
+              </div>
+            </div>
           </div>
         </div>
       </div>
-    </section>
+
+      <button type="button" class="testi-nav testi-prev" aria-label="Previous">
+        <svg><use href="#chevron-icon" /></svg>
+      </button>
+
+      <button type="button" class="testi-nav testi-next" aria-label="Next">
+        <svg><use href="#chevron-icon" /></svg>
+      </button>
+    </div>
+  </div>
+</section>
   </main>
 @endsection
 

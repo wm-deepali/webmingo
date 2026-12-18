@@ -99,6 +99,19 @@ $(function () {
       $(".model, .ham-pop").removeClass("is-booking is-enquire");
     }, 500);
   }
+  
+  $(document).on("click", "[data-filter]", function () {
+  var filter = $(this).attr("data-filter");
+  var $pop = $(".mobile-pop");
+  var $panel = $pop.find('.mp-panel[data-panel="' + filter + '"]');
+
+  $pop.find(".mp-panel").removeClass("is-active");
+  $panel.addClass("is-active");
+
+  $pop.find(".mp-title").text($panel.attr("data-title"));
+  $pop.find(".mp-sub").text($panel.attr("data-sub"));
+  $pop.find(".model-body").scrollTop(0);
+});
 
 
   $(function () {
@@ -1249,6 +1262,30 @@ document.addEventListener("DOMContentLoaded", function () {
 });
 
 
+document.addEventListener("DOMContentLoaded", function () {
+  var el = document.querySelector(".testiSwiper");
+  if (!el || el.swiper) return;
+
+  new Swiper(el, {
+    loop: true,
+    loopAdditionalSlides: 3,
+    loopPreventsSliding: false,
+    watchOverflow: false,
+    speed: 600,
+    grabCursor: true,
+    navigation: {
+      nextEl: ".testi-next",
+      prevEl: ".testi-prev",
+    },
+    breakpoints: {
+      0: { slidesPerView: 1.2, spaceBetween: 15 },
+      768: { slidesPerView: 2, spaceBetween: 20 },
+      1024: { slidesPerView: 3, spaceBetween: 24 },
+    },
+  });
+});
+
+
 const secABottomSwiper = new Swiper('.secA-bottom-swiper', {
   direction: 'vertical',
   slidesPerView: 1,
@@ -1361,3 +1398,17 @@ document.addEventListener("DOMContentLoaded", function () {
       },
     },
   });
+  
+
+(function () {
+  var strip = document.querySelector('.footer-strip');
+  if (!strip) return;
+
+  function update() {
+    var show = (window.pageYOffset || document.documentElement.scrollTop) > 400;
+    strip.classList.toggle('is-visible', show);
+  }
+
+  window.addEventListener('scroll', update, { passive: true });
+  update();
+})();

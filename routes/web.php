@@ -50,14 +50,14 @@ Route::middleware('maintenance.mode')->group(function () {
         Route::get('/page/{slug}', 'dynamicPage')->name('dynamic-page');
 
         Route::view('/about', 'front-pages.about')->name('about');
-        Route::view('/life-at-webmingo', 'front-pages.lifeAt')->name('life-at-webmingo');
+        Route::view('/life-at-webmingo', 'front-pages.life-at-webmingo')->name('life-at-webmingo');
         Route::view('/our-works', 'front-pages.our-works')->name('our-works');
 
         /* ── Service pages (main + sub) → FAQs by service ── */
         Route::get('/website-design-development', 'servicePage')->name('website-design-development');
         Route::get('/business-website-development', 'servicePage')->name('business-website-development');
-        Route::get('/E-Commerce-website-development', 'servicePage')->name('E-Commerce-website-development');
-        Route::get('/E-Learning-LMS-development', 'servicePage')->name('E-Learning-LMS-development');
+        Route::get('/e-commerce-website-development', 'servicePage')->name('e-commerce-website-development');
+        Route::get('/e-learning-lms-development', 'servicePage')->name('e-learning-lms-development');
         Route::get('/classified-portals-development', 'servicePage')->name('classified-portals-development');
         Route::get('/custom-web-applications-development', 'servicePage')->name('custom-web-applications-development');
 
@@ -69,7 +69,7 @@ Route::middleware('maintenance.mode')->group(function () {
 
         Route::get('/mobile-app-development', 'servicePage')->name('mobile-app-development');
         Route::get('/android-applications-development', 'servicePage')->name('android-applications-development');
-        Route::get('/iOS-applications-development', 'servicePage')->name('iOS-applications-development');
+        Route::get('/ios-applications-development', 'servicePage')->name('ios-applications-development');
         Route::get('/flutter-app-development', 'servicePage')->name('flutter-app-development');
 
         Route::get('/digital-branding', 'servicePage')->name('digital-branding');
@@ -78,10 +78,10 @@ Route::middleware('maintenance.mode')->group(function () {
 
         /* ── Industry pages → FAQs by industry ── */
         Route::get('/education-coaching', 'industryPage')->name('education-coaching');
-        Route::get('/retail-E-Commerce-D2C', 'industryPage')->name('retail-E-Commerce-D2C');
-        Route::get('/real-state', 'industryPage')->name('real-state');
+        Route::get('/retail-e-commerce-d2c', 'industryPage')->name('retail-e-commerce-d2c');
+        Route::get('/real-estate-industry', 'industryPage')->name('real-estate-industry');
         Route::get('/healthcare-clinics', 'industryPage')->name('healthcare-clinics');
-        Route::get('/NGO-Non-Profits', 'industryPage')->name('NGO-Non-Profits');
+        Route::get('/ngo-non-profits', 'industryPage')->name('ngo-non-profits');
         Route::get('/manufacturing-export', 'industryPage')->name('manufacturing-export');
         Route::get('/hotels-hospitality', 'industryPage')->name('hotels-hospitality');
         Route::get('/travel-tourism', 'industryPage')->name('travel-tourism');

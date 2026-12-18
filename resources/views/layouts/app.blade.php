@@ -14,6 +14,11 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&amp;display=swap"
         rel="stylesheet" />
+        
+          <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+/>
     <!-- ================= Vendor CSS ================= -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.css" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css" />
@@ -102,12 +107,12 @@
                                                         Development</a>
                                                 </li>
                                                 <li>
-                                                    <a href="{{ route('E-Commerce-website-development') }}">E-Commerce
+                                                    <a href="{{ route('e-commerce-website-development') }}">E-Commerce
                                                         Website
                                                         Development</a>
                                                 </li>
                                                 <li>
-                                                    <a href="{{ route('E-Learning-LMS-development') }}">E-Learning &amp;
+                                                    <a href="{{ route('e-learning-lms-development') }}">E-Learning &amp;
                                                         LMS
                                                         Development</a>
                                                 </li>
@@ -158,7 +163,7 @@
                                                         Development</a>
                                                 </li>
                                                 <li>
-                                                    <a href="{{ route('iOS-applications-development') }}">iOS
+                                                    <a href="{{ route('ios-applications-development') }}">iOS
                                                         Applications
                                                         Development</a>
                                                 </li>
@@ -213,14 +218,14 @@
                                         <a href="{{ route('education-coaching') }}">Education &amp; Coaching</a>
                                     </li>
                                     <li>
-                                        <a href="{{ route('retail-E-Commerce-D2C') }}">Retail, E-Commerce &amp; D2C</a>
+                                        <a href="{{ route('retail-e-commerce-d2c') }}">Retail, E-Commerce &amp; D2C</a>
                                     </li>
-                                    <li><a href="{{ route('real-state') }}">Real Estate</a></li>
+                                    <li><a href="{{ route('real-estate-industry') }}">Real Estate</a></li>
                                     <li>
                                         <a href="{{ route('healthcare-clinics') }}">Healthcare &amp; Clinics</a>
                                     </li>
                                     <li>
-                                        <a href="{{ route('NGO-Non-Profits') }}">NGO &amp; Non-Profits</a>
+                                        <a href="{{ route('ngo-non-profits') }}">NGO &amp; Non-Profits</a>
                                     </li>
                                     <li>
                                         <a href="{{ route('manufacturing-export') }}">Manufacturing &amp; Export</a>
@@ -295,7 +300,7 @@
 
     @yield('content')
 
-    <footer class="site-footer">
+       <footer class="site-footer">
         <!-- Top CTA strip -->
         <div class="footer-cta-strip">
             <div class="container">
@@ -338,8 +343,11 @@
 
                 <!-- Right: actions -->
                 <div class="footer-cta-strip__actions">
-                    <a href="javascript:void(0)" class="btn btn-outline-white">Book a Discovery Call</a>
-                    <a href="javascript:void(0)" class="btn btn-white">Get a Free Quote</a>
+                    @if ($general->whatsapp_url)
+    <a href="{{ $general->whatsapp_url }}" target="_blank" rel="noopener" aria-label="WhatsApp" class="btn btn-outline-white">Chat on WhatsApp</a>
+@endif
+
+                    <button type="button" data-model=".enquire-pop" class="btn btn-white">Get a Free Quote</button>
                 </div>
             </div>
         </div>
@@ -543,8 +551,11 @@
                                     d="m12 2 2.2 4.6 5 .7-3.6 3.6.9 5.1L12 13.6l-4.5 2.4.9-5.1-3.6-3.6 5-.7L12 2Z" />
                             </svg>
                         </span>
-                        <span class="footer-badge__text">Trusted by <strong>150+</strong> businesses across India</span>
+                        <span class="footer-badge__text">Trusted by <strong>250+</strong> businesses across India</span>
                     </div>
+
+                    <!-- Policy links -->
+                   
                 </div>
             </div>
         </div>
@@ -556,19 +567,145 @@
                     @if (filled($general->footer_copyright))
                         {{ $general->footer_copyright }}
                     @else
-                        © {{ date('Y') }} {{ $siteName }}. All rights reserved.
+                        © 2016 - {{ date('Y') }} {{ $siteName }}. All rights reserved.
                     @endif
                 </p>
 
                 <ul class="footer-legal">
                     @foreach ($footerPages as $footerPage)
-                        <li><a href="{{ $footerPage->url }}">{{ $footerPage->page_name }}</a></li>
+                        <li><a href="{{ $footerPage->url }}">{{ $footerPage->heading ?: $footerPage->page_name }}</a></li>
                     @endforeach
                 </ul>
             </div>
         </div>
     </footer>
-    <!-- ================= modals-pop-ups ================= -->
+
+
+    <nav class="float-menu" aria-label="Quick navigation">
+  <a href="{{ route('home') }}" class="float-link {{ request()->routeIs('home') ? 'active' : '' }}">
+    <span class="float-icon">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1V9.5"/></svg>
+    </span>
+    <span class="float-text">Home</span>
+  </a>
+
+  <button type="button" class="float-link" data-model=".mobile-pop" data-filter="industries" aria-label="Industries">
+    <span class="float-icon">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V9l6 4V9l6 4V5h3a3 3 0 0 1 3 3v13z"/><path d="M3 21h18"/></svg>
+    </span>
+    <span class="float-text">Industries</span>
+  </button>
+
+  <button type="button" class="float-link" data-model=".mobile-pop" data-filter="services" aria-label="Our Services">
+    <span class="float-icon">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+    </span>
+    <span class="float-text">Services</span>
+  </button>
+
+  <a href="{{ route('our-works') }}" class="float-link {{ request()->routeIs('our-works') ? 'active' : '' }}">
+    <span class="float-icon">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/><path d="M3 13h18"/></svg>
+    </span>
+    <span class="float-text">Portfolio</span>
+  </a>
+
+  <a href="{{ route('contact') }}" class="float-link {{ request()->routeIs('contact') ? 'active' : '' }}">
+    <span class="float-icon">
+      <i class="fa-regular fa-user"></i>
+    </span>
+    <span class="float-text">Contact</span>
+  </a>
+</nav>
+
+<div class="footer-strip" role="complementary" aria-label="Quick contact">
+  <a href="{{ $general->whatsapp_url ?? 'https://wa.me/917607770184?text=Hi,%20I%20want%20a%20free%20consultation!' }}" target="_blank" rel="noopener" class="btn btn-primary">
+    <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>Chat on WhatsApp
+  </a>
+  <a href="javascript:void(0)" data-model=".enquire-pop" class="btn btn-outline-primary">
+    <i class="fa-solid fa-phone-volume" aria-hidden="true"></i>Get a Callback
+  </a>
+</div>
+<!-- ================= modals-pop-ups ================= -->
+
+
+    <div class="model mobile-pop">
+  <button type="button" class="close" aria-label="Close menu">
+    <svg width="16" height="16" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0.5 0.5L25.5 25.5M0.5 25.5L25.5 0.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    </svg>
+  </button>
+
+  <div class="model-body">
+    <div class="mp-head">
+      <h4 class="mp-title">Industries</h4>
+      <p class="mp-sub"></p>
+    </div>
+
+    <div class="mp-panel" data-panel="industries" data-title="Industries We Serve" data-sub="Tailored digital solutions for every business.">
+      <a href="{{ route('education-coaching') }}" class="mp-card">
+        <span class="mp-icon"><i class="fa-solid fa-graduation-cap"></i></span>
+        <h5>Education &amp; Coaching</h5>
+      </a>
+      <a href="{{ route('retail-e-commerce-d2c') }}" class="mp-card">
+        <span class="mp-icon"><i class="fa-solid fa-cart-shopping"></i></span>
+        <h5>Retail, E-Commerce &amp; D2C</h5>
+      </a>
+      <a href="{{ route('real-estate-industry') }}" class="mp-card">
+        <span class="mp-icon"><i class="fa-solid fa-building"></i></span>
+        <h5>Real Estate</h5>
+      </a>
+      <a href="{{ route('healthcare-clinics') }}" class="mp-card">
+        <span class="mp-icon"><i class="fa-solid fa-heart-pulse"></i></span>
+        <h5>Healthcare &amp; Clinics</h5>
+      </a>
+      <a href="{{ route('ngo-non-profits') }}" class="mp-card">
+        <span class="mp-icon"><i class="fa-solid fa-hand-holding-heart"></i></span>
+        <h5>NGO &amp; Non-Profits</h5>
+      </a>
+      <a href="{{ route('manufacturing-export') }}" class="mp-card">
+        <span class="mp-icon"><i class="fa-solid fa-gears"></i></span>
+        <h5>Manufacturing &amp; Export</h5>
+      </a>
+      <a href="{{ route('hotels-hospitality') }}" class="mp-card">
+        <span class="mp-icon"><i class="fa-solid fa-hotel"></i></span>
+        <h5>Hotels &amp; Hospitality</h5>
+      </a>
+      <a href="{{ route('travel-tourism') }}" class="mp-card">
+        <span class="mp-icon"><i class="fa-solid fa-plane-departure"></i></span>
+        <h5>Travel &amp; Tourism</h5>
+      </a>
+    </div>
+
+    <div class="mp-panel" data-panel="services" data-title="Our Services" data-sub="Everything you need to build and grow online.">
+      <a href="{{ route('business-website-development') }}" class="mp-card">
+        <span class="mp-icon"><i class="fa-solid fa-laptop-code"></i></span>
+        <h5>Website Design &amp; Development</h5>
+      </a>
+      <a href="{{ route('search-engine-optimisation') }}" class="mp-card">
+        <span class="mp-icon"><i class="fa-solid fa-bullhorn"></i></span>
+        <h5>Digital Marketing</h5>
+      </a>
+      <a href="{{ route('android-applications-development') }}" class="mp-card">
+        <span class="mp-icon"><i class="fa-solid fa-mobile-screen-button"></i></span>
+        <h5>Mobile App Development</h5>
+      </a>
+      <a href="{{ route('graphic-designing') }}" class="mp-card">
+        <span class="mp-icon"><i class="fa-solid fa-palette"></i></span>
+        <h5>Graphics &amp; Media</h5>
+      </a>
+    </div>
+  </div>
+
+  <div class="mp-actions">
+    <a href="{{ $general->whatsapp_url ?? 'https://wa.me/917607770184' }}" target="_blank" rel="noopener" class="btn btn-primary">
+      <i class="fa-brands fa-whatsapp"></i>WhatsApp
+    </a>
+    <a href="javascript:void(0)" data-model=".enquire-pop" class="btn btn-outline-primary">
+      <i class="fa-solid fa-phone-volume"></i>Get a Callback
+    </a>
+  </div>
+</div>
 
     <div class="ham-pop">
         <div class="ham-body">
@@ -682,10 +819,10 @@
                             <a href="{{ route('business-website-development') }}">Business Website Development</a>
                         </li>
                         <li>
-                            <a href="{{ route('E-Commerce-website-development') }}">E-Commerce Website Development</a>
+                            <a href="{{ route('e-commerce-website-development') }}">E-Commerce Website Development</a>
                         </li>
                         <li>
-                            <a href="{{ route('E-Learning-LMS-development') }}">E-Learning &amp; LMS Development</a>
+                            <a href="{{ route('e-learning-lms-development') }}">E-Learning &amp; LMS Development</a>
                         </li>
                         <li>
                             <a href="{{ route('classified-portals-development') }}">Classified Portals Development</a>
@@ -727,7 +864,7 @@
                                 Development</a>
                         </li>
                         <li>
-                            <a href="{{ route('iOS-applications-development') }}">iOS Applications Development</a>
+                            <a href="{{ route('ios-applications-development') }}">iOS Applications Development</a>
                         </li>
                         <li>
                             <a href="{{ route('flutter-app-development') }}">Flutter App Development</a>
@@ -754,13 +891,13 @@
                             <a href="{{ route('education-coaching') }}">Education &amp; Coaching</a>
                         </li>
                         <li>
-                            <a href="{{ route('retail-E-Commerce-D2C') }}">Retail, E-Commerce &amp; D2C</a>
+                            <a href="{{ route('retail-e-commerce-d2c') }}">Retail, E-Commerce &amp; D2C</a>
                         </li>
-                        <li><a href="{{ route('real-state') }}">Real Estate</a></li>
+                        <li><a href="{{ route('real-estate-industry') }}">Real Estate</a></li>
                         <li>
                             <a href="{{ route('healthcare-clinics') }}">Healthcare &amp; Clinics</a>
                         </li>
-                        <li><a href="{{ route('NGO-Non-Profits') }}">NGO &amp; Non-Profits</a></li>
+                        <li><a href="{{ route('ngo-non-profits') }}">NGO &amp; Non-Profits</a></li>
                         <li>
                             <a href="{{ route('manufacturing-export') }}">Manufacturing &amp; Export</a>
                         </li>

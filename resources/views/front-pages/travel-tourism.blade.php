@@ -29,16 +29,16 @@
     <section class="travelIntro">
       <div class="container">
         <div class="travelIntro-wrap">
-          <div class="travelIntro-content">
+          <div class="travelIntro-content heading">
             <span class="eyebrow">
               <span class="eyebrow-line"></span>
               ABOUT TRAVEL &amp; TOURISM
             </span>
 
-            <h3>
+            <h2>
               Make Your Travel Business
               <span>Easier To Discover &amp; Explore.</span>
-            </h3>
+            </h2>
 
             <p>
               Travellers often research destinations, packages and experiences
@@ -760,9 +760,10 @@
               Start Your Project <i>↗</i>
             </button>
 
-            <a href="#travelSolutions" class="btn btn-outline-white">
-              Explore Our Solutions <i>↗</i>
-            </a>
+          @if ($general->whatsapp_url)
+    <a href="{{ $general->whatsapp_url }}" target="_blank" rel="noopener" aria-label="WhatsApp" class="btn btn-outline-white">Chat on WhatsApp</a>
+@endif
+
           </div>
         </div>
       </div>

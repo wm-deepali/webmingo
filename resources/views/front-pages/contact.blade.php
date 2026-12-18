@@ -51,7 +51,7 @@
             <span class="eyebrow-line"></span>
             CONTACT WEB MINGO
           </span>
-          <h3>Let's Start With <span>a Conversation.</span></h3>
+          <h2>Let's Start With <span>a Conversation.</span></h2>
           <p>
             Whether you have a project in mind, need help solving a digital
             challenge, or simply want to know more about Web Mingo, we'd love
