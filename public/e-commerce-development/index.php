@@ -5933,7 +5933,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <header class="site-header">
         <div class="wrap">
             <a href="<?php echo $base_url; ?>/e-commerce-development" class="logo">
-                <img loading="lazy" src="<?php echo $base_url; ?>/front/img/header/logo-b.png" alt="Web Mingo Logo">
+                <img loading="lazy" src="<?php echo $base_url; ?>/public/assets/images/logo-b.png" alt="Web Mingo Logo">
             </a>
             <nav class="nav-links">
                 <a href="#home">Home</a>
@@ -7294,7 +7294,7 @@ foreach ($faqs as $faq) { ?>
             <!-- Company -->
             <div class="footer-company">
                 <div class="footer-logo">
-                    <img loading="lazy" src="<?php echo $base_url; ?>/front/img/header/logo-b.png" alt="Web Mingo Logo">
+                    <img loading="lazy" src="<?php echo $base_url; ?>/public/assets/images/logo-b.png" alt="Web Mingo Logo">
                 </div>
 
                 <p>

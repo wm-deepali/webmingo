@@ -9,6 +9,9 @@
          (blog-detail, career-detail) keep full control of their own tags.
       2. Everything else uses the seo_pages row for the current route name.
       3. No row / inactive row => safe defaults.
+
+    All absolute URLs are built from APP_URL (main domain), never from the
+    current request host, so subdomain / demo hosts can't become canonical.
 --}}
 @php
     $seo       = $seo ?? null;
@@ -16,24 +19,35 @@
     $hasTitle  = $__env->hasSection('title');
     $hasMeta   = $__env->hasSection('meta');
 
-    // make "/images/x.jpg" absolute
-    $abs = function ($path) {
+    $base      = rtrim(config('app.url'), '/');
+    $baseHost  = parse_url($base, PHP_URL_HOST);
+
+    // make "/images/x.jpg" absolute on the MAIN domain
+    $abs = function ($path) use ($base) {
         if (!$path) return null;
-        return \Illuminate\Support\Str::startsWith($path, ['http://', 'https://']) ? $path : url($path);
+        return \Illuminate\Support\Str::startsWith($path, ['http://', 'https://'])
+            ? $path
+            : $base . '/' . ltrim($path, '/');
     };
 
-    $title     = $seo->meta_title ?? $site;
-    $desc      = $seo->meta_description ?? null;
-    $canonical = $seo->canonical_url ?? url()->current();   // current() drops ?query / ?page=
-    $robots    = $seo->robots ?? 'index, follow';
+    $title = filled($seo?->meta_title) ? $seo->meta_title : $site;
+    $desc  = filled($seo?->meta_description) ? $seo->meta_description : null;
 
-    $ogTitle   = $seo->og_title ?? $title;
-    $ogDesc    = $seo->og_description ?? $desc;
-    $ogImage   = $abs($seo->og_image ?? null);
+    // Canonical: admin value only if it is on the main domain, else main domain + current path
+    $canonicalRaw = $seo?->canonical_url;
+    $canonical = (filled($canonicalRaw) && parse_url($canonicalRaw, PHP_URL_HOST) === $baseHost)
+        ? $canonicalRaw
+        : $base . '/' . ltrim(request()->path(), '/');   // path only: drops ?query / ?page=
 
-    $twTitle   = $seo->twitter_title ?? $ogTitle;
-    $twDesc    = $seo->twitter_description ?? $ogDesc;
-    $twImage   = $abs($seo->twitter_image ?? null) ?: $ogImage;
+    $robots = filled($seo?->robots) ? $seo->robots : 'index, follow';
+
+    $ogTitle = filled($seo?->og_title) ? $seo->og_title : $title;
+    $ogDesc  = filled($seo?->og_description) ? $seo->og_description : $desc;
+    $ogImage = $abs($seo?->og_image);
+
+    $twTitle = filled($seo?->twitter_title) ? $seo->twitter_title : $ogTitle;
+    $twDesc  = filled($seo?->twitter_description) ? $seo->twitter_description : $ogDesc;
+    $twImage = $abs($seo?->twitter_image) ?: $ogImage;
 @endphp
 
 @if ($hasTitle)
@@ -57,7 +71,7 @@
     {{-- Open Graph --}}
     <meta property="og:site_name" content="{{ $site }}" />
     <meta property="og:locale" content="en_IN" />
-    <meta property="og:type" content="{{ $seo->og_type ?? 'website' }}" />
+    <meta property="og:type" content="{{ $seo?->og_type ?: 'website' }}" />
     <meta property="og:title" content="{{ $ogTitle }}" />
     @if ($ogDesc)
         <meta property="og:description" content="{{ $ogDesc }}" />
@@ -68,7 +82,7 @@
     @endif
 
     {{-- Twitter / X --}}
-    <meta name="twitter:card" content="{{ $seo->twitter_card ?? 'summary_large_image' }}" />
+    <meta name="twitter:card" content="{{ $seo?->twitter_card ?: 'summary_large_image' }}" />
     <meta name="twitter:title" content="{{ $twTitle }}" />
     @if ($twDesc)
         <meta name="twitter:description" content="{{ $twDesc }}" />

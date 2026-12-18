@@ -18,10 +18,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   gtag('config', 'G-2ZLFLJ108R');
 </script>
 
-{{-- Universal Analytics (UA-138726351-1): dead since July 2023, disabled
-<script async src="https://www.googletagmanager.com/gtag/js?id=UA-138726351-1"></script>
-<script>gtag('config', 'UA-138726351-1');</script>
---}}
+<!-- Universal Analytics (UA-138726351-1) removed: dead since July 2023 -->
 
 <!-- Meta Pixel Code -->
 <script>
@@ -39,60 +36,63 @@ fbq('track', 'PageView');
 <!-- End Meta Pixel Code -->
 
 @if (request()->routeIs('home'))
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "WEB MINGO IT SOLUTIONS PVT LTD",
-  "url": "https://www.webmingo.com/",
-  "logo": "https://www.webmingo.com/front/img/header/logo.png",
-  "contactPoint": {
-    "@type": "ContactPoint",
-    "telephone": "+91-7607770184",
-    "contactType": "business",
-    "availableLanguage": "en"
-  },
-  "sameAs": [
-    "https://www.facebook.com/webmingoweb",
-    "https://twitter.com/webmingoweb",
-    "https://www.instagram.com/webmingoweb",
-    "https://www.linkedin.com/company/webmingoweb"
-  ]
-}
-</script>
+    @php
+        $orgSchema = [
+            '@context' => 'https://schema.org',
+            '@type' => 'Organization',
+            'name' => 'WEB MINGO IT SOLUTIONS PVT LTD',
+            'url' => 'https://www.webmingo.com/',
+            'logo' => 'https://www.webmingo.com/public/assets/images/logo-c.png',
+            'contactPoint' => [
+                '@type' => 'ContactPoint',
+                'telephone' => '+91-7607770184',
+                'contactType' => 'business',
+                'availableLanguage' => 'en',
+            ],
+            'sameAs' => [
+                'https://www.facebook.com/webmingoweb',
+                'https://twitter.com/webmingoweb',
+                'https://www.instagram.com/webmingoweb',
+                'https://www.linkedin.com/company/webmingoweb',
+            ],
+        ];
 
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "Web Mingo IT Solutions Pvt. Ltd.",
-  "url": "https://www.webmingo.com/",
-  "logo": "https://www.webmingo.com/front/img/header/logo-b.png",
-  "image": "https://www.webmingo.com/front/img/header/logo-b.png",
-  "description": "Website Design and Web Development Company in Noida and Lucknow",
-  "email": "business@webmingo.com",
-  "telephone": "+91-7607770184",
-  "foundingDate": "2016",
-  "priceRange": "$$",
-  "openingHours": "Mo-Sa 09:00-18:00",
-  "address": [
-    {
-      "@type": "PostalAddress",
-      "streetAddress": "1st Floor, Dayal Chamber, 3-Way Road, Ram Mohan Rai Marg, Hazratganj",
-      "addressLocality": "Lucknow",
-      "addressRegion": "Uttar Pradesh",
-      "postalCode": "226001",
-      "addressCountry": "IN"
-    },
-    {
-      "@type": "PostalAddress",
-      "streetAddress": "Plot No. A-40, i-Thum IT Park, Sector 62",
-      "addressLocality": "Noida",
-      "addressRegion": "Uttar Pradesh",
-      "postalCode": "201301",
-      "addressCountry": "IN"
-    }
-  ]
-}
-</script>
+        $businessSchema = [
+            '@context' => 'https://schema.org',
+            '@type' => 'LocalBusiness',
+            'name' => 'Web Mingo IT Solutions Pvt. Ltd.',
+            'url' => 'https://www.webmingo.com/',
+            'logo' => 'https://www.webmingo.com/public/assets/images/logo-b.png',
+            'image' => 'https://www.webmingo.com/public/assets/images/logo-b.png',
+            'description' => 'Website Design and Web Development Company in Noida and Lucknow',
+            'email' => 'business@webmingo.com',
+            'telephone' => '+91-7607770184',
+            'foundingDate' => '2016',
+            'priceRange' => '$$',
+            'openingHours' => 'Mo-Sa 09:00-18:00',
+            'address' => [
+                [
+                    '@type' => 'PostalAddress',
+                    'streetAddress' => '1st Floor, Dayal Chamber, 3-Way Road, Ram Mohan Rai Marg, Hazratganj',
+                    'addressLocality' => 'Lucknow',
+                    'addressRegion' => 'Uttar Pradesh',
+                    'postalCode' => '226001',
+                    'addressCountry' => 'IN',
+                ],
+                [
+                    '@type' => 'PostalAddress',
+                    'streetAddress' => 'Plot No. A-40, i-Thum IT Park, Sector 62',
+                    'addressLocality' => 'Noida',
+                    'addressRegion' => 'Uttar Pradesh',
+                    'postalCode' => '201301',
+                    'addressCountry' => 'IN',
+                ],
+            ],
+        ];
+
+        $schemaFlags = JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT;
+    @endphp
+
+    <script type="application/ld+json">{!! json_encode($orgSchema, $schemaFlags) !!}</script>
+    <script type="application/ld+json">{!! json_encode($businessSchema, $schemaFlags) !!}</script>
 @endif

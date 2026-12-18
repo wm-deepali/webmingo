@@ -1,10 +1,12 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-@foreach ($pages as $page)
+@foreach ($urls as $u)
     <url>
-        <loc>{{ $page->canonical_url ?: url($page->slug ?: '/') }}</loc>
-        <lastmod>{{ $page->updated_at->toAtomString() }}</lastmod>
-        <changefreq>{{ $page->sitemap_changefreq }}</changefreq>
-        <priority>{{ number_format($page->sitemap_priority, 1) }}</priority>
+        <loc>{{ $u['loc'] }}</loc>
+@if ($u['lastmod'])
+        <lastmod>{{ $u['lastmod'] }}</lastmod>
+@endif
+        <changefreq>{{ $u['changefreq'] }}</changefreq>
+        <priority>{{ $u['priority'] }}</priority>
     </url>
 @endforeach
 </urlset>

@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     @include('partials.tracking-head')
     @include('partials.seo')
+    @include('partials.json-ld')
     @if ($general->favicon_url)
         <link rel="icon" href="{{ $general->favicon_url }}" />
     @endif
@@ -35,7 +36,7 @@
 </head>
 
 <body>
-    @include('partials.tracking-body') 
+    @include('partials.tracking-body')
     @php
         $siteName = $general->site_name ?: config('app.name');
         $contactEmail = $general->contact_email;
