@@ -50,7 +50,7 @@ Route::middleware('maintenance.mode')->group(function () {
         Route::get('/page/{slug}', 'dynamicPage')->name('dynamic-page');
 
         Route::view('/about', 'front-pages.about')->name('about');
-        Route::view('/lifeAt', 'front-pages.lifeAt')->name('lifeAt');
+        Route::view('/life-at-webmingo', 'front-pages.lifeAt')->name('life-at-webmingo');
         Route::view('/our-works', 'front-pages.our-works')->name('our-works');
 
         /* ── Service pages (main + sub) → FAQs by service ── */

@@ -342,37 +342,37 @@
         <div class="home-secA-logos">
           <div class="logo-item">
             <span class="logo-index"> 01 </span>
-            <img src="assets/images/home/brands/client1.svg" alt="client logo" />
+            <img src="{{ asset('assets/images/home/brands/client1.svg')}}" alt="client logo" />
           </div>
 
           <div class="logo-item">
             <span class="logo-index"> 02 </span>
-            <img src="assets/images/home/brands/client2.png" alt="Client logo" />
+            <img src="{{ asset('assets/images/home/brands/client2.png')}}" alt="Client logo" />
           </div>
 
           <div class="logo-item">
             <span class="logo-index"> 03 </span>
-            <img src="assets/images/home/brands/client3.png" alt="Client logo" />
+            <img src="{{ asset('assets/images/home/brands/client3.png')}}" alt="Client logo" />
           </div>
 
           <div class="logo-item">
             <span class="logo-index"> 04 </span>
-            <img src="assets/images/home/brands/client4.png" alt="Client logo" />
+            <img src="{{ asset('assets/images/home/brands/client4.png')}}" alt="Client logo" />
           </div>
 
           <div class="logo-item">
             <span class="logo-index"> 05 </span>
-            <img src="assets/images/home/brands/client5.png" alt="Client logo" />
+            <img src="{{ asset('assets/images/home/brands/client5.png')}}" alt="Client logo" />
           </div>
 
           <div class="logo-item">
             <span class="logo-index"> 06 </span>
-            <img src="assets/images/home/brands/client6.png" alt="Client logo" />
+            <img src="{{ asset('assets/images/home/brands/client6.png')}}" alt="Client logo" />
           </div>
 
           <div class="logo-item">
             <span class="logo-index"> 07 </span>
-            <img src="assets/images/home/brands/client7.png" alt="Client logo" />
+            <img src="{{ asset('assets/images/home/brands/client7.png')}}" alt="Client logo" />
           </div>
 
           <a href="javascript:void(0)" data-model=".enquire-pop" class="logo-item logo-cta">
@@ -397,49 +397,49 @@
               <div class="swiper-slide">
                 <div class="logo-item">
                   <span class="logo-index"> 01 </span>
-                  <img src="assets/images/home/brands/client1.svg" alt="client logo" />
+                  <img src="{{ asset('assets/images/home/brands/client1.svg')}}" alt="client logo" />
                 </div>
               </div>
 
               <div class="swiper-slide">
                 <div class="logo-item">
                   <span class="logo-index"> 02 </span>
-                  <img src="assets/images/home/brands/client2.png" alt="Client logo" />
+                  <img src="{{ asset('assets/images/home/brands/client2.png')}}" alt="Client logo" />
                 </div>
               </div>
 
               <div class="swiper-slide">
                 <div class="logo-item">
                   <span class="logo-index"> 03 </span>
-                  <img src="assets/images/home/brands/client3.png" alt="Client logo" />
+                  <img src="{{ asset('assets/images/home/brands/client3.png')}}" alt="Client logo" />
                 </div>
               </div>
 
               <div class="swiper-slide">
                 <div class="logo-item">
                   <span class="logo-index"> 04 </span>
-                  <img src="assets/images/home/brands/client4.png" alt="Client logo" />
+                  <img src="{{ asset('assets/images/home/brands/client4.png')}}" alt="Client logo" />
                 </div>
               </div>
 
               <div class="swiper-slide">
                 <div class="logo-item">
                   <span class="logo-index"> 05 </span>
-                  <img src="assets/images/home/brands/client5.png" alt="Client logo" />
+                  <img src="{{ asset('assets/images/home/brands/client5.png')}}" alt="Client logo" />
                 </div>
               </div>
 
               <div class="swiper-slide">
                 <div class="logo-item">
                   <span class="logo-index"> 06 </span>
-                  <img src="assets/images/home/brands/client6.png" alt="Client logo" />
+                  <img src="{{ asset('assets/images/home/brands/client6.png')}}" alt="Client logo" />
                 </div>
               </div>
 
               <div class="swiper-slide">
                 <div class="logo-item">
                   <span class="logo-index"> 07 </span>
-                  <img src="assets/images/home/brands/client7.png" alt="Client logo" />
+                  <img src="{{ asset('assets/images/home/brands/client7.png')}}" alt="Client logo" />
                 </div>
               </div>
 
@@ -507,8 +507,8 @@
           </div>
 
           <div class="about-media">
-            <img class="media-img media-img--a" src="assets/images/home/webming2.png" alt="" />
-            <img class="media-img media-img--b" src="assets/images/home/webming1.png" alt="" />
+            <img class="media-img media-img--a" src="{{ asset('assets/images/home/webming2.png')}}" alt="" />
+            <img class="media-img media-img--b" src="{{ asset('assets/images/home/webming1.png')}}" alt="" />
 
             <div class="media-stat">
               <strong>10<span>+</span></strong>
@@ -646,7 +646,7 @@
                 <div class="swiper-wrapper">
                   <div class="swiper-slide">
                     <div class="visual-card">
-                      <img src="assets/images/home/education1.png" alt="Education & Coaching" />
+                      <img src="{{ asset('assets/images/home/education1.png')}}" alt="Education & Coaching" />
                       <div class="visual-overlay"></div>
                       <div class="visual-panel">
                         <h4>Education &amp; Coaching</h4>
@@ -669,7 +669,7 @@
 
                   <div class="swiper-slide">
                     <div class="visual-card">
-                      <img src="assets/images/home/retail1.png" alt="Retail, E-Commerce & D2C" />
+                      <img src="{{ asset('assets/images/home/retail1.png')}}" alt="Retail, E-Commerce & D2C" />
                       <div class="visual-overlay"></div>
                       <div class="visual-panel">
                         <h4>Retail, E-Commerce &amp; D2C</h4>
@@ -692,7 +692,7 @@
 
                   <div class="swiper-slide">
                     <div class="visual-card">
-                      <img src="assets/images/home/realstate1.png" alt="Real Estate" />
+                      <img src="{{ asset('assets/images/home/realstate1.png')}}" alt="Real Estate" />
                       <div class="visual-overlay"></div>
                       <div class="visual-panel">
                         <h4>Real Estate</h4>
@@ -715,7 +715,7 @@
 
                   <div class="swiper-slide">
                     <div class="visual-card">
-                      <img src="assets/images/home/healthcare.png" alt="Healthcare & Clinics" />
+                      <img src="{{ asset('assets/images/home/healthcare.png')}}" alt="Healthcare & Clinics" />
                       <div class="visual-overlay"></div>
                       <div class="visual-panel">
                         <h4>Healthcare &amp; Clinics</h4>
@@ -738,7 +738,7 @@
 
                   <div class="swiper-slide">
                     <div class="visual-card">
-                      <img src="assets/images/home/ngo1.png" alt="NGO & Non-Profits" />
+                      <img src="{{ asset('assets/images/home/ngo1.png')}}" alt="NGO & Non-Profits" />
                       <div class="visual-overlay"></div>
                       <div class="visual-panel">
                         <h4>NGO &amp; Non-Profits</h4>
@@ -761,7 +761,7 @@
 
                   <div class="swiper-slide">
                     <div class="visual-card">
-                      <img src="assets/images/home/manufacturing1.png" alt="Manufacturing & Export" />
+                      <img src="{{ asset('assets/images/home/manufacturing1.png')}}" alt="Manufacturing & Export" />
                       <div class="visual-overlay"></div>
                       <div class="visual-panel">
                         <h4>Manufacturing &amp; Export</h4>
@@ -784,7 +784,7 @@
 
                   <div class="swiper-slide">
                     <div class="visual-card">
-                      <img src="assets/images/home/hotel1.png" alt="Hotels & Hospitality" />
+                      <img src="{{ asset('assets/images/home/hotel1.png')}}" alt="Hotels & Hospitality" />
                       <div class="visual-overlay"></div>
                       <div class="visual-panel">
                         <h4>Hotels &amp; Hospitality</h4>
@@ -807,7 +807,7 @@
 
                   <div class="swiper-slide">
                     <div class="visual-card">
-                      <img src="assets/images/home/travel1.png" alt="Travel & Tourism" />
+                      <img src="{{ asset('assets/images/home/travel1.png')}}" alt="Travel & Tourism" />
                       <div class="visual-overlay"></div>
                       <div class="visual-panel">
                         <h4>Travel &amp; Tourism</h4>
@@ -900,7 +900,7 @@
             </div>
 
             <div class="row-preview">
-              <img src="assets/images/home/web-sec.jpg" alt="Website Design and Development" />
+              <img src="{{ asset('assets/images/home/web-sec.jpg')}}" alt="Website Design and Development" />
             </div>
           </li>
 
@@ -933,7 +933,7 @@
             </div>
 
             <div class="row-preview">
-              <img src="assets/images/home/DigitalMarketing.avif" alt="Digital Marketing Services" />
+              <img src="{{ asset('assets/images/home/DigitalMarketing.avif')}}" alt="Digital Marketing Services" />
             </div>
           </li>
 
@@ -965,7 +965,7 @@
             </div>
 
             <div class="row-preview">
-              <img src="assets/images/home/MobileAppDevelopment.avif" alt="Mobile App Development" />
+              <img src="{{ asset('assets/images/home/MobileAppDevelopment.avif')}}" alt="Mobile App Development" />
             </div>
           </li>
 
@@ -998,7 +998,7 @@
             </div>
 
             <div class="row-preview">
-              <img src="assets/images/home/SocialMediaMarketing.avif" alt="Digital Branding Services" />
+              <img src="{{ asset('assets/images/home/SocialMediaMarketing.avif')}}" alt="Digital Branding Services" />
             </div>
           </li>
         </ul>
@@ -1034,7 +1034,7 @@
       <div class="container">
         <div class="home-secB-wrapper">
           <div class="home-secB-image">
-            <img src="assets/images/home/mingo.png" alt="Web Mingo digital team" />
+            <img src="{{ asset('assets/images/home/mingo.png')}}" alt="Web Mingo digital team" />
           </div>
           <div class="home-secB-content">
             <div class="heading">
@@ -1064,15 +1064,15 @@
                 <div class="creative-card">
                   <div class="creative-gallery">
                     <div class="creative-image image-one">
-                      <img src="assets/images/home/retail.png" alt="Web design project" />
+                      <img src="{{ asset('assets/images/home/retail.png')}}" alt="Web design project" />
                     </div>
 
                     <div class="creative-image image-two">
-                      <img src="assets/images/home/ecommerce.png" alt="Website development project" />
+                      <img src="{{ asset('assets/images/home/ecommerce.png')}}" alt="Website development project" />
                     </div>
 
                     <div class="creative-image image-three">
-                      <img src="assets/images/home/ecommerce.png" alt="Digital marketing project" />
+                      <img src="{{ asset('assets/images/home/ecommerce.png')}}" alt="Digital marketing project" />
                     </div>
                   </div>
 
@@ -1113,7 +1113,7 @@
 
                 <!-- WORLDWIDE CARD -->
                 <div class="worldwide-card">
-                  <img src="assets/images/home/ecommerce.png" alt="Web Mingo working with businesses" />
+                  <img src="{{ asset('assets/images/home/ecommerce.png')}}" alt="Web Mingo working with businesses" />
 
                   <div class="worldwide-overlay">
                     <div class="worldwide-text">
@@ -1197,11 +1197,11 @@
                 <div class="swiper-slide">
                   <div class="frame-compare swiper-no-swiping" data-compare style="--pos: 50%">
                     <div class="compare-after">
-                      <img src="assets/images/beforeAfter/jameelAfter.png" alt="After redesign — Jameel Nursery"
+                      <img src="{{ asset('assets/images/beforeAfter/jameelAfter.png')}}" alt="After redesign — Jameel Nursery"
                         width="920" height="575" draggable="false" />
                     </div>
                     <div class="compare-before">
-                      <img src="assets/images/beforeAfter/jameelBefore.png" alt="Before redesign — Jameel Nursery"
+                      <img src="{{ asset('assets/images/beforeAfter/jameelBefore.png')}}" alt="Before redesign — Jameel Nursery"
                         width="920" height="575" draggable="false" />
                     </div>
                     <span class="compare-tag tag-before">Before</span>
@@ -1222,11 +1222,11 @@
                 <div class="swiper-slide">
                   <div class="frame-compare swiper-no-swiping" data-compare style="--pos: 50%">
                     <div class="compare-after">
-                      <img src="assets/images/beforeAfter/gautamAfter.png" alt="After redesign — Gautam" width="920"
+                      <img src="{{ asset('assets/images/beforeAfter/gautamAfter.png')}}" alt="After redesign — Gautam" width="920"
                         height="575" draggable="false" />
                     </div>
                     <div class="compare-before">
-                      <img src="assets/images/beforeAfter/gautamBefore.png" alt="Before redesign — Gautam" width="920"
+                      <img src="{{ asset('assets/images/beforeAfter/gautamBefore.png')}}" alt="Before redesign — Gautam" width="920"
                         height="575" draggable="false" />
                     </div>
                     <span class="compare-tag tag-before">Before</span>
@@ -1247,11 +1247,11 @@
                 <div class="swiper-slide">
                   <div class="frame-compare swiper-no-swiping" data-compare style="--pos: 50%">
                     <div class="compare-after">
-                      <img src="assets/images/beforeAfter/indotourAfter.png"
+                      <img src="{{ asset('assets/images/beforeAfter/indotourAfter.png')}}"
                         alt="After redesign — Indo Tours & Adventures" width="920" height="575" draggable="false" />
                     </div>
                     <div class="compare-before">
-                      <img src="assets/images/beforeAfter/indotourBefore.png"
+                      <img src="{{ asset('assets/images/beforeAfter/indotourBefore.png')}}"
                         alt="Before redesign — Indo Tours & Adventures" width="920" height="575" draggable="false" />
                     </div>
                     <span class="compare-tag tag-before">Before</span>
@@ -1324,7 +1324,7 @@
                   <div class="swiper-slide">
                     <article class="portfolio-card">
                       <div class="portfolio-card__media">
-                        <img src="assets/images/website/portfolio/wahid.png" alt="Wahid Biryani website" loading="lazy" />
+                        <img src="{{ asset('assets/images/website/portfolio/wahid.png')}}" alt="Wahid Biryani website" loading="lazy" />
                       </div>
 
                       <div class="portfolio-card__info">
@@ -1359,7 +1359,7 @@
                   <div class="swiper-slide">
                     <article class="portfolio-card">
                       <div class="portfolio-card__media">
-                        <img src="assets/images/website/portfolio/indotour.png" alt="Indo Tours & Adventures website"
+                        <img src="{{ asset('assets/images/website/portfolio/indotour.png')}}" alt="Indo Tours & Adventures website"
                           loading="lazy" />
                       </div>
 
@@ -1399,7 +1399,7 @@
                   <div class="swiper-slide">
                     <article class="portfolio-card">
                       <div class="portfolio-card__media">
-                        <img src="assets/images/website/portfolio/tirkey.png" alt="Tirkey International website"
+                        <img src="{{ asset('assets/images/website/portfolio/tirkey.png')}}" alt="Tirkey International website"
                           loading="lazy" />
                       </div>
 
@@ -1437,7 +1437,7 @@
                   <div class="swiper-slide">
                     <article class="portfolio-card">
                       <div class="portfolio-card__media">
-                        <img src="assets/images/website/portfolio/jameel.png" alt="Jameel Nursery website"
+                        <img src="{{ asset('assets/images/website/portfolio/jameel.png')}}" alt="Jameel Nursery website"
                           loading="lazy" />
                       </div>
 
@@ -1497,7 +1497,7 @@
                   <div class="swiper-slide">
                     <article class="portfolio-card">
                       <div class="portfolio-card__media">
-                        <img src="assets/images/website/portfolio/b2b.png" alt="B2B Gifts India website" loading="lazy" />
+                        <img src="{{ asset('assets/images/website/portfolio/b2b.png')}}" alt="B2B Gifts India website" loading="lazy" />
                       </div>
 
                       <div class="portfolio-card__info">
@@ -1535,7 +1535,7 @@
                   <div class="swiper-slide">
                     <article class="portfolio-card">
                       <div class="portfolio-card__media">
-                        <img src="assets/images/website/portfolio/oudhyana.png" alt="Oudhyana Chikankari website"
+                        <img src="{{ asset('assets/images/website/portfolio/oudhyana.png')}}" alt="Oudhyana Chikankari website"
                           loading="lazy" />
                       </div>
 
@@ -1573,7 +1573,7 @@
                   <div class="swiper-slide">
                     <article class="portfolio-card">
                       <div class="portfolio-card__media">
-                        <img src="assets/images/website/portfolio/la-pavone.png" alt="La Pavone perfume website"
+                        <img src="{{ asset('assets/images/website/portfolio/la-pavone.png')}}" alt="La Pavone perfume website"
                           loading="lazy" />
                       </div>
 
@@ -1610,7 +1610,7 @@
                   <div class="swiper-slide">
                     <article class="portfolio-card">
                       <div class="portfolio-card__media">
-                        <img src="assets/images/website/portfolio/vansh.png" alt="Web Mingo IT Solutions website"
+                        <img src="{{ asset('assets/images/website/portfolio/vansh.png')}}" alt="Web Mingo IT Solutions website"
                           loading="lazy" />
                       </div>
 
@@ -1672,7 +1672,7 @@
                   <div class="swiper-slide">
                     <article class="portfolio-card">
                       <div class="portfolio-card__media">
-                        <img src="assets/images/website/portfolio/Exam-Time.png"
+                        <img src="{{ asset('assets/images/website/portfolio/Exam-Time.png')}}"
                           alt="The Exam Time online exam preparation website" loading="lazy" />
                       </div>
 
@@ -1708,7 +1708,7 @@
                   <div class="swiper-slide">
                     <article class="portfolio-card">
                       <div class="portfolio-card__media">
-                        <img src="assets/images/website/portfolio/Adhyayanam.png" alt="Adhyayanam IAS coaching website"
+                        <img src="{{ asset('assets/images/website/portfolio/Adhyayanam.png')}}" alt="Adhyayanam IAS coaching website"
                           loading="lazy" />
                       </div>
 
@@ -1744,7 +1744,7 @@
                   <div class="swiper-slide">
                     <article class="portfolio-card">
                       <div class="portfolio-card__media">
-                        <img src="assets/images/website/portfolio/RACE-IAS.png" alt="RACE IAS coaching website"
+                        <img src="{{ asset('assets/images/website/portfolio/RACE-IAS.png')}}" alt="RACE IAS coaching website"
                           loading="lazy" />
                       </div>
 
@@ -1804,7 +1804,7 @@
                   <div class="swiper-slide">
                     <article class="portfolio-card">
                       <div class="portfolio-card__media">
-                        <img src="assets/images/website/portfolio/apnaShaher.png"
+                        <img src="{{ asset('assets/images/website/portfolio/apnaShaher.png')}}"
                           alt="ApnaShaher institute listing website" loading="lazy" />
                       </div>
 
@@ -1841,7 +1841,7 @@
                   <div class="swiper-slide">
                     <article class="portfolio-card">
                       <div class="portfolio-card__media">
-                        <img src="assets/images/website/portfolio/pahughar.png"
+                        <img src="{{ asset('assets/images/website/portfolio/pahughar.png')}}"
                           alt="PashuGhar livestock and dairy marketplace website" loading="lazy" />
                       </div>
 
@@ -1878,7 +1878,7 @@
                   <div class="swiper-slide">
                     <article class="portfolio-card">
                       <div class="portfolio-card__media">
-                        <img src="assets/images/website/portfolio/welcomePost.png" alt="Welcome Post classifieds website"
+                        <img src="{{ asset('assets/images/website/portfolio/welcomePost.png')}}" alt="Welcome Post classifieds website"
                           loading="lazy" />
                       </div>
 
@@ -1938,7 +1938,7 @@
                   <div class="swiper-slide">
                     <article class="portfolio-card">
                       <div class="portfolio-card__media">
-                        <img src="assets/images/website/portfolio/prakashNews.png" alt="Prakash Prabhaw News website"
+                        <img src="{{ asset('assets/images/website/portfolio/prakashNews.png')}}" alt="Prakash Prabhaw News website"
                           loading="lazy" />
                       </div>
 
@@ -1977,7 +1977,7 @@
                   <div class="swiper-slide">
                     <article class="portfolio-card">
                       <div class="portfolio-card__media">
-                        <img src="assets/images/website/portfolio/tejyoug.png" alt="Tejyug News website" loading="lazy" />
+                        <img src="{{ asset('assets/images/website/portfolio/tejyoug.png')}}" alt="Tejyug News website" loading="lazy" />
                       </div>
 
                       <div class="portfolio-card__info">
@@ -2037,7 +2037,7 @@
                   <div class="swiper-slide">
                     <article class="portfolio-card">
                       <div class="portfolio-card__media">
-                        <img src="assets/images/website/portfolio/help-children.png"
+                        <img src="{{ asset('assets/images/website/portfolio/help-children.png')}}"
                           alt="Help The Children Foundation website" loading="lazy" />
                       </div>
 
@@ -2077,7 +2077,7 @@
                   <div class="swiper-slide">
                     <article class="portfolio-card">
                       <div class="portfolio-card__media">
-                        <img src="assets/images/website/portfolio/smile.png" alt="Smile Child Care Foundation website"
+                        <img src="{{ asset('assets/images/website/portfolio/smile.png')}}" alt="Smile Child Care Foundation website"
                           loading="lazy" />
                       </div>
 
@@ -2117,7 +2117,7 @@
                   <div class="swiper-slide">
                     <article class="portfolio-card">
                       <div class="portfolio-card__media">
-                        <img src="assets/images/website/portfolio/smileFoundaiton.png" alt="Smile Foundation website"
+                        <img src="{{ asset('assets/images/website/portfolio/smileFoundaiton.png')}}" alt="Smile Foundation website"
                           loading="lazy" />
                       </div>
 
@@ -2176,7 +2176,7 @@
                   <div class="swiper-slide">
                     <article class="portfolio-card">
                       <div class="portfolio-card__media">
-                        <img src="assets/images/website/portfolio/bookEmpire.png"
+                        <img src="{{ asset('assets/images/website/portfolio/bookEmpire.png')}}"
                           alt="Book Empire online bookstore website" loading="lazy" />
                       </div>
 
@@ -2211,7 +2211,7 @@
                   <div class="swiper-slide">
                     <article class="portfolio-card">
                       <div class="portfolio-card__media">
-                        <img src="assets/images/website/portfolio/nuvemPrint.png"
+                        <img src="{{ asset('assets/images/website/portfolio/nuvemPrint.png')}}"
                           alt="Nuvem Print digital book printing website" loading="lazy" />
                       </div>
 
@@ -2246,7 +2246,7 @@
                   <div class="swiper-slide">
                     <article class="portfolio-card">
                       <div class="portfolio-card__media">
-                        <img src="assets/images/website/portfolio/ashton.png"
+                        <img src="{{ asset('assets/images/website/portfolio/ashton.png')}}"
                           alt="Ashton & Well business setup in Dubai website" loading="lazy" />
                       </div>
 
@@ -2314,7 +2314,7 @@
               <!-- 01 — E-Commerce -->
               <div class="business-card business-card--blue">
                 <div class="business-card__image">
-                  <img src="assets/images/home/ecommer-solution1.png" alt="E-Commerce Solutions" />
+                  <img src="{{ asset('assets/images/home/ecommer-solution1.png')}}" alt="E-Commerce Solutions" />
                 </div>
 
                 <div class="business-card__body">
@@ -2342,7 +2342,7 @@
               <!-- 02 — EdTech & LMS -->
               <div class="business-card business-card--yellow">
                 <div class="business-card__image">
-                  <img src="assets/images/home/etech1.png" alt="EdTech & LMS Solutions" />
+                  <img src="{{ asset('assets/images/home/etech1.png')}}" alt="EdTech & LMS Solutions" />
                 </div>
 
                 <div class="business-card__body">
@@ -2372,7 +2372,7 @@
               <!-- 03 — Classified Portal -->
               <div class="business-card business-card--green">
                 <div class="business-card__image">
-                  <img src="assets/images/home/clasified1.png" alt="Classified Portal Solutions" />
+                  <img src="{{ asset('assets/images/home/clasified1.png')}}" alt="Classified Portal Solutions" />
                 </div>
 
                 <div class="business-card__body">
@@ -2779,7 +2779,7 @@
 
           <div class="app-promo-visual">
             <div class="phone phone--back">
-              <img src="assets/images/enquire.png" alt="Web Mingo digital project" />
+              <img src="{{ asset('assets/images/enquire.png')}}" alt="Web Mingo digital project" />
             </div>
           </div>
         </div>

@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @push('styles')
-  <link rel="stylesheet" href="assets/sass/service/service.css" />
+  <link rel="stylesheet" href="{{ asset('assets/sass/service/service.css')}}" />
 @endpush
 
 @section('content')
@@ -71,7 +71,7 @@
         <div class="bizTypes-grid">
           <article class="bizTypes-item bizTypes-item--featured">
             <div class="bizTypes-media">
-              <img src="assets/images/website/corparate.png" alt="Corporate business website" loading="lazy" />
+              <img src="{{ asset('assets/images/website/corparate.png')}}" alt="Corporate business website" loading="lazy" />
             </div>
             <h4>Corporate Website</h4>
             <p>
@@ -489,7 +489,7 @@
           </div>
 
           <div class="bizScale-bottom__zig" aria-hidden="true">
-            <img src="assets/icon/zig-zag.png" alt="" />
+            <img src="{{ asset('assets/icon/zig-zag.png')}}" alt="" />
           </div>
 
           <div class="bizScale-bottom__action">
@@ -1151,7 +1151,7 @@
           <!-- Education & Coaching -->
           <li>
             <a href="{{ route('education-coaching') }}">
-              <img src="assets/images/website/education.jpg" alt="Education and coaching business" loading="lazy" />
+              <img src="{{ asset('assets/images/website/education.jpg')}}" alt="Education and coaching business" loading="lazy" />
 
               <span class="secH-name">Education &amp; Coaching</span>
               <span class="secH-desc">
@@ -1163,7 +1163,7 @@
           <!-- Retail, E-Commerce & D2C -->
           <li>
             <a href="{{ route('retail-E-Commerce-D2C') }}">
-              <img src="assets/images/website/retail.jpg" alt="Retail and e-commerce business" loading="lazy" />
+              <img src="{{ asset('assets/images/website/retail.jpg')}}" alt="Retail and e-commerce business" loading="lazy" />
 
               <span class="secH-name">Retail, E-Commerce &amp; D2C</span>
               <span class="secH-desc">
@@ -1175,7 +1175,7 @@
           <!-- Real Estate -->
           <li>
             <a href="{{ route('real-state') }}">
-              <img src="assets/images/website/realstate.jpg" alt="Real estate business" loading="lazy" />
+              <img src="{{ asset('assets/images/website/realstate.jpg')}}" alt="Real estate business" loading="lazy" />
 
               <span class="secH-name">Real Estate</span>
               <span class="secH-desc">
@@ -1188,7 +1188,7 @@
           <!-- Healthcare & Clinics -->
           <li>
             <a href="{{ route('healthcare-clinics') }}">
-              <img src="assets/images/website/healthcare.jpg" alt="Healthcare and clinic business" loading="lazy" />
+              <img src="{{ asset('assets/images/website/healthcare.jpg')}}" alt="Healthcare and clinic business" loading="lazy" />
 
               <span class="secH-name">Healthcare &amp; Clinics</span>
               <span class="secH-desc">
@@ -1201,7 +1201,7 @@
           <!-- NGO & Non-Profits -->
           <li>
             <a href="{{ route('NGO-Non-Profits') }}">
-              <img src="assets/images/website/ngo.jpg" alt="NGO and non-profit organisation" loading="lazy" />
+              <img src="{{ asset('assets/images/website/ngo.jpg')}}" alt="NGO and non-profit organisation" loading="lazy" />
 
               <span class="secH-name">NGO &amp; Non-Profits</span>
               <span class="secH-desc">
@@ -1214,7 +1214,7 @@
           <!-- Manufacturing & Export -->
           <li>
             <a href="{{ route('manufacturing-export') }}">
-              <img src="assets/images/website/manufacturing.jpg" alt="Manufacturing and export business" loading="lazy" />
+              <img src="{{ asset('assets/images/website/manufacturing.jpg')}}" alt="Manufacturing and export business" loading="lazy" />
 
               <span class="secH-name">Manufacturing &amp; Export</span>
               <span class="secH-desc">
@@ -1227,7 +1227,7 @@
           <!-- Hotels & Hospitality -->
           <li>
             <a href="{{ route('hotels-hospitality') }}">
-              <img src="assets/images/website/hotel.jpg" alt="Hotels and hospitality business" loading="lazy" />
+              <img src="{{ asset('assets/images/website/hotel.jpg')}}" alt="Hotels and hospitality business" loading="lazy" />
 
               <span class="secH-name">Hotels &amp; Hospitality</span>
               <span class="secH-desc">
@@ -1240,7 +1240,7 @@
           <!-- Travel & Tourism -->
           <li>
             <a href="{{ route('travel-tourism') }}">
-              <img src="assets/images/website/travel.jpg" alt="Travel and tourism business" loading="lazy" />
+              <img src="{{ asset('assets/images/website/travel.jpg')}}" alt="Travel and tourism business" loading="lazy" />
 
               <span class="secH-name">Travel &amp; Tourism</span>
               <span class="secH-desc">
@@ -1280,7 +1280,7 @@
               <div class="swiper-slide">
                 <div class="secC-panel">
                   <div class="secC-panel__media">
-                    <img src="assets/images/website/portfolio/jsv.png" alt="JSV Hyundai website" loading="lazy" />
+                    <img src="{{ asset('assets/images/website/portfolio/jsv.png')}}" alt="JSV Hyundai website" loading="lazy" />
                   </div>
 
                   <div class="secC-panel__body">
@@ -1313,7 +1313,7 @@
               <div class="swiper-slide">
                 <div class="secC-panel">
                   <div class="secC-panel__media">
-                    <img src="assets/images/website/portfolio/tirkey.png" alt="Tirkey International website"
+                    <img src="{{ asset('assets/images/website/portfolio/tirkey.png')}}" alt="Tirkey International website"
                       loading="lazy" />
                   </div>
 
@@ -1347,7 +1347,7 @@
               <div class="swiper-slide">
                 <div class="secC-panel">
                   <div class="secC-panel__media">
-                    <img src="assets/images/website/portfolio/dr-bhawan.png" alt="Dr. Bhawan Nangarwal website"
+                    <img src="{{ asset('assets/images/website/portfolio/dr-bhawan.png')}}" alt="Dr. Bhawan Nangarwal website"
                       loading="lazy" />
                   </div>
 
@@ -1381,7 +1381,7 @@
               <div class="swiper-slide">
                 <div class="secC-panel">
                   <div class="secC-panel__media">
-                    <img src="assets/images/website/portfolio/jameel.png" alt="Jameel Nursery website" loading="lazy" />
+                    <img src="{{ asset('assets/images/website/portfolio/jameel.png')}}" alt="Jameel Nursery website" loading="lazy" />
                   </div>
 
                   <div class="secC-panel__body">
@@ -1414,7 +1414,7 @@
               <div class="swiper-slide">
                 <div class="secC-panel">
                   <div class="secC-panel__media">
-                    <img src="assets/images/website/portfolio/wahid.png" alt="Wahid Biryani website" loading="lazy" />
+                    <img src="{{ asset('assets/images/website/portfolio/wahid.png')}}" alt="Wahid Biryani website" loading="lazy" />
                   </div>
 
                   <div class="secC-panel__body">

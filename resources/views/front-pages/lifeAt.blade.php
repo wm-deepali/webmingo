@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @push('styles')
-  <link rel="stylesheet" href="assets/sass/why/why.css" />
+  <link rel="stylesheet" href="{{ asset('assets/sass/why/why.css')}}" />
 @endpush
 
 @section('content')

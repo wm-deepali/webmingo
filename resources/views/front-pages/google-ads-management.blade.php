@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @push('styles')
-  <link rel="stylesheet" href="assets/sass/ppc/ppc.css" />
+  <link rel="stylesheet" href="{{ asset('assets/sass/ppc/ppc.css')}}" />
 @endpush
 
 @section('content')
@@ -295,7 +295,7 @@
 
         <div class="ppcCampaigns-grid">
           <article class="ppcCampaigns-card ppcCampaigns-card--lg">
-            <img src="assets/images/website/google1.png" alt="Google Search Ads results page" loading="lazy" />
+            <img src="{{ asset('assets/images/website/google1.png')}}" alt="Google Search Ads results page" loading="lazy" />
             <div class="ppcCampaigns-card__body">
               <span class="ppcCampaigns-card__tag">High Intent</span>
               <h4>Google Search Ads</h4>
@@ -307,7 +307,7 @@
           </article>
 
           <article class="ppcCampaigns-card ppcCampaigns-card--lg">
-            <img src="assets/images/website/google2.png" alt="Display advertising network placements" loading="lazy" />
+            <img src="{{ asset('assets/images/website/google2.png')}}" alt="Display advertising network placements" loading="lazy" />
             <div class="ppcCampaigns-card__body">
               <span class="ppcCampaigns-card__tag">Visibility</span>
               <h4>Display Advertising</h4>
@@ -319,7 +319,7 @@
           </article>
 
           <article class="ppcCampaigns-card">
-            <img src="assets/images/website/google3.png" alt="Google Shopping product listing ads" loading="lazy" />
+            <img src="{{ asset('assets/images/website/google3.png')}}" alt="Google Shopping product listing ads" loading="lazy" />
             <div class="ppcCampaigns-card__body">
               <span class="ppcCampaigns-card__tag">Product Sales</span>
               <h4>Google Shopping Ads</h4>
@@ -331,7 +331,7 @@
           </article>
 
           <article class="ppcCampaigns-card">
-            <img src="assets/images/website/google4.png" alt="YouTube advertising video campaign" loading="lazy" />
+            <img src="{{ asset('assets/images/website/google4.png')}}" alt="YouTube advertising video campaign" loading="lazy" />
             <div class="ppcCampaigns-card__body">
               <span class="ppcCampaigns-card__tag">Reach</span>
               <h4>YouTube Advertising</h4>
@@ -343,7 +343,7 @@
           </article>
 
           <article class="ppcCampaigns-card">
-            <img src="assets/images/website/google5.png" alt="Performance Max automated campaign strategy"
+            <img src="{{ asset('assets/images/website/google5.png')}}" alt="Performance Max automated campaign strategy"
               loading="lazy" />
             <div class="ppcCampaigns-card__body">
               <span class="ppcCampaigns-card__tag">Automation</span>
@@ -356,7 +356,7 @@
           </article>
 
           <article class="ppcCampaigns-card">
-            <img src="assets/images/website/google6.png" alt="Remarketing campaign audience targeting" loading="lazy" />
+            <img src="{{ asset('assets/images/website/google6.png')}}" alt="Remarketing campaign audience targeting" loading="lazy" />
             <div class="ppcCampaigns-card__body">
               <span class="ppcCampaigns-card__tag">Re-engagement</span>
               <h4>Remarketing Campaigns</h4>
@@ -898,7 +898,7 @@
           <!-- Education & Coaching -->
           <li>
             <a href="{{ route('education-coaching') }}">
-              <img src="assets/images/website/education.jpg" alt="Education and coaching business" loading="lazy" />
+              <img src="{{ asset('assets/images/website/education.jpg')}}" alt="Education and coaching business" loading="lazy" />
 
               <span class="secH-name">Education &amp; Coaching</span>
               <span class="secH-desc">
@@ -910,7 +910,7 @@
           <!-- Retail, E-Commerce & D2C -->
           <li>
             <a href="{{ route('retail-E-Commerce-D2C') }}">
-              <img src="assets/images/website/retail.jpg" alt="Retail and e-commerce business" loading="lazy" />
+              <img src="{{ asset('assets/images/website/retail.jpg')}}" alt="Retail and e-commerce business" loading="lazy" />
 
               <span class="secH-name">Retail, E-Commerce &amp; D2C</span>
               <span class="secH-desc">
@@ -922,7 +922,7 @@
           <!-- Real Estate -->
           <li>
             <a href="{{ route('real-state') }}">
-              <img src="assets/images/website/realstate.jpg" alt="Real estate business" loading="lazy" />
+              <img src="{{ asset('assets/images/website/realstate.jpg')}}" alt="Real estate business" loading="lazy" />
 
               <span class="secH-name">Real Estate</span>
               <span class="secH-desc">
@@ -935,7 +935,7 @@
           <!-- Healthcare & Clinics -->
           <li>
             <a href="{{ route('healthcare-clinics') }}">
-              <img src="assets/images/website/healthcare.jpg" alt="Healthcare and clinic business" loading="lazy" />
+              <img src="{{ asset('assets/images/website/healthcare.jpg')}}" alt="Healthcare and clinic business" loading="lazy" />
 
               <span class="secH-name">Healthcare &amp; Clinics</span>
               <span class="secH-desc">
@@ -948,7 +948,7 @@
           <!-- NGO & Non-Profits -->
           <li>
             <a href="{{ route('NGO-Non-Profits') }}">
-              <img src="assets/images/website/ngo.jpg" alt="NGO and non-profit organisation" loading="lazy" />
+              <img src="{{ asset('assets/images/website/ngo.jpg')}}" alt="NGO and non-profit organisation" loading="lazy" />
 
               <span class="secH-name">NGO &amp; Non-Profits</span>
               <span class="secH-desc">
@@ -961,7 +961,7 @@
           <!-- Manufacturing & Export -->
           <li>
             <a href="{{ route('manufacturing-export') }}">
-              <img src="assets/images/website/manufacturing.jpg" alt="Manufacturing and export business" loading="lazy" />
+              <img src="{{ asset('assets/images/website/manufacturing.jpg')}}" alt="Manufacturing and export business" loading="lazy" />
 
               <span class="secH-name">Manufacturing &amp; Export</span>
               <span class="secH-desc">
@@ -974,7 +974,7 @@
           <!-- Hotels & Hospitality -->
           <li>
             <a href="{{ route('hotels-hospitality') }}">
-              <img src="assets/images/website/hotel.jpg" alt="Hotels and hospitality business" loading="lazy" />
+              <img src="{{ asset('assets/images/website/hotel.jpg')}}" alt="Hotels and hospitality business" loading="lazy" />
 
               <span class="secH-name">Hotels &amp; Hospitality</span>
               <span class="secH-desc">
@@ -987,7 +987,7 @@
           <!-- Travel & Tourism -->
           <li>
             <a href="{{ route('travel-tourism') }}">
-              <img src="assets/images/website/travel.jpg" alt="Travel and tourism business" loading="lazy" />
+              <img src="{{ asset('assets/images/website/travel.jpg')}}" alt="Travel and tourism business" loading="lazy" />
 
               <span class="secH-name">Travel &amp; Tourism</span>
               <span class="secH-desc">

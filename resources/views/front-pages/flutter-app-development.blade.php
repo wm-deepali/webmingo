@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @push('styles')
-  <link rel="stylesheet" href="assets/sass/flutter/flutter.css" />
+  <link rel="stylesheet" href="{{ asset('assets/sass/flutter/flutter.css')}}" />
 @endpush
 
 @section('content')
@@ -50,7 +50,7 @@
         <div class="flutterIntro-main">
           <div class="flutterIntro-visual">
             <div class="flutterIntro-image">
-              <img src="assets/images/mobile/flutter-about.png" alt="Flutter mobile application interface"
+              <img src="{{ asset('assets/images/mobile/flutter-about.png')}}" alt="Flutter mobile application interface"
                 loading="lazy" />
             </div>
 
@@ -254,7 +254,7 @@
         <div class="flutterTypes-grid">
           <!-- SERVICE 01 -->
           <article class="flutterTypes-card">
-            <img src="assets/images/mobile/flutter1.png" alt="Flutter startup application" loading="lazy" />
+            <img src="{{ asset('assets/images/mobile/flutter1.png')}}" alt="Flutter startup application" loading="lazy" />
 
             <div class="flutterTypes-overlay"></div>
 
@@ -276,7 +276,7 @@
 
           <!-- SERVICE 02 -->
           <article class="flutterTypes-card">
-            <img src="assets/images/mobile/flutter2.png" alt="Flutter business and utility application dashboard"
+            <img src="{{ asset('assets/images/mobile/flutter2.png')}}" alt="Flutter business and utility application dashboard"
               loading="lazy" />
 
             <div class="flutterTypes-overlay"></div>
@@ -299,7 +299,7 @@
 
           <!-- SERVICE 03 -->
           <article class="flutterTypes-card">
-            <img src="assets/images/mobile/flutter3.png" alt="Flutter e-commerce application" loading="lazy" />
+            <img src="{{ asset('assets/images/mobile/flutter3.png')}}" alt="Flutter e-commerce application" loading="lazy" />
 
             <div class="flutterTypes-overlay"></div>
 
@@ -321,7 +321,7 @@
 
           <!-- SERVICE 04 -->
           <article class="flutterTypes-card">
-            <img src="assets/images/mobile/flutter4.png" alt="Flutter on-demand service application" loading="lazy" />
+            <img src="{{ asset('assets/images/mobile/flutter4.png')}}" alt="Flutter on-demand service application" loading="lazy" />
 
             <div class="flutterTypes-overlay"></div>
 
@@ -343,7 +343,7 @@
 
           <!-- SERVICE 05 -->
           <article class="flutterTypes-card">
-            <img src="assets/images/mobile/flutter5.png" alt="Flutter education and learning application"
+            <img src="{{ asset('assets/images/mobile/flutter5.png')}}" alt="Flutter education and learning application"
               loading="lazy" />
 
             <div class="flutterTypes-overlay"></div>
@@ -623,7 +623,7 @@
             <div class="androidCta-shape"></div>
 
             <div class="androidCta-image">
-              <img src="assets/images/mobile/flutter-chats.png" alt="Flutter mobile application interface" />
+              <img src="{{ asset('assets/images/mobile/flutter-chats.png')}}" alt="Flutter mobile application interface" />
             </div>
           </div>
         </div>
@@ -879,7 +879,7 @@
               <div class="swiper-slide">
                 <div class="secC-panel">
                   <div class="secC-panel__media">
-                    <img src="assets/images/mobile/app1.jpg" alt="Tora car rental mobile app" loading="lazy" />
+                    <img src="{{ asset('assets/images/mobile/app1.jpg')}}" alt="Tora car rental mobile app" loading="lazy" />
                   </div>
 
                   <div class="secC-panel__body">
@@ -911,7 +911,7 @@
               <div class="swiper-slide">
                 <div class="secC-panel">
                   <div class="secC-panel__media">
-                    <img src="assets/images/mobile/app3.jpg" alt="Wellopia healthcare mobile app" loading="lazy" />
+                    <img src="{{ asset('assets/images/mobile/app3.jpg')}}" alt="Wellopia healthcare mobile app" loading="lazy" />
                   </div>
 
                   <div class="secC-panel__body">
@@ -944,7 +944,7 @@
               <div class="swiper-slide">
                 <div class="secC-panel">
                   <div class="secC-panel__media">
-                    <img src="assets/images/mobile/app2.jpg" alt="Prayag Sangam News mobile app" loading="lazy" />
+                    <img src="{{ asset('assets/images/mobile/app2.jpg')}}" alt="Prayag Sangam News mobile app" loading="lazy" />
                   </div>
 
                   <div class="secC-panel__body">
@@ -976,7 +976,7 @@
               <div class="swiper-slide">
                 <div class="secC-panel">
                   <div class="secC-panel__media">
-                    <img src="assets/images/mobile/app4.png" alt="StreamBox video streaming mobile app" loading="lazy" />
+                    <img src="{{ asset('assets/images/mobile/app4.png')}}" alt="StreamBox video streaming mobile app" loading="lazy" />
                   </div>
 
                   <div class="secC-panel__body">
@@ -1048,7 +1048,7 @@
           <!-- Education & Coaching -->
           <li>
             <a href="{{ route('education-coaching') }}">
-              <img src="assets/images/website/education.jpg" alt="Education and coaching business" loading="lazy" />
+              <img src="{{ asset('assets/images/website/education.jpg')}}" alt="Education and coaching business" loading="lazy" />
 
               <span class="secH-name">Education &amp; Coaching</span>
               <span class="secH-desc">
@@ -1060,7 +1060,7 @@
           <!-- Retail, E-Commerce & D2C -->
           <li>
             <a href="{{ route('retail-E-Commerce-D2C') }}">
-              <img src="assets/images/website/retail.jpg" alt="Retail and e-commerce business" loading="lazy" />
+              <img src="{{ asset('assets/images/website/retail.jpg')}}" alt="Retail and e-commerce business" loading="lazy" />
 
               <span class="secH-name">Retail, E-Commerce &amp; D2C</span>
               <span class="secH-desc">
@@ -1072,7 +1072,7 @@
           <!-- Real Estate -->
           <li>
             <a href="{{ route('real-state') }}">
-              <img src="assets/images/website/realstate.jpg" alt="Real estate business" loading="lazy" />
+              <img src="{{ asset('assets/images/website/realstate.jpg')}}" alt="Real estate business" loading="lazy" />
 
               <span class="secH-name">Real Estate</span>
               <span class="secH-desc">
@@ -1085,7 +1085,7 @@
           <!-- Healthcare & Clinics -->
           <li>
             <a href="{{ route('healthcare-clinics') }}">
-              <img src="assets/images/website/healthcare.jpg" alt="Healthcare and clinic business" loading="lazy" />
+              <img src="{{ asset('assets/images/website/healthcare.jpg')}}" alt="Healthcare and clinic business" loading="lazy" />
 
               <span class="secH-name">Healthcare &amp; Clinics</span>
               <span class="secH-desc">
@@ -1098,7 +1098,7 @@
           <!-- NGO & Non-Profits -->
           <li>
             <a href="{{ route('NGO-Non-Profits') }}">
-              <img src="assets/images/website/ngo.jpg" alt="NGO and non-profit organisation" loading="lazy" />
+              <img src="{{ asset('assets/images/website/ngo.jpg')}}" alt="NGO and non-profit organisation" loading="lazy" />
 
               <span class="secH-name">NGO &amp; Non-Profits</span>
               <span class="secH-desc">
@@ -1111,7 +1111,7 @@
           <!-- Manufacturing & Export -->
           <li>
             <a href="{{ route('manufacturing-export') }}">
-              <img src="assets/images/website/manufacturing.jpg" alt="Manufacturing and export business" loading="lazy" />
+              <img src="{{ asset('assets/images/website/manufacturing.jpg')}}" alt="Manufacturing and export business" loading="lazy" />
 
               <span class="secH-name">Manufacturing &amp; Export</span>
               <span class="secH-desc">
@@ -1124,7 +1124,7 @@
           <!-- Hotels & Hospitality -->
           <li>
             <a href="{{ route('hotels-hospitality') }}">
-              <img src="assets/images/website/hotel.jpg" alt="Hotels and hospitality business" loading="lazy" />
+              <img src="{{ asset('assets/images/website/hotel.jpg')}}" alt="Hotels and hospitality business" loading="lazy" />
 
               <span class="secH-name">Hotels &amp; Hospitality</span>
               <span class="secH-desc">
@@ -1137,7 +1137,7 @@
           <!-- Travel & Tourism -->
           <li>
             <a href="{{ route('travel-tourism') }}">
-              <img src="assets/images/website/travel.jpg" alt="Travel and tourism business" loading="lazy" />
+              <img src="{{ asset('assets/images/website/travel.jpg')}}" alt="Travel and tourism business" loading="lazy" />
 
               <span class="secH-name">Travel &amp; Tourism</span>
               <span class="secH-desc">

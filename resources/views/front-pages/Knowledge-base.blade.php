@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @push('styles')
-  <link rel="stylesheet" href="assets/sass/knowledge-base/knowledge.css" />
+  <link rel="stylesheet" href="{{ asset('assets/sass/knowledge-base/knowledge.css')}}" />
 @endpush
 
 @section('content')

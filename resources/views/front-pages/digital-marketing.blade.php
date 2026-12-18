@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @push('styles')
-  <link rel="stylesheet" href="assets/sass/digital-marketing/digital.css" />
+  <link rel="stylesheet" href="{{ asset('assets/sass/digital-marketing/digital.css')}}" />
 @endpush
 
 @section('content')
@@ -170,7 +170,7 @@
         <div class="mfgTypes-grid">
           <!-- SEARCH ENGINE OPTIMIZATION -->
           <a href="{{ route('search-engine-optimisation') }}" class="mfgTypes-card mfgTypes-card--featured">
-            <img src="assets/images/umbrella/marketing2.png" alt="Search Engine Optimization" loading="lazy" />
+            <img src="{{ asset('assets/images/umbrella/marketing2.png')}}" alt="Search Engine Optimization" loading="lazy" />
 
             <div class="mfgTypes-overlay"></div>
 
@@ -199,7 +199,7 @@
 
           <!-- SOCIAL MEDIA MARKETING -->
           <a href="{{ route('social-media-marketing') }}" class="mfgTypes-card mfgTypes-card--medium">
-            <img src="assets/images/umbrella/marketing3.png" alt="Social Media Marketing" loading="lazy" />
+            <img src="{{ asset('assets/images/umbrella/marketing3.png')}}" alt="Social Media Marketing" loading="lazy" />
 
             <div class="mfgTypes-overlay"></div>
 
@@ -228,7 +228,7 @@
 
           <!-- GOOGLE ADWORDS -->
           <a href="{{ route('google-ads-management') }}" class="mfgTypes-card mfgTypes-card--medium">
-            <img src="assets/images/umbrella/marketing4.png" alt="Google AdWords" loading="lazy" />
+            <img src="{{ asset('assets/images/umbrella/marketing4.png')}}" alt="Google AdWords" loading="lazy" />
 
             <div class="mfgTypes-overlay"></div>
 
@@ -257,7 +257,7 @@
 
           <!-- META ADS -->
           <a href="{{ route('meta-ads-management') }}" class="mfgTypes-card mfgTypes-card--medium">
-            <img src="assets/images/umbrella/marketing1.png" alt="Meta Ads" loading="lazy" />
+            <img src="{{ asset('assets/images/umbrella/marketing1.png')}}" alt="Meta Ads" loading="lazy" />
 
             <div class="mfgTypes-overlay"></div>
 

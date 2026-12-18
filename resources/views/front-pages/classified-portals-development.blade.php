@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @push('styles')
-  <link rel="stylesheet" href="assets/sass/classified/classified.css" />
+  <link rel="stylesheet" href="{{ asset('assets/sass/classified/classified.css')}}" />
 @endpush
 
 @section('content')
@@ -98,7 +98,7 @@
         <div class="classifiedTypes-grid">
           <!-- FEATURED -->
           <article class="classifiedTypes-card classifiedTypes-card--featured">
-            <img src="assets/images/website/RealEstateClassifiedPortals.png" alt="Real estate classified portal"
+            <img src="{{ asset('assets/images/website/RealEstateClassifiedPortals.png')}}" alt="Real estate classified portal"
               loading="lazy" />
 
             <div class="classifiedTypes-overlay"></div>
@@ -119,7 +119,7 @@
 
           <!-- AUTOMOBILE -->
           <article class="classifiedTypes-card">
-            <img src="assets/images/website/VehiclesAutomobiles.png" alt="Automobile classified portal" loading="lazy" />
+            <img src="{{ asset('assets/images/website/VehiclesAutomobiles.png')}}" alt="Automobile classified portal" loading="lazy" />
 
             <div class="classifiedTypes-overlay"></div>
 
@@ -139,7 +139,7 @@
 
           <!-- JOBS -->
           <article class="classifiedTypes-card">
-            <img src="assets/images/website/JobsRecruitment.png" alt="Job classified portal" loading="lazy" />
+            <img src="{{ asset('assets/images/website/JobsRecruitment.png')}}" alt="Job classified portal" loading="lazy" />
 
             <div class="classifiedTypes-overlay"></div>
 
@@ -159,7 +159,7 @@
 
           <!-- SPECIALISED -->
           <article class="classifiedTypes-card classifiedTypes-card--wide">
-            <img src="assets/images/website/Livestock.png" alt="Agriculture and livestock classified marketplace"
+            <img src="{{ asset('assets/images/website/Livestock.png')}}" alt="Agriculture and livestock classified marketplace"
               loading="lazy" />
 
             <div class="classifiedTypes-overlay"></div>
@@ -455,7 +455,7 @@
 
           <div class="classifiedFlow-support-image">
             <div class="classifiedFlow-support-image-inner">
-              <img src="https://s3.envato.com/files/267691516/Classified%20Pro%20JPG%20Files/19_Dashboard.jpg"
+              <img src="https://s3.envato.com/files/267691516/Classified%20Pro%20JPG%20Files/19_Dashboard.jpg')}}"
                 alt="Classified portal administration dashboard" width="1600" height="1000" loading="lazy" />
             </div>
           </div>
@@ -1319,7 +1319,7 @@
               <div class="swiper-slide">
                 <div class="secC-panel">
                   <div class="secC-panel__media">
-                    <img src="assets/images/website/portfolio/apnaShaher.png" alt="ApnaShaher institute listing website"
+                    <img src="{{ asset('assets/images/website/portfolio/apnaShaher.png')}}" alt="ApnaShaher institute listing website"
                       loading="lazy" />
                   </div>
 
@@ -1354,7 +1354,7 @@
               <div class="swiper-slide">
                 <div class="secC-panel">
                   <div class="secC-panel__media">
-                    <img src="assets/images/website/portfolio/pahughar.png"
+                    <img src="{{ asset('assets/images/website/portfolio/pahughar.png')}}"
                       alt="PashuGhar livestock and dairy marketplace website" loading="lazy" />
                   </div>
 
@@ -1389,7 +1389,7 @@
               <div class="swiper-slide">
                 <div class="secC-panel">
                   <div class="secC-panel__media">
-                    <img src="assets/images/website/portfolio/welcomePost.png" alt="Welcome Post classifieds website"
+                    <img src="{{ asset('assets/images/website/portfolio/welcomePost.png')}}" alt="Welcome Post classifieds website"
                       loading="lazy" />
                   </div>
 

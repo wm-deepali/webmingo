@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @push('styles')
-  <link rel="stylesheet" href="assets/sass/learning/learning.css" />
+  <link rel="stylesheet" href="{{ asset('assets/sass/learning/learning.css')}}" />
 @endpush
 
 @section('content')
@@ -95,7 +95,7 @@
         <div class="lmsAudience-grid">
           <!-- 01 — Coaching Institutes -->
           <article class="lmsAudience-card lmsAudience-card--tall">
-            <img src="assets/images/website/CoachingInstitutes.png" alt="Students learning together" loading="lazy" />
+            <img src="{{ asset('assets/images/website/CoachingInstitutes.png')}}" alt="Students learning together" loading="lazy" />
 
             <div class="lmsAudience-card__overlay"></div>
 
@@ -113,7 +113,7 @@
 
           <!-- 02 — Training Centres -->
           <article class="lmsAudience-card">
-            <img src="assets/images/website/TrainingCentres.png" alt="Training centre classroom" loading="lazy" />
+            <img src="{{ asset('assets/images/website/TrainingCentres.png')}}" alt="Training centre classroom" loading="lazy" />
 
             <div class="lmsAudience-card__overlay"></div>
 
@@ -131,7 +131,7 @@
 
           <!-- 03 — Online Academies -->
           <article class="lmsAudience-card">
-            <img src="assets/images/website/CoachingInstitutes.png" alt="Online learning platform" loading="lazy" />
+            <img src="{{ asset('assets/images/website/CoachingInstitutes.png')}}" alt="Online learning platform" loading="lazy" />
 
             <div class="lmsAudience-card__overlay"></div>
 
@@ -149,7 +149,7 @@
 
           <!-- 04 — Educators -->
           <article class="lmsAudience-card">
-            <img src="assets/images/website/EducatorsExperts.png" alt="Educator teaching students" loading="lazy" />
+            <img src="{{ asset('assets/images/website/EducatorsExperts.png')}}" alt="Educator teaching students" loading="lazy" />
 
             <div class="lmsAudience-card__overlay"></div>
 
@@ -167,7 +167,7 @@
 
           <!-- 05 — Schools & Colleges -->
           <article class="lmsAudience-card">
-            <img src="assets/images/website/schoolCollege.png" alt="School and college students" loading="lazy" />
+            <img src="{{ asset('assets/images/website/schoolCollege.png')}}" alt="School and college students" loading="lazy" />
 
             <div class="lmsAudience-card__overlay"></div>
 
@@ -185,7 +185,7 @@
 
           <!-- 06 — EdTech Startups -->
           <article class="lmsAudience-card lmsAudience-card--wide">
-            <img src="assets/images/website/etechLeaning.png" alt="EdTech startup team" loading="lazy" />
+            <img src="{{ asset('assets/images/website/etechLeaning.png')}}" alt="EdTech startup team" loading="lazy" />
 
             <div class="lmsAudience-card__overlay"></div>
 
@@ -357,7 +357,7 @@
               <div class="swiper-slide">
                 <article class="lmsModel-card">
                   <div class="lmsModel-media">
-                    <img src="assets/images/website/single-lms.png"
+                    <img src="{{ asset('assets/images/website/single-lms.png')}}"
                       alt="Single-tenant LMS dashboard for a dedicated institute" loading="lazy" />
                   </div>
                   <div class="lmsModel-head">
@@ -388,7 +388,7 @@
               <div class="swiper-slide">
                 <article class="lmsModel-card lmsModel-card--alt">
                   <div class="lmsModel-media">
-                    <img src="assets/images/website/multi-lms.png"
+                    <img src="{{ asset('assets/images/website/multi-lms.png')}}"
                       alt="Multi-tenant LMS platform managing multiple institutes centrally" loading="lazy" />
                   </div>
                   <div class="lmsModel-head">
@@ -822,7 +822,7 @@
 
           <div class="lmsFeatures-visual">
             <div class="lmsFeatures-image">
-              <img src="assets/images/website/core_capability.png"
+              <img src="{{ asset('assets/images/website/core_capability.png')}}"
                 alt="Students learning together through a digital education platform" loading="lazy" />
             </div>
 
@@ -872,7 +872,7 @@
           <!-- IMAGE -->
           <div class="lmsManagement-media">
             <div class="lmsManagement-media__image">
-              <img src="assets/images/website/lmsManagement.png" alt="Students learning in a modern classroom"
+              <img src="{{ asset('assets/images/website/lmsManagement.png')}}" alt="Students learning in a modern classroom"
                 loading="lazy" />
             </div>
 
@@ -1540,7 +1540,7 @@
               <div class="swiper-slide">
                 <div class="secC-panel">
                   <div class="secC-panel__media">
-                    <img src="assets/images/website/portfolio/Exam-Time.png"
+                    <img src="{{ asset('assets/images/website/portfolio/Exam-Time.png')}}"
                       alt="The Exam Time online exam preparation website" loading="lazy" />
                   </div>
 
@@ -1573,7 +1573,7 @@
               <div class="swiper-slide">
                 <div class="secC-panel">
                   <div class="secC-panel__media">
-                    <img src="assets/images/website/portfolio/RACE-IAS.png" alt="RACE IAS coaching website"
+                    <img src="{{ asset('assets/images/website/portfolio/RACE-IAS.png')}}" alt="RACE IAS coaching website"
                       loading="lazy" />
                   </div>
 
@@ -1606,7 +1606,7 @@
               <div class="swiper-slide">
                 <div class="secC-panel">
                   <div class="secC-panel__media">
-                    <img src="assets/images/website/portfolio/Adhyayanam.png" alt="Adhyayanam IAS coaching website"
+                    <img src="{{ asset('assets/images/website/portfolio/Adhyayanam.png')}}" alt="Adhyayanam IAS coaching website"
                       loading="lazy" />
                   </div>
 

@@ -73,7 +73,7 @@
 
                                 <ul class="dropdown-menu">
                                     <li><a href="{{ route('about') }}">About Us</a></li>
-                                    <li><a href="{{ route('lifeAt') }}">Life at Web Mingo</a></li>
+                                    <li><a href="{{ route('life-at-webmingo') }}">Life at Web Mingo</a></li>
                                     <li><a href="{{ route('career') }}">Careers</a></li>
                                 </ul>
                             </li>
@@ -477,7 +477,7 @@
                     <h5>Company</h5>
                     <ul>
                         <li><a href="{{ route('about') }}">About Us</a></li>
-                        <li><a href="{{ route('lifeAt') }}">Life at Web Mingo</a></li>
+                        <li><a href="{{ route('life-at-webmingo') }}">Life at Web Mingo</a></li>
                         <li><a href="{{ route('our-works') }}">Our Works</a></li>
                         <li><a href="{{ route('career') }}">Careers</a></li>
                         <li><a href="{{ route('contact') }}">Contact Us</a></li>
@@ -628,7 +628,7 @@
                     </div>
                     <ul class="ham-list ham-list--sub">
                         <li><a href="{{ route('about') }}">About Us</a></li>
-                        <li><a href="{{ route('lifeAt') }}">Life at Web Mingo</a></li>
+                        <li><a href="{{ route('life-at-webmingo') }}">Life at Web Mingo</a></li>
                         <li><a href="{{ route('career') }}">Careers</a></li>
                     </ul>
                 </div>

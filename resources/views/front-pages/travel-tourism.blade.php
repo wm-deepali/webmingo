@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @push('styles')
-  <link rel="stylesheet" href="assets/sass/tavel-tourism/travel-tourism.css" />
+  <link rel="stylesheet" href="{{ asset('assets/sass/tavel-tourism/travel-tourism.css')}}" />
 @endpush
 
 @section('content')
@@ -90,22 +90,22 @@
 
           <div class="travelIntro-album">
             <div class="travelIntro-photo travelIntro-photo-one">
-              <img src="assets/images/comman/travel1.png" alt="Mountain travel destination" loading="lazy" />
+              <img src="{{ asset('assets/images/comman/travel1.png')}}" alt="Mountain travel destination" loading="lazy" />
               <span>DESTINATIONS</span>
             </div>
 
             <div class="travelIntro-photo travelIntro-photo-two">
-              <img src="assets/images/comman/travel2.png" alt="Beach travel destination" loading="lazy" />
+              <img src="{{ asset('assets/images/comman/travel2.png')}}" alt="Beach travel destination" loading="lazy" />
               <span>PACKAGES</span>
             </div>
 
             <div class="travelIntro-photo travelIntro-photo-three">
-              <img src="assets/images/comman/travel3.png" alt="Travel destination in Japan" loading="lazy" />
+              <img src="{{ asset('assets/images/comman/travel3.png')}}" alt="Travel destination in Japan" loading="lazy" />
               <span>ITINERARIES</span>
             </div>
 
             <div class="travelIntro-photo travelIntro-photo-four">
-              <img src="assets/images/comman/travel4.png" alt="Scenic travel experience" loading="lazy" />
+              <img src="{{ asset('assets/images/comman/travel4.png')}}" alt="Scenic travel experience" loading="lazy" />
               <span>TRAVEL ENQUIRIES</span>
             </div>
           </div>
@@ -138,7 +138,7 @@
         <div class="travelValue-main">
           <div class="travelValue-visual">
             <div class="travelValue-image">
-              <img src="assets/images/comman/why-travel.png" alt="Traveller exploring a scenic destination"
+              <img src="{{ asset('assets/images/comman/why-travel.png')}}" alt="Traveller exploring a scenic destination"
                 loading="lazy" />
 
               <div class="travelValue-image-overlay"></div>
@@ -459,7 +459,7 @@
         <div class="travelGrowth-board">
           <div class="travelGrowth-intro">
             <div class="travelGrowth-image">
-              <img src="assets/images/comman/travel-benifits.png" alt="Travel destination" />
+              <img src="{{ asset('assets/images/comman/travel-benifits.png')}}" alt="Travel destination" />
 
               <div class="travelGrowth-image-overlay"></div>
 
@@ -623,7 +623,7 @@
         <div class="ngoTypes-grid">
           <!-- CARD 01 — FEATURED -->
           <a href="{{ route('website-design-development') }}" class="ngoTypes-card ngoTypes-card--featured">
-            <img src="assets/images/comman/web-desiging.png" alt="Website design and development" loading="lazy" />
+            <img src="{{ asset('assets/images/comman/web-desiging.png')}}" alt="Website design and development" loading="lazy" />
 
             <div class="ngoTypes-overlay"></div>
 
@@ -643,7 +643,7 @@
 
           <!-- CARD 02 -->
           <a href="{{ route('digital-marketing') }}" class="ngoTypes-card ngoTypes-card--medium">
-            <img src="assets/images/comman/seoFor.png" alt="Digital marketing services" loading="lazy" />
+            <img src="{{ asset('assets/images/comman/seoFor.png')}}" alt="Digital marketing services" loading="lazy" />
 
             <div class="ngoTypes-overlay"></div>
 
@@ -663,7 +663,7 @@
 
           <!-- CARD 03 -->
           <a href="{{ route('mobile-app-development') }}" class="ngoTypes-card ngoTypes-card--medium">
-            <img src="assets/images/comman/mobile-application.png" alt="Mobile application development" loading="lazy" />
+            <img src="{{ asset('assets/images/comman/mobile-application.png')}}" alt="Mobile application development" loading="lazy" />
 
             <div class="ngoTypes-overlay"></div>
 
@@ -683,7 +683,7 @@
 
           <!-- CARD 04 -->
           <a href="{{ route('digital-branding') }}" class="ngoTypes-card ngoTypes-card--medium">
-            <img src="assets/images/comman/digital-branding.png" alt="Digital branding services" loading="lazy" />
+            <img src="{{ asset('assets/images/comman/digital-branding.png')}}" alt="Digital branding services" loading="lazy" />
 
             <div class="ngoTypes-overlay"></div>
 

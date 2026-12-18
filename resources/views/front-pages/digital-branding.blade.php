@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @push('styles')
-  <link rel="stylesheet" href="assets/sass/digital-branding/digital-branding.css" />
+  <link rel="stylesheet" href="{{ asset('assets/sass/digital-branding/digital-branding.css')}}" />
 @endpush
 
 @section('content')
@@ -188,7 +188,7 @@
 
         <div class="brandRows-list">
           <a href="{{ route('graphic-designing') }}" class="brandRows-card">
-            <img src="assets/images/umbrella/graphic.png" alt="Graphic Design Services" loading="lazy" />
+            <img src="{{ asset('assets/images/umbrella/graphic.png')}}" alt="Graphic Design Services" loading="lazy" />
 
             <div class="brandRows-overlay"></div>
 
@@ -211,7 +211,7 @@
           </a>
 
           <a href="{{ route('video-creations') }}" class="brandRows-card">
-            <img src="assets/images/umbrella/video.png" alt="Video Creation Services" loading="lazy" />
+            <img src="{{ asset('assets/images/umbrella/video.png')}}" alt="Video Creation Services" loading="lazy" />
 
             <div class="brandRows-overlay"></div>
 

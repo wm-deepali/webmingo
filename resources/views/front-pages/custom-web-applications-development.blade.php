@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @push('styles')
-  <link rel="stylesheet" href="assets/sass/custom-development/custom.css" />
+  <link rel="stylesheet" href="{{ asset('assets/sass/custom-development/custom.css')}}" />
 @endpush
 
 @section('content')
@@ -1059,7 +1059,7 @@
               <div class="swiper-slide">
                 <div class="secC-panel">
                   <div class="secC-panel__media">
-                    <img src="assets/images/website/portfolio/bookEmpire.png" alt="Book Empire online bookstore website"
+                    <img src="{{ asset('assets/images/website/portfolio/bookEmpire.png')}}" alt="Book Empire online bookstore website"
                       loading="lazy" />
                   </div>
 
@@ -1093,7 +1093,7 @@
               <div class="swiper-slide">
                 <div class="secC-panel">
                   <div class="secC-panel__media">
-                    <img src="assets/images/website/portfolio/nuvemPrint.png"
+                    <img src="{{ asset('assets/images/website/portfolio/nuvemPrint.png')}}"
                       alt="Nuvem Print digital book printing website" loading="lazy" />
                   </div>
 
@@ -1127,7 +1127,7 @@
               <div class="swiper-slide">
                 <div class="secC-panel">
                   <div class="secC-panel__media">
-                    <img src="assets/images/website/portfolio/ashton.png"
+                    <img src="{{ asset('assets/images/website/portfolio/ashton.png')}}"
                       alt="Ashton & Well business setup in Dubai website" loading="lazy" />
                   </div>
 

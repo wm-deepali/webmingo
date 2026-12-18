@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @push('styles')
-  <link rel="stylesheet" href="assets/sass/about/about.css" />
+  <link rel="stylesheet" href="{{ asset('assets/sass/about/about.css')}}" />
 @endpush
 
 @section('content')
@@ -81,7 +81,7 @@
       <div class="container">
         <div class="whoWeAre">
           <div class="whoWeAre__image">
-            <img src="assets/images/comman/why-us.png" alt="Web Mingo team at work" loading="lazy" />
+            <img src="{{ asset('assets/images/comman/why-us.png')}}" alt="Web Mingo team at work" loading="lazy" />
           </div>
 
           <span class="whoWeAre__corner whoWeAre__corner--tr"></span>
@@ -404,7 +404,7 @@
           <div class="founder-sec__media">
             <div class="founder-sec__frame"></div>
             <div class="founder-sec__photo">
-              <img src="assets/images/home/founder.avif" alt="Founder of Web Mingo" />
+              <img src="{{ asset('assets/images/home/founder.avif')}}" alt="Founder of Web Mingo" />
             </div>
           </div>
 

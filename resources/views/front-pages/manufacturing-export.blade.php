@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @push('styles')
-  <link rel="stylesheet" href="assets/sass/manufacturing/manufacturing.css" />
+  <link rel="stylesheet" href="{{ asset('assets/sass/manufacturing/manufacturing.css')}}" />
 @endpush
 
 @section('content')
@@ -277,7 +277,7 @@
         <div class="mfgGet-wrap">
 
           <div class="mfgGet-media">
-            <img src="assets/images/comman/manufacurring-about.png" alt="Quality inspection in a manufacturing facility"
+            <img src="{{ asset('assets/images/comman/manufacurring-about.png')}}" alt="Quality inspection in a manufacturing facility"
               loading="lazy" />
 
             <div class="mfgGet-media-label">
@@ -473,7 +473,7 @@
 
         <div class="mfgValue-stage">
 
-          <img src="assets/images/comman/manu-benifits.png" alt="Modern industrial manufacturing facility"
+          <img src="{{ asset('assets/images/comman/manu-benifits.png')}}" alt="Modern industrial manufacturing facility"
             loading="lazy" />
 
           <div class="mfgValue-stage-label">
@@ -580,7 +580,7 @@
 
           <!-- CARD 01 — FEATURED -->
           <a href="{{ route('website-design-development') }}" class="ngoTypes-card ngoTypes-card--featured">
-            <img src="assets/images/comman/web-desiging.png" alt="Website design and development" loading="lazy" />
+            <img src="{{ asset('assets/images/comman/web-desiging.png')}}" alt="Website design and development" loading="lazy" />
 
             <div class="ngoTypes-overlay"></div>
 
@@ -602,7 +602,7 @@
 
           <!-- CARD 02 -->
           <a href="{{ route('digital-marketing') }}" class="ngoTypes-card ngoTypes-card--medium">
-            <img src="assets/images/comman/seoFor.png" alt="Digital marketing services" loading="lazy" />
+            <img src="{{ asset('assets/images/comman/seoFor.png')}}" alt="Digital marketing services" loading="lazy" />
 
             <div class="ngoTypes-overlay"></div>
 
@@ -624,7 +624,7 @@
 
           <!-- CARD 03 -->
           <a href="{{ route('mobile-app-development') }}" class="ngoTypes-card ngoTypes-card--medium">
-            <img src="assets/images/comman/mobile-application.png" alt="Mobile application development" loading="lazy" />
+            <img src="{{ asset('assets/images/comman/mobile-application.png')}}" alt="Mobile application development" loading="lazy" />
 
             <div class="ngoTypes-overlay"></div>
 
@@ -646,7 +646,7 @@
 
           <!-- CARD 04 -->
           <a href="{{ route('digital-branding') }}" class="ngoTypes-card ngoTypes-card--medium">
-            <img src="assets/images/comman/digital-branding.png" alt="Digital branding services" loading="lazy" />
+            <img src="{{ asset('assets/images/comman/digital-branding.png')}}" alt="Digital branding services" loading="lazy" />
 
             <div class="ngoTypes-overlay"></div>
 

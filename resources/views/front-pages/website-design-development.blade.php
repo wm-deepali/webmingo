@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @push('styles')
-  <link rel="stylesheet" href="assets/sass/web-development/web-development.css" />
+  <link rel="stylesheet" href="{{ asset('assets/sass/web-development/web-development.css')}}" />
 @endpush
 
 @section('content')
@@ -209,7 +209,7 @@
         <div class="webBuild-grid">
           <!-- BUSINESS WEBSITE -->
           <a href="{{ route('business-website-development') }}" class="webBuild-item webBuild-item--business">
-            <img src="assets/images/umbrella/web-umbrella.png" alt="Business website solution" loading="lazy" />
+            <img src="{{ asset('assets/images/umbrella/web-umbrella.png')}}" alt="Business website solution" loading="lazy" />
 
             <div class="webBuild-content">
               <span class="webBuild-label">DIGITAL PRESENCE</span>
@@ -228,7 +228,7 @@
 
           <!-- E-COMMERCE -->
           <a href="{{ route('E-Commerce-website-development') }}" class="webBuild-item webBuild-item--commerce">
-            <img src="assets/images/umbrella/umbrella2.png" alt="E-commerce website and online store" loading="lazy" />
+            <img src="{{ asset('assets/images/umbrella/umbrella2.png')}}" alt="E-commerce website and online store" loading="lazy" />
 
             <div class="webBuild-content">
               <span class="webBuild-label">ONLINE SELLING</span>
@@ -247,7 +247,7 @@
 
           <!-- CLASSIFIED -->
           <a href="{{ route('classified-portals-development') }}" class="webBuild-item webBuild-item--classified">
-            <img src="assets/images/umbrella/umbrella3.png" alt="Classified marketplace website" loading="lazy" />
+            <img src="{{ asset('assets/images/umbrella/umbrella3.png')}}" alt="Classified marketplace website" loading="lazy" />
 
             <div class="webBuild-content">
               <span class="webBuild-label">LISTING PLATFORM</span>
@@ -266,7 +266,7 @@
 
           <!-- ELEARNING -->
           <a href="{{ route('E-Learning-LMS-development') }}" class="webBuild-item webBuild-item--elearning">
-            <img src="assets/images/umbrella/umbrella4.png" alt="eLearning website and online education platform"
+            <img src="{{ asset('assets/images/umbrella/umbrella4.png')}}" alt="eLearning website and online education platform"
               loading="lazy" />
 
             <div class="webBuild-content">
@@ -286,7 +286,7 @@
 
           <!-- CUSTOM WEBSITE -->
           <a href="{{ route('custom-web-applications-development') }}" class="webBuild-item webBuild-item--custom">
-            <img src="assets/images/umbrella/umbrella5.png" alt="Custom web application development" loading="lazy" />
+            <img src="{{ asset('assets/images/umbrella/umbrella5.png')}}" alt="Custom web application development" loading="lazy" />
 
             <div class="webBuild-content">
               <span class="webBuild-label">CUSTOM BUILD</span>
@@ -530,7 +530,7 @@
               <div class="swiper-slide">
                 <div class="secC-panel">
                   <div class="secC-panel__media">
-                    <img src="assets/images/comman/Digital-Presence.avif"
+                    <img src="{{ asset('assets/images/comman/Digital-Presence.avif')}}"
                       alt="Business website designed for a stronger digital presence" loading="lazy" />
                   </div>
 
@@ -567,7 +567,7 @@
               <div class="swiper-slide">
                 <div class="secC-panel">
                   <div class="secC-panel__media">
-                    <img src="assets/images/comman/CustomerJourney.jpg" alt="Website structure and user journey planning"
+                    <img src="{{ asset('assets/images/comman/CustomerJourney.jpg')}}" alt="Website structure and user journey planning"
                       loading="lazy" />
                   </div>
 
@@ -603,7 +603,7 @@
               <div class="swiper-slide">
                 <div class="secC-panel">
                   <div class="secC-panel__media">
-                    <img src="assets/images/comman/Product-Discovery.jpg"
+                    <img src="{{ asset('assets/images/comman/Product-Discovery.jpg')}}"
                       alt="E-commerce website with easy product discovery" loading="lazy" />
                   </div>
 
@@ -639,7 +639,7 @@
               <div class="swiper-slide">
                 <div class="secC-panel">
                   <div class="secC-panel__media">
-                    <img src="assets/images/comman/EasierEnquiries.jpg"
+                    <img src="{{ asset('assets/images/comman/EasierEnquiries.jpg')}}"
                       alt="Landing page designed to make enquiries easier" loading="lazy" />
                   </div>
 
@@ -675,7 +675,7 @@
               <div class="swiper-slide">
                 <div class="secC-panel">
                   <div class="secC-panel__media">
-                    <img src="assets/images/comman/UserExperience.jpg"
+                    <img src="{{ asset('assets/images/comman/UserExperience.jpg')}}"
                       alt="Website redesign focused on improved user experience" loading="lazy" />
                   </div>
 
@@ -712,7 +712,7 @@
               <div class="swiper-slide">
                 <div class="secC-panel">
                   <div class="secC-panel__media">
-                    <img src="assets/images/comman/ScalablFoundation.jpg"
+                    <img src="{{ asset('assets/images/comman/ScalablFoundation.jpg')}}"
                       alt="Scalable web platform and dashboard foundation" loading="lazy" />
                   </div>
 
@@ -884,7 +884,7 @@
           <!-- Education & Coaching -->
           <li>
             <a href="{{ route('education-coaching') }}">
-              <img src="assets/images/website/education.jpg" alt="Education and coaching business" loading="lazy" />
+              <img src="{{ asset('assets/images/website/education.jpg')}}" alt="Education and coaching business" loading="lazy" />
 
               <span class="secH-name">Education &amp; Coaching</span>
               <span class="secH-desc">
@@ -896,7 +896,7 @@
           <!-- Retail, E-Commerce & D2C -->
           <li>
             <a href="{{ route('retail-E-Commerce-D2C') }}">
-              <img src="assets/images/website/retail.jpg" alt="Retail and e-commerce business" loading="lazy" />
+              <img src="{{ asset('assets/images/website/retail.jpg')}}" alt="Retail and e-commerce business" loading="lazy" />
 
               <span class="secH-name">Retail, E-Commerce &amp; D2C</span>
               <span class="secH-desc">
@@ -908,7 +908,7 @@
           <!-- Real Estate -->
           <li>
             <a href="{{ route('real-state') }}">
-              <img src="assets/images/website/realstate.jpg" alt="Real estate business" loading="lazy" />
+              <img src="{{ asset('assets/images/website/realstate.jpg')}}" alt="Real estate business" loading="lazy" />
 
               <span class="secH-name">Real Estate</span>
               <span class="secH-desc">
@@ -921,7 +921,7 @@
           <!-- Healthcare & Clinics -->
           <li>
             <a href="{{ route('healthcare-clinics') }}">
-              <img src="assets/images/website/healthcare.jpg" alt="Healthcare and clinic business" loading="lazy" />
+              <img src="{{ asset('assets/images/website/healthcare.jpg')}}" alt="Healthcare and clinic business" loading="lazy" />
 
               <span class="secH-name">Healthcare &amp; Clinics</span>
               <span class="secH-desc">
@@ -934,7 +934,7 @@
           <!-- NGO & Non-Profits -->
           <li>
             <a href="{{ route('NGO-Non-Profits') }}">
-              <img src="assets/images/website/ngo.jpg" alt="NGO and non-profit organisation" loading="lazy" />
+              <img src="{{ asset('assets/images/website/ngo.jpg')}}" alt="NGO and non-profit organisation" loading="lazy" />
 
               <span class="secH-name">NGO &amp; Non-Profits</span>
               <span class="secH-desc">
@@ -947,7 +947,7 @@
           <!-- Manufacturing & Export -->
           <li>
             <a href="{{ route('manufacturing-export') }}">
-              <img src="assets/images/website/manufacturing.jpg" alt="Manufacturing and export business" loading="lazy" />
+              <img src="{{ asset('assets/images/website/manufacturing.jpg')}}" alt="Manufacturing and export business" loading="lazy" />
 
               <span class="secH-name">Manufacturing &amp; Export</span>
               <span class="secH-desc">
@@ -960,7 +960,7 @@
           <!-- Hotels & Hospitality -->
           <li>
             <a href="{{ route('hotels-hospitality') }}">
-              <img src="assets/images/website/hotel.jpg" alt="Hotels and hospitality business" loading="lazy" />
+              <img src="{{ asset('assets/images/website/hotel.jpg')}}" alt="Hotels and hospitality business" loading="lazy" />
 
               <span class="secH-name">Hotels &amp; Hospitality</span>
               <span class="secH-desc">
@@ -973,7 +973,7 @@
           <!-- Travel & Tourism -->
           <li>
             <a href="{{ route('travel-tourism') }}">
-              <img src="assets/images/website/travel.jpg" alt="Travel and tourism business" loading="lazy" />
+              <img src="{{ asset('assets/images/website/travel.jpg')}}" alt="Travel and tourism business" loading="lazy" />
 
               <span class="secH-name">Travel &amp; Tourism</span>
               <span class="secH-desc">

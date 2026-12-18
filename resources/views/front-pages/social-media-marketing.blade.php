@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @push('styles')
-  <link rel="stylesheet" href="assets/sass/smm/smm.css" />
+  <link rel="stylesheet" href="{{ asset('assets/sass/smm/smm.css')}}" />
 @endpush
 
 @section('content')
@@ -53,11 +53,11 @@
 
           <div class="smmHero-visual">
             <div class="smmHero-main">
-              <img src="assets/images/website/growth.avif" alt="Social media content planning and design preview" />
+              <img src="{{ asset('assets/images/website/growth.avif')}}" alt="Social media content planning and design preview" />
             </div>
 
             <div class="smmHero-secondary">
-              <img src="assets/images/website/socialmedia.jpg" alt="Mobile social media feed preview" />
+              <img src="{{ asset('assets/images/website/socialmedia.jpg')}}" alt="Mobile social media feed preview" />
             </div>
 
             <div class="smmHero-callout smmHero-callout--engage">
@@ -198,35 +198,35 @@
         <ul class="smmPlatforms-row">
           <li>
             <span class="smmPlatforms-icon">
-              <img src="assets/icon/instagram.png" />
+              <img src="{{ asset('assets/icon/instagram.png')}}" />
             </span>
             <h4>Instagram</h4>
             <p>Visual storytelling, Reels & community discovery.</p>
           </li>
           <li>
             <span class="smmPlatforms-icon">
-              <img src="assets/icon/facebook.png" />
+              <img src="{{ asset('assets/icon/facebook.png')}}" />
             </span>
             <h4>Facebook</h4>
             <p>Community engagement and targeted ad support.</p>
           </li>
           <li>
             <span class="smmPlatforms-icon">
-              <img src="assets/icon/linkedin.png" />
+              <img src="{{ asset('assets/icon/linkedin.png')}}" />
             </span>
             <h4>LinkedIn</h4>
             <p>B2B visibility and professional audience content.</p>
           </li>
           <li>
             <span class="smmPlatforms-icon">
-              <img src="assets/icon/youtube.png" />
+              <img src="{{ asset('assets/icon/youtube.png')}}" />
             </span>
             <h4>YouTube</h4>
             <p>Long-form and Shorts content for deeper reach.</p>
           </li>
           <li>
             <span class="smmPlatforms-icon">
-              <img src="assets/icon/pinterest.png" />
+              <img src="{{ asset('assets/icon/pinterest.png')}}" />
             </span>
             <h4>Pinterest</h4>
             <p>Discovery-led traffic for visual, product-led brands.</p>
@@ -258,7 +258,7 @@
         <div class="smmIncludes-layout">
           <div class="smmIncludes-media">
             <div class="smmIncludes-media__image">
-              <img src="assets/images/website/social_media.png" alt="Social media content planning" />
+              <img src="{{ asset('assets/images/website/social_media.png')}}" alt="Social media content planning" />
             </div>
 
             <div class="smmIncludes-media__caption">
@@ -795,7 +795,7 @@
           <!-- Education & Coaching -->
           <li>
             <a href="{{ route('education-coaching') }}">
-              <img src="assets/images/website/education.jpg" alt="Education and coaching business" loading="lazy" />
+              <img src="{{ asset('assets/images/website/education.jpg')}}" alt="Education and coaching business" loading="lazy" />
 
               <span class="secH-name">Education &amp; Coaching</span>
               <span class="secH-desc">
@@ -807,7 +807,7 @@
           <!-- Retail, E-Commerce & D2C -->
           <li>
             <a href="{{ route('retail-E-Commerce-D2C') }}">
-              <img src="assets/images/website/retail.jpg" alt="Retail and e-commerce business" loading="lazy" />
+              <img src="{{ asset('assets/images/website/retail.jpg')}}" alt="Retail and e-commerce business" loading="lazy" />
 
               <span class="secH-name">Retail, E-Commerce &amp; D2C</span>
               <span class="secH-desc">
@@ -819,7 +819,7 @@
           <!-- Real Estate -->
           <li>
             <a href="{{ route('real-state') }}">
-              <img src="assets/images/website/realstate.jpg" alt="Real estate business" loading="lazy" />
+              <img src="{{ asset('assets/images/website/realstate.jpg')}}" alt="Real estate business" loading="lazy" />
 
               <span class="secH-name">Real Estate</span>
               <span class="secH-desc">
@@ -832,7 +832,7 @@
           <!-- Healthcare & Clinics -->
           <li>
             <a href="{{ route('healthcare-clinics') }}">
-              <img src="assets/images/website/healthcare.jpg" alt="Healthcare and clinic business" loading="lazy" />
+              <img src="{{ asset('assets/images/website/healthcare.jpg')}}" alt="Healthcare and clinic business" loading="lazy" />
 
               <span class="secH-name">Healthcare &amp; Clinics</span>
               <span class="secH-desc">
@@ -845,7 +845,7 @@
           <!-- NGO & Non-Profits -->
           <li>
             <a href="{{ route('NGO-Non-Profits') }}">
-              <img src="assets/images/website/ngo.jpg" alt="NGO and non-profit organisation" loading="lazy" />
+              <img src="{{ asset('assets/images/website/ngo.jpg')}}" alt="NGO and non-profit organisation" loading="lazy" />
 
               <span class="secH-name">NGO &amp; Non-Profits</span>
               <span class="secH-desc">
@@ -858,7 +858,7 @@
           <!-- Manufacturing & Export -->
           <li>
             <a href="{{ route('manufacturing-export') }}">
-              <img src="assets/images/website/manufacturing.jpg" alt="Manufacturing and export business" loading="lazy" />
+              <img src="{{ asset('assets/images/website/manufacturing.jpg')}}" alt="Manufacturing and export business" loading="lazy" />
 
               <span class="secH-name">Manufacturing &amp; Export</span>
               <span class="secH-desc">
@@ -871,7 +871,7 @@
           <!-- Hotels & Hospitality -->
           <li>
             <a href="{{ route('hotels-hospitality') }}">
-              <img src="assets/images/website/hotel.jpg" alt="Hotels and hospitality business" loading="lazy" />
+              <img src="{{ asset('assets/images/website/hotel.jpg')}}" alt="Hotels and hospitality business" loading="lazy" />
 
               <span class="secH-name">Hotels &amp; Hospitality</span>
               <span class="secH-desc">
@@ -884,7 +884,7 @@
           <!-- Travel & Tourism -->
           <li>
             <a href="{{ route('travel-tourism') }}">
-              <img src="assets/images/website/travel.jpg" alt="Travel and tourism business" loading="lazy" />
+              <img src="{{ asset('assets/images/website/travel.jpg')}}" alt="Travel and tourism business" loading="lazy" />
 
               <span class="secH-name">Travel &amp; Tourism</span>
               <span class="secH-desc">

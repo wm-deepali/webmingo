@@ -24,7 +24,7 @@ class SeoPageSeeder extends Seeder
                 'About Us',
                 'Learn about our story, mission and the passionate team of designers, developers and marketers who help businesses grow online.',
                 0.8, 'monthly'],
-            ['lifeAt', 'Life at Company', 'main', '/lifeAt',
+            ['life-at-webmingo', 'Life at Company', 'main', '/life-at-webmingo',
                 'Life at ' . $brand . ' – Culture & Team',
                 'Explore our workplace culture, team events and values. See what it is like to build your career with us.',
                 0.5, 'monthly'],

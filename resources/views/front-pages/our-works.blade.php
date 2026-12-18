@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @push('styles')
-  <link rel="stylesheet" href="assets/sass/our-works/our-works.css" />
+  <link rel="stylesheet" href="{{ asset('assets/sass/our-works/our-works.css')}}" />
 @endpush
 
 @section('content')
@@ -61,7 +61,7 @@
               <div class="work-grid">
                 <article class="work-item work-item--wide">
                   <a href="javascript:void(0)" class="work-item__media is-browser">
-                    <img src="assets/images/website/portfolio/indotour.png" alt="JSV Hyundai website" loading="lazy" />
+                    <img src="{{ asset('assets/images/website/portfolio/indotour.png')}}" alt="JSV Hyundai website" loading="lazy" />
                   </a>
                   <div class="work-item__info">
                     <span class="work-item__cat">Business Website</span>
@@ -79,7 +79,7 @@
 
                 <article class="work-item">
                   <a href="javascript:void(0)" class="work-item__media is-browser">
-                    <img src="assets/images/website/portfolio/oudhyana.png" alt="E-commerce store interface"
+                    <img src="{{ asset('assets/images/website/portfolio/oudhyana.png')}}" alt="E-commerce store interface"
                       loading="lazy" />
                   </a>
                   <div class="work-item__info">
@@ -98,7 +98,7 @@
 
                 <article class="work-item">
                   <a href="javascript:void(0)" class="work-item__media is-browser">
-                    <img src="assets/images/website/portfolio/Exam-Time.png" alt="LMS course dashboard" loading="lazy" />
+                    <img src="{{ asset('assets/images/website/portfolio/Exam-Time.png')}}" alt="LMS course dashboard" loading="lazy" />
                   </a>
                   <div class="work-item__info">
                     <span class="work-item__cat">E-Learning &amp; LMS Platform</span>
@@ -113,7 +113,7 @@
 
                 <article class="work-item">
                   <a href="javascript:void(0)" class="work-item__media is-browser">
-                    <img src="assets/images/website/portfolio/pahughar.png" alt="Classified portal listings"
+                    <img src="{{ asset('assets/images/website/portfolio/pahughar.png')}}" alt="Classified portal listings"
                       loading="lazy" />
                   </a>
                   <div class="work-item__info">
@@ -131,7 +131,7 @@
 
                 <article class="work-item">
                   <a href="javascript:void(0)" class="work-item__media is-browser">
-                    <img src="assets/images/website/portfolio/prakashNews.png" alt="Classified portal listings"
+                    <img src="{{ asset('assets/images/website/portfolio/prakashNews.png')}}" alt="Classified portal listings"
                       loading="lazy" />
                   </a>
                   <div class="work-item__info">
@@ -148,7 +148,7 @@
 
                 <article class="work-item">
                   <a href="javascript:void(0)" class="work-item__media is-browser">
-                    <img src="assets/images/website/portfolio/help-children.png" alt="Classified portal listings"
+                    <img src="{{ asset('assets/images/website/portfolio/help-children.png')}}" alt="Classified portal listings"
                       loading="lazy" />
                   </a>
                   <div class="work-item__info">
@@ -165,7 +165,7 @@
 
                 <article class="work-item">
                   <a href="javascript:void(0)" class="work-item__media is-browser">
-                    <img src="assets/images/website/portfolio/ashton.png" alt="Custom web application dashboard"
+                    <img src="{{ asset('assets/images/website/portfolio/ashton.png')}}" alt="Custom web application dashboard"
                       loading="lazy" />
                   </a>
                   <div class="work-item__info">
@@ -182,7 +182,7 @@
 
                 <article class="work-item work-item--wide">
                   <a href="javascript:void(0)" class="work-item__media is-device">
-                    <img src="assets/images/website/portfolio/Exam-Time.png" alt="Android app screens" loading="lazy" />
+                    <img src="{{ asset('assets/images/website/portfolio/Exam-Time.png')}}" alt="Android app screens" loading="lazy" />
                   </a>
                   <div class="work-item__info">
                     <span class="work-item__cat">Mobile Apps</span>
@@ -202,7 +202,7 @@
               <div class="work-grid">
                 <article class="work-item work-item--wide">
                   <a href="javascript:void(0)" class="work-item__media is-browser">
-                    <img src="assets/images/website/portfolio/indotour.png" alt="JSV Hyundai website" loading="lazy" />
+                    <img src="{{ asset('assets/images/website/portfolio/indotour.png')}}" alt="JSV Hyundai website" loading="lazy" />
                   </a>
                   <div class="work-item__info">
                     <span class="work-item__cat">Business Website</span>
@@ -220,7 +220,7 @@
 
                 <article class="work-item">
                   <a href="javascript:void(0)" class="work-item__media is-browser">
-                    <img src="assets/images/website/portfolio/oudhyana.png" alt="E-commerce store interface"
+                    <img src="{{ asset('assets/images/website/portfolio/oudhyana.png')}}" alt="E-commerce store interface"
                       loading="lazy" />
                   </a>
                   <div class="work-item__info">
@@ -239,7 +239,7 @@
 
                 <article class="work-item">
                   <a href="javascript:void(0)" class="work-item__media is-browser">
-                    <img src="assets/images/website/portfolio/Exam-Time.png" alt="LMS course dashboard" loading="lazy" />
+                    <img src="{{ asset('assets/images/website/portfolio/Exam-Time.png')}}" alt="LMS course dashboard" loading="lazy" />
                   </a>
                   <div class="work-item__info">
                     <span class="work-item__cat">E-Learning &amp; LMS Platform</span>
@@ -254,7 +254,7 @@
 
                 <article class="work-item">
                   <a href="javascript:void(0)" class="work-item__media is-browser">
-                    <img src="assets/images/website/portfolio/pahughar.png" alt="Classified portal listings"
+                    <img src="{{ asset('assets/images/website/portfolio/pahughar.png')}}" alt="Classified portal listings"
                       loading="lazy" />
                   </a>
                   <div class="work-item__info">
@@ -272,7 +272,7 @@
 
                 <article class="work-item">
                   <a href="javascript:void(0)" class="work-item__media is-browser">
-                    <img src="assets/images/website/portfolio/prakashNews.png" alt="Classified portal listings"
+                    <img src="{{ asset('assets/images/website/portfolio/prakashNews.png')}}" alt="Classified portal listings"
                       loading="lazy" />
                   </a>
                   <div class="work-item__info">
@@ -289,7 +289,7 @@
 
                 <article class="work-item">
                   <a href="javascript:void(0)" class="work-item__media is-browser">
-                    <img src="assets/images/website/portfolio/help-children.png" alt="Classified portal listings"
+                    <img src="{{ asset('assets/images/website/portfolio/help-children.png')}}" alt="Classified portal listings"
                       loading="lazy" />
                   </a>
                   <div class="work-item__info">
@@ -306,7 +306,7 @@
 
                 <article class="work-item">
                   <a href="javascript:void(0)" class="work-item__media is-browser">
-                    <img src="assets/images/website/portfolio/ashton.png" alt="Custom web application dashboard"
+                    <img src="{{ asset('assets/images/website/portfolio/ashton.png')}}" alt="Custom web application dashboard"
                       loading="lazy" />
                   </a>
                   <div class="work-item__info">
@@ -328,7 +328,7 @@
               <div class="work-grid">
                 <article class="work-item work-item--wide">
                   <a href="javascript:void(0)" class="work-item__media is-device">
-                    <img src="assets/images/website/portfolio/Exam-Time.png" alt="Android app screens" loading="lazy" />
+                    <img src="{{ asset('assets/images/website/portfolio/Exam-Time.png')}}" alt="Android app screens" loading="lazy" />
                   </a>
                   <div class="work-item__info">
                     <span class="work-item__cat">Mobile Apps</span>

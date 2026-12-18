@@ -17,15 +17,15 @@
 return [
 
     'general' => [
-        'home'           => 'Home',
-        'about'          => 'About Us',
-        'lifeAt'         => 'Life at Web Mingo',
-        'our-works'      => 'Our Works',
+        'home' => 'Home',
+        'about' => 'About Us',
+        'life-at-webmingo' => 'Life at Web Mingo',
+        'our-works' => 'Our Works',
         'Knowledge-base' => 'Knowledge Base',
-        'faqs'           => 'FAQ',
-        'blog'           => 'Blogs',
-        'career'         => 'Careers',
-        'contact'        => 'Contact',
+        'faqs' => 'FAQ',
+        'blog' => 'Blogs',
+        'career' => 'Careers',
+        'contact' => 'Contact',
     ],
 
 ];
